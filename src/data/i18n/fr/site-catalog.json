@@ -2,13 +2,18 @@
   "schemaVersion": 3,
   "locale": "fr",
   "sourceLocale": "en",
-  "sourceCatalogHash": "efff2b5301ddceb1aac31d9496624ec6924cf0580ea3f9d8e81d5e2227edfbc0",
-  "generatedAt": "2026-11-26T22:41:40.678Z",
+  "sourceCatalogHash": "8565b130796ff672f3a15833b536de05cf8f2943168c0dc799da3cd2bf96a3d3",
+  "generatedAt": "2026-11-28T21:29:52.568Z",
   "sync": {
     "mode": "incremental",
-    "cursor": "2026-11-25T22:52:04.717Z",
+    "cursor": "2026-11-27T22:24:54.398Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602033163746",
+      "1601591889447",
+      "1602033254816",
+      "1602033259219"
+    ],
     "deletedProductIds": [
       "AAHyTG7BAOVioqqEY6eonUzd",
       "AAHcTG7BAOVioqqEY6eepIEV",
@@ -30,12 +35,23 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1087,
+    "ready": 1097,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1087,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 10,
+    "generatedProductIds": [
+      "1601496647677",
+      "1602032339071",
+      "1602032292579",
+      "1602032227973",
+      "1602032375137",
+      "1602032278674",
+      "1602033163746",
+      "1601591889447",
+      "1602033254816",
+      "1602033259219"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 7,
     "dropped": 0,
@@ -255661,6 +255677,2300 @@
             "contentHash": "a408fc34294caef7abc95a63ec1153000c53bcb081f49aa504a9b4e79bfc1720",
             "attempts": 1,
             "updatedAt": "2026-11-25T22:54:29.813Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601496647677",
+      "sourceId": "1601496647677",
+      "sourceFingerprint": "d4814e1cd2319976e572ee93a6100476cd315a5812b55861242bb09dc0188f06",
+      "locale": "fr",
+      "slug": "catholic-rosary-beads-made-of-stainless-steel-womens-bracelet-copper-color-gold-plated-non-fading-color-retaining",
+      "title": "Bracelet de chapelet en acier inoxydable plaqué or",
+      "eyebrow": "Bracelet de chapelet",
+      "summary": "Ce bracelet de chapelet associe une finition cuivre doré chaleureuse à une fabrication en acier inoxydable. La surface plaquée or est conçue pour résister à la décoloration, et le bracelet est proposé en trois variantes. Sa forme compacte en fait un accessoire de dévotion portable.",
+      "description": "Un bracelet de chapelet au ton cuivre doré, fabriqué en acier inoxydable et fini par un plaquage or. La tenue de couleur non décolorante aide à conserver l'aspect métallique chaleureux au fil du temps. Disponible en trois variantes — Gold 3, Gold-1 et Gold-2 — le bracelet offre un choix de styles dans la même palette cuivre doré. La base en acier inoxydable confère à la pièce une sensation de solidité sans compromettre son apparence délicate. En tant que bracelet de chapelet, il s'agit d'un article de dévotion compact destiné à un usage personnel ou à offrir.",
+      "catholicContext": "Le Rosaire est une prière catholique centrée sur la contemplation des événements de la vie de Jésus-Christ et de la Vierge Marie.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracelets de chapelet",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hb10749af6ecd498093872c2ab6a4c9c1k.webp",
+      "imageAlt": "Bracelet de chapelet en acier inoxydable plaqué or",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb10749af6ecd498093872c2ab6a4c9c1k.webp",
+          "alt": "Bracelet de chapelet en acier inoxydable plaqué or"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H1d1de3eb593c418981b324d6fb7f0620l.webp",
+          "alt": "Bracelet de chapelet en acier inoxydable plaqué or"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb0acffa88841409fb520042fca80f5012.webp",
+          "alt": "Bracelet de chapelet en acier inoxydable plaqué or"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H3a338b2a2b6e415f87269770a2c0ee03x.webp",
+          "alt": "Bracelet de chapelet en acier inoxydable plaqué or"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H2fdd3767ec3f4d32b373bc7b139e6be56.webp",
+          "alt": "Bracelet de chapelet en acier inoxydable plaqué or"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H09ab9778d17d4352b69940c41241b2ec0.webp",
+          "alt": "Bracelet de chapelet en acier inoxydable plaqué or - gold-1",
+          "label": "gold-1",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd4a39cba423941aabe1c40c7b72c97586.webp",
+          "alt": "Bracelet de chapelet en acier inoxydable plaqué or - gold-2",
+          "label": "gold-2",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H65a95355c2b04e029e539fe9db72a6c9q.webp",
+          "alt": "Bracelet de chapelet en acier inoxydable plaqué or - gold-3",
+          "label": "gold-3",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k-V--3"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Base en acier inoxydable avec plaquage or",
+        "Ton cuivre doré",
+        "Tenue de couleur non décolorante",
+        "Trois variantes : Gold 3, Gold-1, Gold-2",
+        "Format bracelet de chapelet"
+      ],
+      "specifications": [
+        {
+          "name": "Matière",
+          "value": "Acier inoxydable"
+        },
+        {
+          "name": "Finition",
+          "value": "Plaqué or"
+        },
+        {
+          "name": "Couleur",
+          "value": "Cuivre doré"
+        },
+        {
+          "name": "Variantes",
+          "value": "Gold 3, Gold-1, Gold-2"
+        },
+        {
+          "name": "Catégorie",
+          "value": "Bracelets de chapelet"
+        }
+      ],
+      "applications": [
+        "Dévotion personnelle",
+        "Cadeau pour un ami ou un membre de la famille catholique",
+        "Approvisionnement d'église ou stock de librairie",
+        "Objet promotionnel pour une collecte de fonds ou un événement de ministère"
+      ],
+      "faq": [
+        {
+          "question": "En quelle matière est fabriqué le bracelet de chapelet ?",
+          "answer": "Le bracelet est fabriqué en acier inoxydable avec un plaquage or."
+        },
+        {
+          "question": "Le plaquage or se décolore-t-il avec le temps ?",
+          "answer": "Le produit est décrit comme ayant une tenue de couleur non décolorante, ce qui aide à conserver son apparence avec un entretien approprié."
+        },
+        {
+          "question": "Quelles variantes sont disponibles ?",
+          "answer": "Il existe trois variantes : Gold 3, Gold-1 et Gold-2."
+        }
+      ],
+      "pricing": {
+        "price": "3.19",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.90",
+          "max": "3.19"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bracelet de chapelet en acier inoxydable plaqué or",
+          "description": "Ce bracelet de chapelet associe une finition cuivre doré chaleureuse à une fabrication en acier inoxydable. La surface plaquée or est conçue pour résister à la décoloration, et le bracelet est proposé en trois variantes. Sa forme compacte en fait un accessoire de dévotion portable.",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hb10749af6ecd498093872c2ab6a4c9c1k.png",
+            "https://sc04.alicdn.com/kf/H1d1de3eb593c418981b324d6fb7f0620l.png",
+            "https://sc04.alicdn.com/kf/Hb0acffa88841409fb520042fca80f5012.png",
+            "https://sc04.alicdn.com/kf/H3a338b2a2b6e415f87269770a2c0ee03x.png",
+            "https://sc04.alicdn.com/kf/H2fdd3767ec3f4d32b373bc7b139e6be56.png"
+          ],
+          "category": "Bracelets de chapelet",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matière",
+              "value": "Acier inoxydable"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Finition",
+              "value": "Plaqué or"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Couleur",
+              "value": "Cuivre doré"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes",
+              "value": "Gold 3, Gold-1, Gold-2"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Catégorie",
+              "value": "Bracelets de chapelet"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.90",
+              "maxPrice": "3.19",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "En quelle matière est fabriqué le bracelet de chapelet ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le bracelet est fabriqué en acier inoxydable avec un plaquage or."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Le plaquage or se décolore-t-il avec le temps ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le produit est décrit comme ayant une tenue de couleur non décolorante, ce qui aide à conserver son apparence avec un entretien approprié."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelles variantes sont disponibles ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il existe trois variantes : Gold 3, Gold-1 et Gold-2."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+            "contentHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:08.717Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+            "contentHash": "12e6a46ac0f284a8283511f84aa4a4d42c8df751f6d523e730e2b3c6cb6522b4",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:21.060Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032339071",
+      "sourceId": "1602032339071",
+      "sourceFingerprint": "06bba8ce054c60f59cc57591c4c6eda6d3d1b184d4c120043f151ef8a527693e",
+      "locale": "fr",
+      "slug": "wholesale-vintage-evil-eye-rosary-cross-charm-bracelet-zinc-alloy-religious-beaded-bracelet-jewelry-gift-unisex",
+      "title": "Bracelet de chapelet à breloques œil de protection et croix, perles",
+      "eyebrow": "Bracelet à breloques œil de protection et croix de chapelet, perles, style vintage, alliage de zinc",
+      "summary": "Les acheteurs qui hésitent entre les tons dorés et argentés peuvent associer ce bracelet en perles de style vintage à un cadeau ou à une présentation. Il combine une breloque œil de protection et une breloque croix de chapelet sur une base en alliage de zinc, se porte en version unisexe et se décline en coloris mixte doré ou argenté dans les variantes A, B et A + B.",
+      "description": "Ce bracelet associe une breloque œil de protection à une breloque croix de chapelet sur une construction en perles en alliage de zinc. L'aspect vintage ressort grâce au coloris mixte plutôt qu'à un ton unique et uniforme, et l'ensemble se porte en version unisexe.\n\nLes acheteurs choisissent entre les familles de couleurs dorée et argentée, puis optent pour la variante A, B ou combinée A + B selon la variété qu'ils souhaitent proposer. Comme A et B sont des variantes distinctes, un assortiment mixte peut être constitué à partir d'une seule ligne de produits plutôt que de plusieurs.",
+      "catholicContext": "Le chapelet est une prière catholique centrée sur la contemplation des événements de la vie de Jésus-Christ et de la Vierge Marie ; les perles de style chapelet et la breloque croix du bracelet se rattachent à cette tradition dévotionnelle, bien que l'article ne soit pas lui-même un sacramental.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracelets de chapelet",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H59e37bfa53e6478086ed560f99ed75004.webp",
+      "imageAlt": "Bracelet de chapelet à breloques œil de protection et croix, perles",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H59e37bfa53e6478086ed560f99ed75004.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H631977d293494d50b298bec7c5bc1c3fp.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd2c966bccaa140fd917316559e63b9adS.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H899e79cb248b4187ba4cf417a949cba9o.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H665934d8b8d54e8a9fccd6682b8daeb6g.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hed19729afe7c4c99b2780ea94e2689e9M.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H41858682231140608b1dad1c67130e14j.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles - mixed-color-silver-b",
+          "label": "mixed-color-silver-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H0e2a5da7558743b493904e42e74172ddO.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles - mixed-color-silver-a",
+          "label": "mixed-color-silver-a",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H81645a8c56114c76af82609b80cfc9bdm.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles - mixed-color-gold-b",
+          "label": "mixed-color-gold-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9ee04f1f7a51490dabf9116d58ffcdd5s.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles - mixed-color-gold-a",
+          "label": "mixed-color-gold-a",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbb9cfaff4e71427895a6546bb27db975I.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles - mixed-color-silver-a-b",
+          "label": "mixed-color-silver-a-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H7221132c0115402e91a85384cdfebfa6d.webp",
+          "alt": "Bracelet de chapelet à breloques œil de protection et croix, perles - mixed-color-gold-a-b",
+          "label": "mixed-color-gold-a-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--5"
+        }
+      ],
+      "accent": "#7a6d92",
+      "features": [
+        "Combine une breloque œil de protection et une breloque croix de chapelet",
+        "Construction en perles en alliage de zinc",
+        "Finition coloris mixte de style vintage",
+        "Style unisexe",
+        "Disponible en coloris mixte doré ou coloris mixte argenté"
+      ],
+      "specifications": [
+        {
+          "name": "Matière",
+          "value": "Alliage de zinc"
+        },
+        {
+          "name": "Construction",
+          "value": "Bracelet en perles"
+        },
+        {
+          "name": "Breloques",
+          "value": "Breloque œil de protection et breloque croix de chapelet"
+        },
+        {
+          "name": "Style",
+          "value": "Vintage"
+        },
+        {
+          "name": "Porteur",
+          "value": "Unisexe"
+        },
+        {
+          "name": "Options de couleur",
+          "value": "Coloris mixte doré ; Coloris mixte argenté"
+        },
+        {
+          "name": "Variantes",
+          "value": "A, B et A + B dans chaque couleur"
+        }
+      ],
+      "applications": [
+        "Commerce de cadeaux et assortiments de bijoux à breloques",
+        "Présentation de bijoux aux côtés de pièces en perles de style chapelet",
+        "Stock d'accessoires unisexes dans des tons dorés ou argentés",
+        "Sélections de variantes mixtes A + B pour varier les couleurs"
+      ],
+      "faq": [
+        {
+          "question": "En quelle matière est fabriqué le bracelet à breloques œil de protection et croix de chapelet ?",
+          "answer": "Le bracelet est fabriqué en alliage de zinc avec une construction en perles."
+        },
+        {
+          "question": "Quelles variantes puis-je commander ?",
+          "answer": "Le bracelet est disponible en Coloris mixte doré A, Coloris mixte doré A + B, Coloris mixte doré B, Coloris mixte argenté A, Coloris mixte argenté A + B et Coloris mixte argenté B."
+        },
+        {
+          "question": "Le bracelet est-il conçu pour les hommes ou pour les femmes ?",
+          "answer": "Le bracelet est indiqué comme unisexe ; il n'est donc pas destiné à un seul genre."
+        },
+        {
+          "question": "Le bracelet comporte-t-il un crucifix ?",
+          "answer": "Les informations produit décrivent une breloque croix de chapelet. Un crucifix représente spécifiquement le Christ sur la croix ; veuillez donc confirmer le détail de la breloque avec nous avant de commander si cette distinction compte pour votre assortiment."
+        }
+      ],
+      "pricing": {
+        "price": "0.72",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.72",
+          "max": "1.97"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bracelet de chapelet à breloques œil de protection et croix, perles",
+          "description": "Les acheteurs qui hésitent entre les tons dorés et argentés peuvent associer ce bracelet en perles de style vintage à un cadeau ou à une présentation. Il combine une breloque œil de protection et une breloque croix de chapelet sur une base en alliage de zinc, se porte en version unisexe et se décline en coloris mixte doré ou argenté dans les variantes A, B et A + B.",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm",
+          "image": [
+            "https://sc04.alicdn.com/kf/H59e37bfa53e6478086ed560f99ed75004.jpg",
+            "https://sc04.alicdn.com/kf/H631977d293494d50b298bec7c5bc1c3fp.jpg",
+            "https://sc04.alicdn.com/kf/Hd2c966bccaa140fd917316559e63b9adS.jpg",
+            "https://sc04.alicdn.com/kf/H899e79cb248b4187ba4cf417a949cba9o.jpg",
+            "https://sc04.alicdn.com/kf/H665934d8b8d54e8a9fccd6682b8daeb6g.jpg",
+            "https://sc04.alicdn.com/kf/Hed19729afe7c4c99b2780ea94e2689e9M.png"
+          ],
+          "category": "Bracelets de chapelet",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matière",
+              "value": "Alliage de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Construction",
+              "value": "Bracelet en perles"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Breloques",
+              "value": "Breloque œil de protection et breloque croix de chapelet"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Vintage"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Porteur",
+              "value": "Unisexe"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Options de couleur",
+              "value": "Coloris mixte doré ; Coloris mixte argenté"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes",
+              "value": "A, B et A + B dans chaque couleur"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.72",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.72",
+              "maxPrice": "1.97",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "En quelle matière est fabriqué le bracelet à breloques œil de protection et croix de chapelet ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le bracelet est fabriqué en alliage de zinc avec une construction en perles."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelles variantes puis-je commander ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le bracelet est disponible en Coloris mixte doré A, Coloris mixte doré A + B, Coloris mixte doré B, Coloris mixte argenté A, Coloris mixte argenté A + B et Coloris mixte argenté B."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Le bracelet est-il conçu pour les hommes ou pour les femmes ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le bracelet est indiqué comme unisexe ; il n'est donc pas destiné à un seul genre."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Le bracelet comporte-t-il un crucifix ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les informations produit décrivent une breloque croix de chapelet. Un crucifix représente spécifiquement le Christ sur la croix ; veuillez donc confirmer le détail de la breloque avec nous avant de commander si cette distinction compte pour votre assortiment."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+            "contentHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:13.834Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+            "contentHash": "21bdbacb7623a1b541e579ddab7381d1cb3b2deba42e906194ed30c124decc69",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:25.691Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032292579",
+      "sourceId": "1602032292579",
+      "sourceFingerprint": "6122a2bd85c95b8b36ed9eed632ca853e07a36273cc1e392b3600d889317b350",
+      "locale": "fr",
+      "slug": "wholesale-vintage-cross-charm-pendant-adjustable-pearl-bracelet-alloy-rhinestone-fashion-jewelry-women-gift",
+      "title": "Bracelet à perles avec breloque croix vintage",
+      "eyebrow": "Bracelet à perles ajustable avec breloque croix de style vintage",
+      "summary": "Ce bracelet ajustable associe un bandeau de style perles à une breloque croix d'aspect vintage, en alliage et rehaussée de strass. Les acheteurs peuvent choisir parmi cinq variantes colorées, chacune identifiée par son propre code de référence. La fermeture ajustable est conçue pour convenir à une gamme de tours de poignet.",
+      "description": "Des éléments de style perles constituent le bandeau principal de ce bracelet, avec une breloque croix en alliage suspendue comme point focal. Des strass ornent la breloque, lui donnant une finition d'inspiration vintage plutôt qu'un aspect métallique uni. La fermeture ajustable permet au bracelet de s'adapter à différents tours de poignet, ce qui simplifie le référencement d'un seul modèle pour une clientèle variée.\n\nLa breloque se lit comme une croix et non comme un crucifix, puisque les caractéristiques du produit décrivent un pendentif croix. Les acheteurs qui la sourcent comme bijou religieux doivent garder cette distinction à l'esprit lors de la mise en ligne. Cinq variantes colorées, référencées ZJ16496 à ZJ16500, permettent une commande mixte ou une sélection d'une seule couleur selon la demande.",
+      "catholicContext": "La croix est un symbole chrétien ; un crucifix représente spécifiquement le Christ sur la croix, tandis qu'une croix simple ne le représente pas.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracelets de chapelet",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hb2cf422c71784905a45bf946766c7984w.webp",
+      "imageAlt": "Bracelet à perles avec breloque croix vintage",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb2cf422c71784905a45bf946766c7984w.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hcf65410cef9a4293a17bac773068f0c4G.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hccdc5adcbce141349f7e3c89ff7cfb90R.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hcb8b59d097e74fe6bfd0b43f57344b6dR.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbf8932eeb9134e00b3e04e8a48087cf2h.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H756ba8ce689447afaba985872dc88ca5a.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H60eb83383d064248a532143a430701aeQ.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage - colorful-zj16499",
+          "label": "colorful-zj16499",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha078ccd356b9479abd3f92ca1b8768f4h.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage - colorful-zj16498",
+          "label": "colorful-zj16498",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hc4c4f4f7b974454a99cbd16dd1a9d67f4.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage - colorful-zj16500",
+          "label": "colorful-zj16500",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbeb04a4482fa48298f59af4bc92c41d53.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage - colorful-zj16497",
+          "label": "colorful-zj16497",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb5b71be5344946d881d80ad3cfd3ee65D.webp",
+          "alt": "Bracelet à perles avec breloque croix vintage - colorful-zj16496",
+          "label": "colorful-zj16496",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--1"
+        }
+      ],
+      "accent": "#8a7b55",
+      "features": [
+        "Bandeau de bracelet de style perles avec breloque croix en alliage",
+        "Strass sur la breloque de style vintage",
+        "Fermeture ajustable pour une gamme de tours de poignet",
+        "Cinq variantes colorées, références ZJ16496 à ZJ16500",
+        "Conçu comme bijou de mode pour femmes"
+      ],
+      "specifications": [
+        {
+          "name": "Matière",
+          "value": "Bandeau de style perles, breloque en alliage, strass"
+        },
+        {
+          "name": "Breloque",
+          "value": "Croix de style vintage avec détails en strass"
+        },
+        {
+          "name": "Taille",
+          "value": "Ajustable"
+        },
+        {
+          "name": "Variantes",
+          "value": "Colorées ; ZJ16496, ZJ16497, ZJ16498, ZJ16499, ZJ16500"
+        },
+        {
+          "name": "Catégorie",
+          "value": "Bracelets de chapelet"
+        }
+      ],
+      "applications": [
+        "Présentation en bijouterie religieuse",
+        "Sélection de cadeaux pour femmes",
+        "Accessoire de mode quotidien",
+        "Assortiment de bracelets en variantes mixtes"
+      ],
+      "faq": [
+        {
+          "question": "Quelles matières sont utilisées dans ce bracelet ?",
+          "answer": "Le bracelet associe un bandeau de style perles à une breloque croix en alliage décorée de strass."
+        },
+        {
+          "question": "Combien de variantes de couleur sont disponibles ?",
+          "answer": "Cinq variantes colorées sont proposées, référencées ZJ16496, ZJ16497, ZJ16498, ZJ16499 et ZJ16500."
+        },
+        {
+          "question": "La fermeture ajustable convient-elle à différents tours de poignet ?",
+          "answer": "La fermeture est ajustable, le bracelet est donc destiné à convenir à une gamme de tours de poignet."
+        }
+      ],
+      "pricing": {
+        "price": "0.74",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.74",
+          "max": "1.16"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bracelet à perles avec breloque croix vintage",
+          "description": "Ce bracelet ajustable associe un bandeau de style perles à une breloque croix d'aspect vintage, en alliage et rehaussée de strass. Les acheteurs peuvent choisir parmi cinq variantes colorées, chacune identifiée par son propre code de référence. La fermeture ajustable est conçue pour convenir à une gamme de tours de poignet.",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hb2cf422c71784905a45bf946766c7984w.jpg",
+            "https://sc04.alicdn.com/kf/Hcf65410cef9a4293a17bac773068f0c4G.jpg",
+            "https://sc04.alicdn.com/kf/Hccdc5adcbce141349f7e3c89ff7cfb90R.jpg",
+            "https://sc04.alicdn.com/kf/Hcb8b59d097e74fe6bfd0b43f57344b6dR.jpg",
+            "https://sc04.alicdn.com/kf/Hbf8932eeb9134e00b3e04e8a48087cf2h.jpg",
+            "https://sc04.alicdn.com/kf/H756ba8ce689447afaba985872dc88ca5a.jpg"
+          ],
+          "category": "Bracelets de chapelet",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matière",
+              "value": "Bandeau de style perles, breloque en alliage, strass"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Breloque",
+              "value": "Croix de style vintage avec détails en strass"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Taille",
+              "value": "Ajustable"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes",
+              "value": "Colorées ; ZJ16496, ZJ16497, ZJ16498, ZJ16499, ZJ16500"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Catégorie",
+              "value": "Bracelets de chapelet"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.74",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.74",
+              "maxPrice": "1.16",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quelles matières sont utilisées dans ce bracelet ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le bracelet associe un bandeau de style perles à une breloque croix en alliage décorée de strass."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien de variantes de couleur sont disponibles ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cinq variantes colorées sont proposées, référencées ZJ16496, ZJ16497, ZJ16498, ZJ16499 et ZJ16500."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "La fermeture ajustable convient-elle à différents tours de poignet ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La fermeture est ajustable, le bracelet est donc destiné à convenir à une gamme de tours de poignet."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+            "contentHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:08.786Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+            "contentHash": "7c95f8230eb1f9c36b404de89c0608d40b2afc1d9d78b600a2e8c6c5456ea10e",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:29.370Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032227973",
+      "sourceId": "1602032227973",
+      "sourceFingerprint": "88083a8d613f01abecbf9213eec54c6fd593e64b6bc0b1dda9526f8b00a003cf",
+      "locale": "fr",
+      "slug": "wholesale-zinc-alloy-rhinestone-enamel-pendant-charm-keychain-car-hanging-ornament-vintage-jewelry-accessories",
+      "title": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail",
+      "eyebrow": "Pendentif breloque et ornement suspendu de style vintage en alliage de zinc avec détails en strass et émail",
+      "summary": "Ce pendentif breloque en alliage de zinc peut servir de porte-clés ou de petit ornement suspendu. Les détails en strass et en émail lui confèrent un aspect vintage. Les acheteurs peuvent choisir parmi cinq variantes en or rose de formes et de tailles différentes, dont un modèle ovale en émail et un rectangle.",
+      "description": "Pour les acheteurs qui constituent des gammes de petits accessoires, cette breloque en alliage de zinc peut être suspendue comme ornement ou fixée à des clés comme pendentif. Les détails en strass et en émail donnent à chaque variante un caractère vintage plutôt qu'une finition métallique simple.\n\nLa gamme comprend cinq variantes en or rose. Les formes incluent un cœur serti de diamants, un ovale en émail, un ovale ajouré, un rectangle et un cœur associé à une pièce en perle. Les tailles vont d'environ 3,2 cm à 5,2 cm, ce qui permet à l'acheteur de les regrouper par forme ou par taille.",
+      "catholicContext": "Le Rosaire est une prière catholique centrée sur la contemplation des événements de la vie de Jésus-Christ et de la Vierge Marie, avec des mystères regroupés en Joyeux, Lumineux, Douloureux et Glorieux.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracelets de chapelet",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hebbe5f4dbfaf4763ac85c84e8aebb2b4r.webp",
+      "imageAlt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hebbe5f4dbfaf4763ac85c84e8aebb2b4r.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H26ef477d1d4041f497b05e89cc3c062fA.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H1c8f63f83b2e46ea9295c4e696bd7254L.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H11007c7c431a4e6c9d0a442ad0a471a2Y.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H4f214f7d61f743a69b6342c7dc3ee56dd.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Haae1da59910d4ba2b058bfa98d407f53o.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail - oval-hollow-5-2-4-2cm-rose-gold",
+          "label": "oval-hollow-5-2-4-2cm-rose-gold",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H481c85613ee54fb7a1f582242091aabbH.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail - rose-gold-love-pearl-piece",
+          "label": "rose-gold-love-pearl-piece",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H12669842a4074f2c97db079445eb572dI.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail - rectangle-4-7-3-2cm-rose-gold",
+          "label": "rectangle-4-7-3-2cm-rose-gold",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6f75462c6c634ee3be72dd4816541ae2z.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail - oval-enamel-color-5-4-2cm-rose-gold-pearl-piece",
+          "label": "oval-enamel-color-5-4-2cm-rose-gold-pearl-piece",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H54abee25ff7a4ddeba33ea20965f58a4k.webp",
+          "alt": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail - love-full-diamond-4-3cm-rose-gold",
+          "label": "love-full-diamond-4-3cm-rose-gold",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--1"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "Pendentif breloque en alliage de zinc qui sert aussi d'ornement suspendu ou de porte-clés",
+        "Détails en strass et en émail pour une finition de style vintage",
+        "Cinq variantes en or rose couvrant des formes de cœur, d'ovale et de rectangle",
+        "Tailles allant d'environ 3,2 cm à 5,2 cm selon la variante",
+        "La variante ovale en émail est associée à une pièce en perle"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau",
+          "value": "Alliage de zinc avec détails en strass et en émail"
+        },
+        {
+          "name": "Finition",
+          "value": "Or rose"
+        },
+        {
+          "name": "Variantes",
+          "value": "Love Full Diamond 4,3 cm ; Ovale émail couleur 5 x 4,2 cm avec pièce en perle ; Ovale ajouré 5,2 x 4,2 cm ; Rectangle 4,7 x 3,2 cm ; Or rose love avec pièce en perle"
+        },
+        {
+          "name": "Plage de tailles",
+          "value": "Environ 3,2 cm à 5,2 cm"
+        }
+      ],
+      "applications": [
+        "Breloque ou pendentif pour porte-clés",
+        "Ornement suspendu pour voiture",
+        "Accessoire pour sac ou tirette de fermeture éclair",
+        "Petit élément décoratif suspendu"
+      ],
+      "faq": [
+        {
+          "question": "De quoi sont faits ces breloques ?",
+          "answer": "Chaque breloque est fabriquée en alliage de zinc avec des détails en strass et en émail dans une finition or rose."
+        },
+        {
+          "question": "Combien de variantes sont disponibles et en quoi diffèrent-elles ?",
+          "answer": "Il existe cinq variantes en or rose : un modèle Love Full Diamond de 4,3 cm, un style ovale émail couleur de 5 x 4,2 cm avec une pièce en perle, un ovale ajouré de 5,2 x 4,2 cm, un rectangle de 4,7 x 3,2 cm et un style or rose love avec une pièce en perle."
+        },
+        {
+          "question": "Quelle est la plus grande taille de la gamme ?",
+          "answer": "La variante ovale ajouré est la plus grande à 5,2 x 4,2 cm, tandis que le rectangle est le plus petit à 4,7 x 3,2 cm."
+        }
+      ],
+      "pricing": {
+        "price": "0.76",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.55",
+          "max": "0.76"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Porte-clés ou ornement pendentif breloque en alliage de zinc avec strass et émail",
+          "description": "Ce pendentif breloque en alliage de zinc peut servir de porte-clés ou de petit ornement suspendu. Les détails en strass et en émail lui confèrent un aspect vintage. Les acheteurs peuvent choisir parmi cinq variantes en or rose de formes et de tailles différentes, dont un modèle ovale en émail et un rectangle.",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hebbe5f4dbfaf4763ac85c84e8aebb2b4r.jpg",
+            "https://sc04.alicdn.com/kf/H26ef477d1d4041f497b05e89cc3c062fA.jpg",
+            "https://sc04.alicdn.com/kf/H1c8f63f83b2e46ea9295c4e696bd7254L.jpg",
+            "https://sc04.alicdn.com/kf/H11007c7c431a4e6c9d0a442ad0a471a2Y.jpg",
+            "https://sc04.alicdn.com/kf/H4f214f7d61f743a69b6342c7dc3ee56dd.jpg"
+          ],
+          "category": "Bracelets de chapelet",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau",
+              "value": "Alliage de zinc avec détails en strass et en émail"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Finition",
+              "value": "Or rose"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes",
+              "value": "Love Full Diamond 4,3 cm ; Ovale émail couleur 5 x 4,2 cm avec pièce en perle ; Ovale ajouré 5,2 x 4,2 cm ; Rectangle 4,7 x 3,2 cm ; Or rose love avec pièce en perle"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Plage de tailles",
+              "value": "Environ 3,2 cm à 5,2 cm"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.76",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.55",
+              "maxPrice": "0.76",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "De quoi sont faits ces breloques ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Chaque breloque est fabriquée en alliage de zinc avec des détails en strass et en émail dans une finition or rose."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien de variantes sont disponibles et en quoi diffèrent-elles ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il existe cinq variantes en or rose : un modèle Love Full Diamond de 4,3 cm, un style ovale émail couleur de 5 x 4,2 cm avec une pièce en perle, un ovale ajouré de 5,2 x 4,2 cm, un rectangle de 4,7 x 3,2 cm et un style or rose love avec une pièce en perle."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est la plus grande taille de la gamme ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La variante ovale ajouré est la plus grande à 5,2 x 4,2 cm, tandis que le rectangle est le plus petit à 4,7 x 3,2 cm."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+            "contentHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:21.338Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+            "contentHash": "24a164c8ab5892977f06dd19da1bfd4b8069e2846ff03ee059efa2d48d63e7a6",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:34.364Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032375137",
+      "sourceId": "1602032375137",
+      "sourceFingerprint": "c187308ec31bb14e5e441c9778d4db1c6f7f84d1f429afa659a8028f9a99bc6a",
+      "locale": "fr",
+      "slug": "catholic-christmas-eve-wooden-hanging-plaque-decoration-party-holiday-gift-wholesale-wood-craft-ornament",
+      "title": "Plaque suspendue en bois catholique de veille de Noël",
+      "eyebrow": "Décoration de plaque suspendue en bois catholique de veille de Noël",
+      "summary": "Une plaque suspendue en bois peinte arborant un thème catholique de veille de Noël. Fabriquée à la main en bois, elle convient à la décoration des fêtes, aux cadeaux ou aux assortiments d'articles artisanaux. La plaque est produite dans le Zhejiang, en Chine, et est disponible pour les commandes en gros.",
+      "description": "Cette plaque suspendue en bois porte un thème catholique de veille de Noël, ce qui en fait une pièce ciblée pour les présentoirs de fêtes. La plaque est fabriquée à la main et peinte à la main, la finition peinte donnant à chaque pièce son détail de surface. La construction en bois la maintient dans la catégorie des ornements et plaques pour la décoration saisonnière. La plaque est fabriquée dans le Zhejiang, en Chine, et est proposée à l'achat en gros. Elle peut être suspendue dans le cadre de la décoration de Noël ou incluse dans un assortiment de cadeaux religieux.",
+      "catholicContext": "Le Catéchisme catholique reconnaît les dévotions populaires, telles que le Rosaire et les médailles, comme des formes de piété qui entourent la vie sacramentelle sans remplacer la vie liturgique de l'Église.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ornements",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAFBTMb-AOXiPwuEY8CGNF94",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H1e24cc0f146949ee80d710da4fbcb4346.webp",
+      "imageAlt": "Plaque suspendue en bois catholique de veille de Noël",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H1e24cc0f146949ee80d710da4fbcb4346.webp",
+          "alt": "Plaque suspendue en bois catholique de veille de Noël"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H485e7e2802f44f9abbad2b7984bf4d9cS.webp",
+          "alt": "Plaque suspendue en bois catholique de veille de Noël"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb06caf99b4e84ea7a7af15eae642fc6bF.webp",
+          "alt": "Plaque suspendue en bois catholique de veille de Noël"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H86a19d672d724f8b81032b82e0171bd0L.webp",
+          "alt": "Plaque suspendue en bois catholique de veille de Noël"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H2956d9afc91f44cb84a1ebd1f29a8121R.webp",
+          "alt": "Plaque suspendue en bois catholique de veille de Noël"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8b6b4a",
+      "features": [
+        "Construction en bois",
+        "Fabriquée à la main",
+        "Finition peinte",
+        "Thème catholique de veille de Noël",
+        "Format plaque suspendue"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau",
+          "value": "Bois"
+        },
+        {
+          "name": "Type de produit",
+          "value": "Plaque"
+        },
+        {
+          "name": "Technique",
+          "value": "Peinte"
+        },
+        {
+          "name": "Caractéristique",
+          "value": "Fabriquée à la main"
+        },
+        {
+          "name": "Thème",
+          "value": "Religieux"
+        },
+        {
+          "name": "Lieu d'origine",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Décoration pour les fêtes de Noël",
+        "Cadeau religieux",
+        "Décoration intérieure",
+        "Assortiment d'ornements artisanaux"
+      ],
+      "faq": [
+        {
+          "question": "De quel matériau est faite la plaque suspendue en bois catholique de veille de Noël ?",
+          "answer": "La plaque est fabriquée en bois."
+        },
+        {
+          "question": "La plaque est-elle fabriquée à la main et peinte ?",
+          "answer": "Oui, la plaque est fabriquée à la main et présente une finition peinte."
+        },
+        {
+          "question": "Où la plaque est-elle produite ?",
+          "answer": "Le lieu d'origine est le Zhejiang, en Chine (CN;ZHE)."
+        }
+      ],
+      "pricing": {
+        "price": "1.35",
+        "regularPrice": "1.35",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.98",
+          "max": "1.35"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Plaque suspendue en bois catholique de veille de Noël",
+          "description": "Une plaque suspendue en bois peinte arborant un thème catholique de veille de Noël. Fabriquée à la main en bois, elle convient à la décoration des fêtes, aux cadeaux ou aux assortiments d'articles artisanaux. La plaque est produite dans le Zhejiang, en Chine, et est disponible pour les commandes en gros.",
+          "sku": "ALI-AAFBTMb-AOXiPwuEY8CGNF94",
+          "image": [
+            "https://sc04.alicdn.com/kf/H1e24cc0f146949ee80d710da4fbcb4346.jpg",
+            "https://sc04.alicdn.com/kf/H485e7e2802f44f9abbad2b7984bf4d9cS.jpg",
+            "https://sc04.alicdn.com/kf/Hb06caf99b4e84ea7a7af15eae642fc6bF.jpg",
+            "https://sc04.alicdn.com/kf/H86a19d672d724f8b81032b82e0171bd0L.jpg",
+            "https://sc04.alicdn.com/kf/H2956d9afc91f44cb84a1ebd1f29a8121R.jpg"
+          ],
+          "category": "Ornements",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau",
+              "value": "Bois"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de produit",
+              "value": "Plaque"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Technique",
+              "value": "Peinte"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Caractéristique",
+              "value": "Fabriquée à la main"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Thème",
+              "value": "Religieux"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lieu d'origine",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.35",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.98",
+              "maxPrice": "1.35",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "De quel matériau est faite la plaque suspendue en bois catholique de veille de Noël ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La plaque est fabriquée en bois."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "La plaque est-elle fabriquée à la main et peinte ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, la plaque est fabriquée à la main et présente une finition peinte."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Où la plaque est-elle produite ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le lieu d'origine est le Zhejiang, en Chine (CN;ZHE)."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+            "contentHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:17.300Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+            "contentHash": "f2de283a475eb43f060eb0462cdb48528bb51ecd064fe6581997e48567269669",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:37.168Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032278674",
+      "sourceId": "1602032278674",
+      "sourceFingerprint": "0506929a1e1144f95d6296b1324c5cceebd06f4f0db739f21b6ec958295bc5e4",
+      "locale": "fr",
+      "slug": "wholesale-stainless-steel-square-photo-locket-adjustable-pull-chain-bracelet-fashion-jewelry-women-men-gift",
+      "title": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros",
+      "eyebrow": "Bracelets de chapelet",
+      "summary": "Bracelet à chaîne ajustable à tirette avec boucle photo carrée en acier inoxydable, vente en gros, bijoux fantaisie pour femme et homme, cadeau",
+      "description": "Bracelet à chaîne ajustable à tirette avec boucle photo carrée en acier inoxydable, vente en gros, bijoux fantaisie pour femme et homme, cadeau",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracelets de chapelet",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H66f91b0ef41b49718afd1cd93128b49ed.webp",
+      "imageAlt": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H66f91b0ef41b49718afd1cd93128b49ed.webp",
+          "alt": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/He90181c1cda04fe58fad255c2224490fU.webp",
+          "alt": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6066425ff0964df8a3e98239419f3fa0f.webp",
+          "alt": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd11352cb6da64079b5755bbfb3c5c8e30.webp",
+          "alt": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H886aec1d8b784b94baa70d61d3a8765ff.webp",
+          "alt": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha1d64554ea0143e5a0688d9dc1dc2e8f2.webp",
+          "alt": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H73a05fd6ba21427ca1a550082375898dt.webp",
+          "alt": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros - gold-1",
+          "label": "gold-1",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbb12c12fc4344941b4e6e30e358d5fc0Q.webp",
+          "alt": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros - silver-2",
+          "label": "silver-2",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL-V--2"
+        }
+      ],
+      "accent": "#6f7c72",
+      "features": [
+        "Variante : Gold-1, Silver-2"
+      ],
+      "specifications": [
+        {
+          "name": "Variante",
+          "value": "Gold-1, Silver-2"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "1.23",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.23",
+          "max": "1.50"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Boucle photo carrée en acier inoxydable avec chaîne ajustable à tirette, vente en gros",
+          "description": "Bracelet à chaîne ajustable à tirette avec boucle photo carrée en acier inoxydable, vente en gros, bijoux fantaisie pour femme et homme, cadeau",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL",
+          "image": [
+            "https://sc04.alicdn.com/kf/H66f91b0ef41b49718afd1cd93128b49ed.jpg",
+            "https://sc04.alicdn.com/kf/He90181c1cda04fe58fad255c2224490fU.jpg",
+            "https://sc04.alicdn.com/kf/H6066425ff0964df8a3e98239419f3fa0f.jpg",
+            "https://sc04.alicdn.com/kf/Hd11352cb6da64079b5755bbfb3c5c8e30.jpg",
+            "https://sc04.alicdn.com/kf/H886aec1d8b784b94baa70d61d3a8765ff.jpg",
+            "https://sc04.alicdn.com/kf/Ha1d64554ea0143e5a0688d9dc1dc2e8f2.jpg"
+          ],
+          "category": "Bracelets de chapelet",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variante",
+              "value": "Gold-1, Silver-2"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.23",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.23",
+              "maxPrice": "1.50",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+            "contentHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:35.206Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+            "contentHash": "c7f0d8aa64fb8a3dd13f4fec0dc72648bff962240a14374669b877628761a9ff",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:38.787Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602033163746",
+      "sourceId": "1602033163746",
+      "sourceFingerprint": "0bc82ff7250fba80ad5db90cf8bc920b85305b9d7a7f541b50bbb70dc61ccc44",
+      "locale": "fr",
+      "slug": "wholesale-wooden-animal-figurine-2d-printed-desktop-home-decoration-ornament-gift-love-style",
+      "title": "Ornement en forme d'animal en bois imprimé en 2D par UV",
+      "eyebrow": "Figurine animalière en bois imprimée en 2D par UV",
+      "summary": "Une figurine animalière en bois décorée par impression UV 2D, conçue pour l'exposition sur un bureau et à la maison. L'image imprimée à plat repose sur un corps en bois, conférant à l'ornement une construction légère et écologique. Il fait office de petit accent décoratif, d'article souvenir ou de cadeau pour les occasions festives et quotidiennes.",
+      "description": "Cette figurine animalière est découpée dans le bois et finie par impression UV 2D : le motif est donc imprimé directement sur la surface du bois, sans couche rapportée. Il en résulte un ornement graphique à plat qui conserve l'aspect naturel du support en bois tout en portant un motif animalier imprimé bien net.\n\nComme il s'agit d'une décoration de bureau de petit format, la pièce convient au placement sur comptoir, étagère et plateau de table dans les maisons, les bureaux et les présentoirs de vente. Le matériau bois écologique et la finition imprimée en font un choix pratique pour les assortiments de cadeaux et de souvenirs, y compris les programmes saisonniers. Il ne s'agit pas d'une figurine sculptée en trois dimensions ; les acheteurs doivent donc prévoir le format imprimé 2D à plat pour définir leurs attentes.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ornements",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAFATMb-AOXiPwuEY8CGOFf7",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hf19aa67f2b91479b90dd9987548d2a46D.webp",
+      "imageAlt": "Ornement en forme d'animal en bois imprimé en 2D par UV",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hf19aa67f2b91479b90dd9987548d2a46D.webp",
+          "alt": "Ornement en forme d'animal en bois imprimé en 2D par UV"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H98f0f917c71645b0a73c29e31fcf0412s.webp",
+          "alt": "Ornement en forme d'animal en bois imprimé en 2D par UV"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hfe733b59778d4a80b02b79e451639afaq.webp",
+          "alt": "Ornement en forme d'animal en bois imprimé en 2D par UV"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hf0356fb997ca483e9b1574c7fe085940T.webp",
+          "alt": "Ornement en forme d'animal en bois imprimé en 2D par UV"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha4ec2db31ba047678adb555cb259a370W.webp",
+          "alt": "Ornement en forme d'animal en bois imprimé en 2D par UV"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#9a6b63",
+      "features": [
+        "Construction en bois avec un motif animalier imprimé en 2D par UV",
+        "Graphique imprimé à plat, et non une figurine sculptée en trois dimensions",
+        "Matériau bois écologique",
+        "Conçu pour la décoration de bureau et de la maison",
+        "Thème animalier adapté aux assortiments de cadeaux et de souvenirs"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau",
+          "value": "Bois"
+        },
+        {
+          "name": "Type de produit",
+          "value": "Figurine"
+        },
+        {
+          "name": "Technique",
+          "value": "Impression UV"
+        },
+        {
+          "name": "Format d'impression",
+          "value": "2D"
+        },
+        {
+          "name": "Thème",
+          "value": "Animal"
+        },
+        {
+          "name": "Caractéristique",
+          "value": "Écologique"
+        },
+        {
+          "name": "Lieu d'origine",
+          "value": "Zhejiang, Chine"
+        }
+      ],
+      "applications": [
+        "Décoration de bureau et d'étagère dans les maisons et les bureaux",
+        "Articles cadeaux et souvenirs",
+        "Assortiments de présentoirs saisonniers et festifs",
+        "Accents décoratifs pour mariages et événements"
+      ],
+      "faq": [
+        {
+          "question": "S'agit-il d'une figurine sculptée en trois dimensions ?",
+          "answer": "Non. Les caractéristiques du produit indiquent une impression UV 2D sur une figurine en bois : le motif animalier est donc une image imprimée à plat sur un corps en bois, et non une sculpture taillée en trois dimensions."
+        },
+        {
+          "question": "Quel matériau et quelle méthode d'impression sont utilisés ?",
+          "answer": "La figurine est fabriquée en bois et décorée par impression UV, un procédé qui fixe le motif imprimé sur la surface. Le matériau bois est indiqué comme écologique."
+        },
+        {
+          "question": "Où la figurine est-elle fabriquée ?",
+          "answer": "Le lieu d'origine indiqué est le Zhejiang, en Chine (CN;ZHE)."
+        }
+      ],
+      "pricing": {
+        "price": "1.50",
+        "regularPrice": "1.50",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.08",
+          "max": "1.50"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Ornement en forme d'animal en bois imprimé en 2D par UV",
+          "description": "Une figurine animalière en bois décorée par impression UV 2D, conçue pour l'exposition sur un bureau et à la maison. L'image imprimée à plat repose sur un corps en bois, conférant à l'ornement une construction légère et écologique. Il fait office de petit accent décoratif, d'article souvenir ou de cadeau pour les occasions festives et quotidiennes.",
+          "sku": "ALI-AAFATMb-AOXiPwuEY8CGOFf7",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hf19aa67f2b91479b90dd9987548d2a46D.jpg",
+            "https://sc04.alicdn.com/kf/H98f0f917c71645b0a73c29e31fcf0412s.jpg",
+            "https://sc04.alicdn.com/kf/Hfe733b59778d4a80b02b79e451639afaq.jpg",
+            "https://sc04.alicdn.com/kf/Hf0356fb997ca483e9b1574c7fe085940T.jpg",
+            "https://sc04.alicdn.com/kf/Ha4ec2db31ba047678adb555cb259a370W.jpg"
+          ],
+          "category": "Ornements",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau",
+              "value": "Bois"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de produit",
+              "value": "Figurine"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Technique",
+              "value": "Impression UV"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Format d'impression",
+              "value": "2D"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Thème",
+              "value": "Animal"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Caractéristique",
+              "value": "Écologique"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lieu d'origine",
+              "value": "Zhejiang, Chine"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.50",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.08",
+              "maxPrice": "1.50",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "S'agit-il d'une figurine sculptée en trois dimensions ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. Les caractéristiques du produit indiquent une impression UV 2D sur une figurine en bois : le motif animalier est donc une image imprimée à plat sur un corps en bois, et non une sculpture taillée en trois dimensions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quel matériau et quelle méthode d'impression sont utilisés ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La figurine est fabriquée en bois et décorée par impression UV, un procédé qui fixe le motif imprimé sur la surface. Le matériau bois est indiqué comme écologique."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Où la figurine est-elle fabriquée ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le lieu d'origine indiqué est le Zhejiang, en Chine (CN;ZHE)."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+            "contentHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:30.056Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+            "contentHash": "a8a4b85f656a918219cc3dcf3612b4957541e0e862ff7607e76112e1b1d45c27",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:42.443Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601591889447",
+      "sourceId": "1601591889447",
+      "sourceFingerprint": "b1dbf3b67485a393b113ba833b6418f318dc2990416373ec12f5e8fc3cf65f4c",
+      "locale": "fr",
+      "slug": "zinc-alloy-gold-plated-lobster-clasp-diy-jewelry-accessories-necklace-clasp-bracelet-keychain-pendant-full-specifications",
+      "title": "Fermoir mousqueton en alliage de zinc plaqué or",
+      "eyebrow": "Fermoir mousqueton en alliage de zinc plaqué or",
+      "summary": "Ce fermoir mousqueton en alliage de zinc plaqué or est doté d'une fermeture à ressort pour une fixation sûre. Il est disponible en onze tailles de 10 mm à 34 mm, adaptées aussi bien aux bracelets délicats qu'aux porte-clés. Ce fermoir est un composant pratique pour le montage et la réparation de bijoux.",
+      "description": "La finition plaquée or confère à ce fermoir mousqueton en alliage de zinc un aspect brillant et poli qui s'accorde bien avec les chaînes et fournitures dorées. Sa fermeture à ressort s'ouvre en douceur et se referme d'un clic, ce qui en fait un choix fiable pour les colliers et bracelets nécessitant une fermeture sûre. Le fermoir est disponible en tailles de 10 mm à 34 mm, afin de l'assortir à différentes épaisseurs de cordon, de chaîne ou de fil. Utilisez-le pour la création de bijoux DIY, les porte-clés, la fixation de pendentifs et les projets créatifs en général. La base en alliage de zinc offre une durabilité pour un usage quotidien, tandis que le placage or ajoute une touche décorative.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accessoires",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAHJTMb-AOXiPwuEY8Fg9oQ-",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H9b58d16c6a0a4984afd04eaa20def770s.webp",
+      "imageAlt": "Fermoir mousqueton en alliage de zinc plaqué or",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9b58d16c6a0a4984afd04eaa20def770s.webp",
+          "alt": "Fermoir mousqueton en alliage de zinc plaqué or"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H59922f225ef24ccf930b01cc5f2e08b4E.webp",
+          "alt": "Fermoir mousqueton en alliage de zinc plaqué or"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H3095ebb2d0f440bfbfb634d86cc8cb04c.webp",
+          "alt": "Fermoir mousqueton en alliage de zinc plaqué or"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H4baa3f3f494342cb8103ae165e45197dJ.webp",
+          "alt": "Fermoir mousqueton en alliage de zinc plaqué or"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H8fb29fb053e44e478a11ceefdf396ebau.webp",
+          "alt": "Fermoir mousqueton en alliage de zinc plaqué or"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9b58d16c6a0a4984afd04eaa20def770s.webp",
+          "alt": "Fermoir mousqueton en alliage de zinc plaqué or - 23 mm",
+          "label": "23 mm",
+          "sku": "ALI-AAHJTMb-AOXiPwuEY8Fg9oQ--V--8"
+        }
+      ],
+      "accent": "#7a6d92",
+      "features": [
+        "Construction en alliage de zinc plaqué or",
+        "Fermeture à ressort pour une fixation sûre",
+        "Disponible en 11 tailles de 10 mm à 34 mm",
+        "Adapté aux colliers, bracelets, porte-clés et pendentifs",
+        "Finition dorée brillante qui complète les fournitures dorées"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau",
+          "value": "Alliage de zinc"
+        },
+        {
+          "name": "Finition",
+          "value": "Plaqué or"
+        },
+        {
+          "name": "Tailles disponibles",
+          "value": "10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm, 34 mm"
+        },
+        {
+          "name": "Type de fermoir",
+          "value": "Fermoir mousqueton"
+        }
+      ],
+      "applications": [
+        "Création de colliers DIY",
+        "Montage de bracelets",
+        "Fixation de porte-clés",
+        "Suspension de pendentifs"
+      ],
+      "faq": [
+        {
+          "question": "Quelles tailles sont disponibles pour ce fermoir mousqueton ?",
+          "answer": "Le fermoir est disponible en 10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm et 34 mm."
+        },
+        {
+          "question": "En quel matériau le fermoir est-il fabriqué ?",
+          "answer": "Il est fabriqué en alliage de zinc avec une finition plaquée or."
+        },
+        {
+          "question": "Ce fermoir peut-il être utilisé pour des porte-clés ?",
+          "answer": "Oui, le fermoir mousqueton convient à la fixation de porte-clés ainsi qu'à la création de bijoux."
+        }
+      ],
+      "pricing": {
+        "price": "0.03",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.03",
+          "max": "0.19"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Fermoir mousqueton en alliage de zinc plaqué or",
+          "description": "Ce fermoir mousqueton en alliage de zinc plaqué or est doté d'une fermeture à ressort pour une fixation sûre. Il est disponible en onze tailles de 10 mm à 34 mm, adaptées aussi bien aux bracelets délicats qu'aux porte-clés. Ce fermoir est un composant pratique pour le montage et la réparation de bijoux.",
+          "sku": "ALI-AAHJTMb-AOXiPwuEY8Fg9oQ-",
+          "image": [
+            "https://sc04.alicdn.com/kf/H9b58d16c6a0a4984afd04eaa20def770s.png",
+            "https://sc04.alicdn.com/kf/H59922f225ef24ccf930b01cc5f2e08b4E.jpg",
+            "https://sc04.alicdn.com/kf/H3095ebb2d0f440bfbfb634d86cc8cb04c.jpg",
+            "https://sc04.alicdn.com/kf/H4baa3f3f494342cb8103ae165e45197dJ.png",
+            "https://sc04.alicdn.com/kf/H8fb29fb053e44e478a11ceefdf396ebau.png"
+          ],
+          "category": "Accessoires",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau",
+              "value": "Alliage de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Finition",
+              "value": "Plaqué or"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tailles disponibles",
+              "value": "10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm, 34 mm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de fermoir",
+              "value": "Fermoir mousqueton"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.03",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.03",
+              "maxPrice": "0.19",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quelles tailles sont disponibles pour ce fermoir mousqueton ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le fermoir est disponible en 10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm et 34 mm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "En quel matériau le fermoir est-il fabriqué ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il est fabriqué en alliage de zinc avec une finition plaquée or."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ce fermoir peut-il être utilisé pour des porte-clés ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, le fermoir mousqueton convient à la fixation de porte-clés ainsi qu'à la création de bijoux."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+            "contentHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:29.214Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+            "contentHash": "dc61af812e170b888351c83c42ec4a2a900ecc829b966c0f5c34673435bbe4e4",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:45.497Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602033254816",
+      "sourceId": "1602033254816",
+      "sourceFingerprint": "f4799565609052c0c2f6997627093084933f430e26dbffd13bd65df878099d43",
+      "locale": "fr",
+      "slug": "wholesale-zinc-alloy-artificial-stone-cross-pendant-charm-bohemian-necklace-diy-jewelry-accessories-women-men-unisex",
+      "title": "Breloque pendentif croix en alliage de zinc et pierre artificielle",
+      "eyebrow": "Breloque pendentif croix en alliage de zinc et pierre artificielle pour bijoux DIY",
+      "summary": "Une breloque pendentif croix fabriquée en alliage de zinc et pierre artificielle, destinée à la fabrication de bijoux DIY et au montage de colliers. Les acheteurs choisissent parmi treize variantes listées : douze bleues et une blanche. La breloque convient aux créations unisexes, ainsi la même pièce peut être utilisée dans les lignes homme et femme.",
+      "description": "Cette breloque pendentif croix associe un support en alliage de zinc à une pierre artificielle. Le produit est proposé pour la fabrication de bijoux DIY et de colliers ; les acheteurs fournissent eux-mêmes la chaîne, le cordon ou les fournitures ; la breloque est le composant pendentif et non un collier fini.\n\nLes variantes sont identifiées par code : douze options bleues (Blue-A39321, Blue-A40019, Blue-A40026, Blue-A40027, Blue-A40028, Blue-A40050, Blue-A41812, Blue-A90256, Blue-A91903, Blue-B29337, Blue-B29340 et Blue-B72046) et une option blanche (White-A62786). Le titre décrit le style comme bohème et unisexe, ce qui compte lors de la comparaison avec des formats de pendentifs plus stricts.\n\nLe titre mentionne un pendentif croix simple, sans corpus représenté ; les acheteurs recherchant un crucifix doivent donc confirmer le design avant de commander.",
+      "catholicContext": "Une croix simple, et non un crucifix, puisque le produit est décrit uniquement comme un pendentif croix sans corpus du Christ indiqué ; les deux termes ne sont pas interchangeables.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accessoires",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hfbd5a0659c99420892d71640d439f4b45.webp",
+      "imageAlt": "Breloque pendentif croix en alliage de zinc et pierre artificielle",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hfbd5a0659c99420892d71640d439f4b45.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H17cb47c1dc3444a495f455d0f9d60d63v.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6a57146a2b354a0c866eed3e333545fdl.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Habbc2fa4d85045d5a7ca17ae719c843d8.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H22e6130415ae4391933950675002cb9e9.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H51c90c5760344c52a009a7a9ecaf5ee6E.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-b29337",
+          "label": "blue-b29337",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--12"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H4c09c8e31541454ab4cb1b1e64a94d56k.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-a91903",
+          "label": "blue-a91903",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--13"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9aaed03069ce433296f2290912648e9aS.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-a40019",
+          "label": "blue-a40019",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H40fb3c47c1274712a1c35481c473442d7.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-a40026",
+          "label": "blue-a40026",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H83cfb1c9a2b441f594e5bcaf5b82e1d6y.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-a41812",
+          "label": "blue-a41812",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H3954d91b46634556b6a4f20cbd45f2b4r.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-a40050",
+          "label": "blue-a40050",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--10"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H54deecf8cd54435982e92441ed7c58cfd.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-a40027",
+          "label": "blue-a40027",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--11"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha1664c8462884f2ab7b5537f88c0fc4es.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-a39321",
+          "label": "blue-a39321",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--8"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hacaeb2110c9342d1abeba582263f40c2f.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - white-a62786",
+          "label": "white-a62786",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--9"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H221e90e5df774e8c89b978f799530f9ab.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-b29340",
+          "label": "blue-b29340",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H209c5df3527c417e8765201163a0f2a0Z.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-b72046",
+          "label": "blue-b72046",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H59423edbb31c459eb7532b48bdebca77K.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-a90256",
+          "label": "blue-a90256",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H5e09503194ef41838ccdd03ad624396cB.webp",
+          "alt": "Breloque pendentif croix en alliage de zinc et pierre artificielle - blue-a40028",
+          "label": "blue-a40028",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--5"
+        }
+      ],
+      "accent": "#8a7b55",
+      "features": [
+        "Construction en alliage de zinc et pierre artificielle",
+        "Breloque pendentif croix pour fabrication de bijoux DIY et de colliers",
+        "Treize variantes listées : douze bleues et une blanche",
+        "Variantes bleues identifiées par les codes A39321, A40019, A40026, A40027, A40028, A40050, A41812, A90256, A91903, B29337, B29340 et B72046",
+        "Variante blanche listée sous White-A62786",
+        "Décrite comme bohème et unisexe"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau",
+          "value": "Alliage de zinc et pierre artificielle"
+        },
+        {
+          "name": "Type de produit",
+          "value": "Breloque pendentif croix"
+        },
+        {
+          "name": "Utilisation prévue",
+          "value": "Bijoux DIY et accessoires de colliers"
+        },
+        {
+          "name": "Nombre de variantes",
+          "value": "13 listées (12 bleues, 1 blanche)"
+        },
+        {
+          "name": "Codes des variantes bleues",
+          "value": "A39321, A40019, A40026, A40027, A40028, A40050, A41812, A90256, A91903, B29337, B29340, B72046"
+        },
+        {
+          "name": "Code de la variante blanche",
+          "value": "A62786"
+        },
+        {
+          "name": "Style décrit",
+          "value": "Bohème, unisexe"
+        }
+      ],
+      "applications": [
+        "Montage de colliers DIY",
+        "Composants de fabrication de bijoux",
+        "Créations de bijoux unisexes",
+        "Pièces pendentifs de style bohème"
+      ],
+      "faq": [
+        {
+          "question": "De quoi est faite la breloque pendentif croix ?",
+          "answer": "La breloque est décrite comme étant en alliage de zinc avec pierre artificielle. Aucun type de pierre, placage ou finition n'est précisé dans les informations produit."
+        },
+        {
+          "question": "Combien de variantes sont disponibles ?",
+          "answer": "Treize variantes sont listées : douze bleues et une blanche. Chacune est identifiée par un code, comme Blue-A39321 ou White-A62786."
+        },
+        {
+          "question": "S'agit-il d'un crucifix ou d'une croix simple ?",
+          "answer": "Le produit est décrit comme une breloque pendentif croix, et aucun corpus du Christ n'est indiqué. Les acheteurs qui ont besoin d'un crucifix doivent confirmer le design avant de commander."
+        }
+      ],
+      "pricing": {
+        "price": "0.40",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.40",
+          "max": "1.37"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Breloque pendentif croix en alliage de zinc et pierre artificielle",
+          "description": "Une breloque pendentif croix fabriquée en alliage de zinc et pierre artificielle, destinée à la fabrication de bijoux DIY et au montage de colliers. Les acheteurs choisissent parmi treize variantes listées : douze bleues et une blanche. La breloque convient aux créations unisexes, ainsi la même pièce peut être utilisée dans les lignes homme et femme.",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hfbd5a0659c99420892d71640d439f4b45.jpg",
+            "https://sc04.alicdn.com/kf/H17cb47c1dc3444a495f455d0f9d60d63v.jpg",
+            "https://sc04.alicdn.com/kf/H6a57146a2b354a0c866eed3e333545fdl.jpg",
+            "https://sc04.alicdn.com/kf/Habbc2fa4d85045d5a7ca17ae719c843d8.jpg",
+            "https://sc04.alicdn.com/kf/H22e6130415ae4391933950675002cb9e9.jpg"
+          ],
+          "category": "Accessoires",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau",
+              "value": "Alliage de zinc et pierre artificielle"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de produit",
+              "value": "Breloque pendentif croix"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Utilisation prévue",
+              "value": "Bijoux DIY et accessoires de colliers"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Nombre de variantes",
+              "value": "13 listées (12 bleues, 1 blanche)"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Codes des variantes bleues",
+              "value": "A39321, A40019, A40026, A40027, A40028, A40050, A41812, A90256, A91903, B29337, B29340, B72046"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Code de la variante blanche",
+              "value": "A62786"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style décrit",
+              "value": "Bohème, unisexe"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.40",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.40",
+              "maxPrice": "1.37",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "De quoi est faite la breloque pendentif croix ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La breloque est décrite comme étant en alliage de zinc avec pierre artificielle. Aucun type de pierre, placage ou finition n'est précisé dans les informations produit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien de variantes sont disponibles ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Treize variantes sont listées : douze bleues et une blanche. Chacune est identifiée par un code, comme Blue-A39321 ou White-A62786."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "S'agit-il d'un crucifix ou d'une croix simple ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le produit est décrit comme une breloque pendentif croix, et aucun corpus du Christ n'est indiqué. Les acheteurs qui ont besoin d'un crucifix doivent confirmer le design avant de commander."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+            "contentHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:30.099Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+            "contentHash": "196ffad8cdb081a7327f5ccc07e85f74962d31626a28ec1c402cd7a8feb530ee",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:50.220Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602033259219",
+      "sourceId": "1602033259219",
+      "sourceFingerprint": "417c4b8274b207f7d5d00e431755547aa6275447ef42d95c89f088d20ac8e667",
+      "locale": "fr",
+      "slug": "christmas-wooden-nativity-scene-manger-led-light-home-decor-ornament-wholesale-crafts",
+      "title": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison",
+      "eyebrow": "Ornements",
+      "summary": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison, ornement, artisanat de gros",
+      "description": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison, ornement, artisanat de gros",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ornements",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hb25f3f3a511b48dfaa1e8f0a8384b331W.webp",
+      "imageAlt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb25f3f3a511b48dfaa1e8f0a8384b331W.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hef91e746b7c84e72ac8560416edde88bb.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbf26edec432d4014875d342640f665f7W.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hfbc21c5447514e5c88321939b23a8932e.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb20db9beb0ec4ceab292404333ce8a66h.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H2a1363c66bb643fabfdf6b9b329be2edh.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H699cc451fd62499699e3f0e87c260fdeR.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison - luminous-medium-manger",
+          "label": "luminous-medium-manger",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd832da36acbf430286c8c0edf208166c7.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison - luminous-large-manger-b",
+          "label": "luminous-large-manger-b",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hf7de1448dfcb46aab6e1359e90fd859cM.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison - non-luminous-large-manger-b",
+          "label": "non-luminous-large-manger-b",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hc44907f0148347dfbabfe587404179fam.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison - non-luminous-large-manger-a",
+          "label": "non-luminous-large-manger-a",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hcba0ce06c1814f7b814a0c5881dbae07u.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison - non-luminous-trumpet-manger",
+          "label": "non-luminous-trumpet-manger",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6bb1537d288a420e804aac8dc9227f739.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison - non-luminous-medium-manger",
+          "label": "non-luminous-medium-manger",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha24495214960466bbc5975f95b534ba1f.webp",
+          "alt": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison - luminous-large-manger-a",
+          "label": "luminous-large-manger-a",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--1"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "Variante : Grande étable lumineuse A, Grande étable lumineuse B, Étable moyenne lumineuse, Grande étable non lumineuse A, Grande étable non lumineuse B, Étable moyenne non lumineuse, Étable avec trompette non lumineuse"
+      ],
+      "specifications": [
+        {
+          "name": "Variante",
+          "value": "Grande étable lumineuse A, Grande étable lumineuse B, Étable moyenne lumineuse, Grande étable non lumineuse A, Grande étable non lumineuse B, Étable moyenne non lumineuse, Étable avec trompette non lumineuse"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "3.39",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.39",
+          "max": "13.52"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison",
+          "description": "Crèche de Noël en bois avec étable et lumière LED, décoration de maison, ornement, artisanat de gros",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hb25f3f3a511b48dfaa1e8f0a8384b331W.jpg",
+            "https://sc04.alicdn.com/kf/Hef91e746b7c84e72ac8560416edde88bb.jpg",
+            "https://sc04.alicdn.com/kf/Hbf26edec432d4014875d342640f665f7W.jpg",
+            "https://sc04.alicdn.com/kf/Hfbc21c5447514e5c88321939b23a8932e.jpg",
+            "https://sc04.alicdn.com/kf/Hb20db9beb0ec4ceab292404333ce8a66h.jpg",
+            "https://sc04.alicdn.com/kf/H2a1363c66bb643fabfdf6b9b329be2edh.jpg"
+          ],
+          "category": "Ornements",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variante",
+              "value": "Grande étable lumineuse A, Grande étable lumineuse B, Étable moyenne lumineuse, Grande étable non lumineuse A, Grande étable non lumineuse B, Étable moyenne non lumineuse, Étable avec trompette non lumineuse"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.39",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.39",
+              "maxPrice": "13.52",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+            "contentHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:51.084Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+            "contentHash": "40b0f6a282af980cfb9ee2ad46e3121c3f33d12e0a9bbde0c199702de5da446e",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:52.566Z",
             "model": "deepseek-v4-flash"
           }
         }

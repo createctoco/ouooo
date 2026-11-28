@@ -2,13 +2,18 @@
   "schemaVersion": 3,
   "locale": "it",
   "sourceLocale": "en",
-  "sourceCatalogHash": "efff2b5301ddceb1aac31d9496624ec6924cf0580ea3f9d8e81d5e2227edfbc0",
-  "generatedAt": "2026-11-26T22:41:33.823Z",
+  "sourceCatalogHash": "8565b130796ff672f3a15833b536de05cf8f2943168c0dc799da3cd2bf96a3d3",
+  "generatedAt": "2026-11-28T21:30:17.379Z",
   "sync": {
     "mode": "incremental",
-    "cursor": "2026-11-25T22:52:04.717Z",
+    "cursor": "2026-11-27T22:24:54.398Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602033163746",
+      "1601591889447",
+      "1602033254816",
+      "1602033259219"
+    ],
     "deletedProductIds": [
       "AAHyTG7BAOVioqqEY6eonUzd",
       "AAHcTG7BAOVioqqEY6eepIEV",
@@ -30,12 +35,23 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1087,
+    "ready": 1097,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1087,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 10,
+    "generatedProductIds": [
+      "1601496647677",
+      "1602032339071",
+      "1602032292579",
+      "1602032227973",
+      "1602032375137",
+      "1602032278674",
+      "1602033163746",
+      "1601591889447",
+      "1602033254816",
+      "1602033259219"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 7,
     "dropped": 0,
@@ -255620,6 +255636,2300 @@
             "contentHash": "f086cbc8f82b2d52c74f47bbe9a66ed63ccae592f0b1e0d435ec9ba6275e7b4e",
             "attempts": 1,
             "updatedAt": "2026-11-25T22:54:33.302Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601496647677",
+      "sourceId": "1601496647677",
+      "sourceFingerprint": "d4814e1cd2319976e572ee93a6100476cd315a5812b55861242bb09dc0188f06",
+      "locale": "it",
+      "slug": "catholic-rosary-beads-made-of-stainless-steel-womens-bracelet-copper-color-gold-plated-non-fading-color-retaining",
+      "title": "Bracciale rosario in acciaio inossidabile placcato oro",
+      "eyebrow": "Bracciale rosario",
+      "summary": "Questo bracciale rosario unisce una calda finitura color rame-oro a una struttura in acciaio inossidabile. La superficie placcata oro è progettata per resistere allo sbiadimento e il bracciale è disponibile in tre varianti. La sua forma compatta lo rende un accessorio devozionale da indossare.",
+      "description": "Un bracciale rosario in tonalità rame-oro, realizzato in acciaio inossidabile e rifinito con placcatura oro. La tenuta del colore, che non sbiadisce, contribuisce a mantenere nel tempo l'aspetto metallico caldo. Disponibile in tre varianti—Gold 3, Gold-1 e Gold-2—il bracciale offre una scelta di stili nella stessa palette rame-oro. La base in acciaio inossidabile conferisce al pezzo una sensazione solida senza comprometterne l'aspetto delicato. Come bracciale rosario, è un articolo devozionale compatto per uso personale o come regalo.",
+      "catholicContext": "Il Rosario è una preghiera cattolica incentrata sulla contemplazione degli eventi della vita di Gesù Cristo e della Vergine Maria.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracciali rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hb10749af6ecd498093872c2ab6a4c9c1k.webp",
+      "imageAlt": "Bracciale rosario in acciaio inossidabile placcato oro",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb10749af6ecd498093872c2ab6a4c9c1k.webp",
+          "alt": "Bracciale rosario in acciaio inossidabile placcato oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H1d1de3eb593c418981b324d6fb7f0620l.webp",
+          "alt": "Bracciale rosario in acciaio inossidabile placcato oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb0acffa88841409fb520042fca80f5012.webp",
+          "alt": "Bracciale rosario in acciaio inossidabile placcato oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H3a338b2a2b6e415f87269770a2c0ee03x.webp",
+          "alt": "Bracciale rosario in acciaio inossidabile placcato oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H2fdd3767ec3f4d32b373bc7b139e6be56.webp",
+          "alt": "Bracciale rosario in acciaio inossidabile placcato oro"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H09ab9778d17d4352b69940c41241b2ec0.webp",
+          "alt": "Bracciale rosario in acciaio inossidabile placcato oro - gold-1",
+          "label": "gold-1",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd4a39cba423941aabe1c40c7b72c97586.webp",
+          "alt": "Bracciale rosario in acciaio inossidabile placcato oro - gold-2",
+          "label": "gold-2",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H65a95355c2b04e029e539fe9db72a6c9q.webp",
+          "alt": "Bracciale rosario in acciaio inossidabile placcato oro - gold-3",
+          "label": "gold-3",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k-V--3"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Base in acciaio inossidabile con placcatura oro",
+        "Tonalità color rame-oro",
+        "Tenuta del colore che non sbiadisce",
+        "Tre varianti: Gold 3, Gold-1, Gold-2",
+        "Formato bracciale rosario"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale",
+          "value": "Acciaio inossidabile"
+        },
+        {
+          "name": "Finitura",
+          "value": "Placcato oro"
+        },
+        {
+          "name": "Colore",
+          "value": "Oro rame"
+        },
+        {
+          "name": "Varianti",
+          "value": "Gold 3, Gold-1, Gold-2"
+        },
+        {
+          "name": "Categoria",
+          "value": "Bracciali rosario"
+        }
+      ],
+      "applications": [
+        "Devozione personale",
+        "Regalo per un amico o un familiare cattolico",
+        "Fornitura per chiese o librerie religiose",
+        "Omaggio per raccolte fondi o eventi ministeriali"
+      ],
+      "faq": [
+        {
+          "question": "Di che materiale è fatto il bracciale rosario?",
+          "answer": "Il bracciale è realizzato in acciaio inossidabile con placcatura oro."
+        },
+        {
+          "question": "La placcatura oro sbiadisce nel tempo?",
+          "answer": "Il prodotto è descritto come dotato di tenuta del colore che non sbiadisce, il che aiuta a mantenere il suo aspetto con una cura adeguata."
+        },
+        {
+          "question": "Quali varianti sono disponibili?",
+          "answer": "Sono disponibili tre varianti: Gold 3, Gold-1 e Gold-2."
+        }
+      ],
+      "pricing": {
+        "price": "3.19",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.90",
+          "max": "3.19"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bracciale rosario in acciaio inossidabile placcato oro",
+          "description": "Questo bracciale rosario unisce una calda finitura color rame-oro a una struttura in acciaio inossidabile. La superficie placcata oro è progettata per resistere allo sbiadimento e il bracciale è disponibile in tre varianti. La sua forma compatta lo rende un accessorio devozionale da indossare.",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hb10749af6ecd498093872c2ab6a4c9c1k.png",
+            "https://sc04.alicdn.com/kf/H1d1de3eb593c418981b324d6fb7f0620l.png",
+            "https://sc04.alicdn.com/kf/Hb0acffa88841409fb520042fca80f5012.png",
+            "https://sc04.alicdn.com/kf/H3a338b2a2b6e415f87269770a2c0ee03x.png",
+            "https://sc04.alicdn.com/kf/H2fdd3767ec3f4d32b373bc7b139e6be56.png"
+          ],
+          "category": "Bracciali rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale",
+              "value": "Acciaio inossidabile"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Finitura",
+              "value": "Placcato oro"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Colore",
+              "value": "Oro rame"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Varianti",
+              "value": "Gold 3, Gold-1, Gold-2"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Categoria",
+              "value": "Bracciali rosario"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.90",
+              "maxPrice": "3.19",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Di che materiale è fatto il bracciale rosario?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il bracciale è realizzato in acciaio inossidabile con placcatura oro."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "La placcatura oro sbiadisce nel tempo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il prodotto è descritto come dotato di tenuta del colore che non sbiadisce, il che aiuta a mantenere il suo aspetto con una cura adeguata."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quali varianti sono disponibili?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sono disponibili tre varianti: Gold 3, Gold-1 e Gold-2."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+            "contentHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:08.717Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+            "contentHash": "52c2ddd812715fdefd48d5e23a63fce99263c96f90f9c9c2285da154dac489b5",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:44.404Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032339071",
+      "sourceId": "1602032339071",
+      "sourceFingerprint": "06bba8ce054c60f59cc57591c4c6eda6d3d1b184d4c120043f151ef8a527693e",
+      "locale": "it",
+      "slug": "wholesale-vintage-evil-eye-rosary-cross-charm-bracelet-zinc-alloy-religious-beaded-bracelet-jewelry-gift-unisex",
+      "title": "Bracciale a grani con ciondoli occhio e croce rosario",
+      "eyebrow": "Bracciale a grani vintage con ciondoli occhio e croce rosario in lega di zinco",
+      "summary": "Gli acquirenti che scelgono tra tonalità oro e argento possono abbinare questo bracciale a grani in stile vintage a un regalo o a un'esposizione. Combina un ciondolo occhio con un ciondolo croce rosario su una struttura in lega di zinco, adatto a tutti, e disponibile in colore misto oro o argento nelle varianti A, B e A + B.",
+      "description": "Questo bracciale abbina un ciondolo occhio a un ciondolo croce rosario su una costruzione a grani in lega di zinco. L'aspetto vintage emerge dalla finitura in colore misto anziché da un tono unico uniforme, e la disposizione risulta adatta a tutti.\n\nGli acquirenti scelgono tra le famiglie di colore oro e argento, poi scelgono la variante A, B o la combinata A + B a seconda di quanta varietà desiderano offrire. Poiché A e B sono varianti separate, un assortimento misto può essere creato da un'unica linea di prodotto invece che da diverse.",
+      "catholicContext": "Il rosario è una preghiera cattolica incentrata sulla contemplazione degli eventi della vita di Gesù Cristo e della Vergine Maria; la graniglia in stile rosario e il ciondolo a croce del bracciale si ricollegano a quella tradizione devozionale, sebbene l'articolo non sia di per sé un sacramentale.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracciali rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H59e37bfa53e6478086ed560f99ed75004.webp",
+      "imageAlt": "Bracciale a grani con ciondoli occhio e croce rosario",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H59e37bfa53e6478086ed560f99ed75004.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H631977d293494d50b298bec7c5bc1c3fp.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd2c966bccaa140fd917316559e63b9adS.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H899e79cb248b4187ba4cf417a949cba9o.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H665934d8b8d54e8a9fccd6682b8daeb6g.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hed19729afe7c4c99b2780ea94e2689e9M.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H41858682231140608b1dad1c67130e14j.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario - colore misto argento B",
+          "label": "mixed-color-silver-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H0e2a5da7558743b493904e42e74172ddO.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario - colore misto argento A",
+          "label": "mixed-color-silver-a",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H81645a8c56114c76af82609b80cfc9bdm.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario - colore misto oro B",
+          "label": "mixed-color-gold-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9ee04f1f7a51490dabf9116d58ffcdd5s.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario - colore misto oro A",
+          "label": "mixed-color-gold-a",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbb9cfaff4e71427895a6546bb27db975I.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario - colore misto argento A B",
+          "label": "mixed-color-silver-a-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H7221132c0115402e91a85384cdfebfa6d.webp",
+          "alt": "Bracciale a grani con ciondoli occhio e croce rosario - colore misto oro A B",
+          "label": "mixed-color-gold-a-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--5"
+        }
+      ],
+      "accent": "#7a6d92",
+      "features": [
+        "Combina un ciondolo occhio con un ciondolo croce rosario",
+        "Costruzione a grani in lega di zinco",
+        "Finitura vintage in colore misto",
+        "Stile adatto a tutti",
+        "Disponibile in colore misto oro o colore misto argento"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale",
+          "value": "Lega di zinco"
+        },
+        {
+          "name": "Costruzione",
+          "value": "Bracciale a grani"
+        },
+        {
+          "name": "Ciondoli",
+          "value": "Ciondolo occhio e ciondolo croce rosario"
+        },
+        {
+          "name": "Stile",
+          "value": "Vintage"
+        },
+        {
+          "name": "Destinatario",
+          "value": "Adatto a tutti"
+        },
+        {
+          "name": "Opzioni colore",
+          "value": "Colore misto oro; Colore misto argento"
+        },
+        {
+          "name": "Varianti",
+          "value": "A, B e A + B in ciascun colore"
+        }
+      ],
+      "applications": [
+        "Vendita al dettaglio di regali e assortimenti di gioielli con ciondoli",
+        "Esposizione di gioielli accanto a pezzi a grani in stile rosario",
+        "Stock di accessori adatti a tutti in tonalità oro o argento",
+        "Selezioni di varianti A + B per varietà di colore"
+      ],
+      "faq": [
+        {
+          "question": "Di che materiale è fatto il bracciale con ciondoli occhio e croce rosario?",
+          "answer": "Il bracciale è realizzato in lega di zinco con costruzione a grani."
+        },
+        {
+          "question": "Quali varianti posso ordinare?",
+          "answer": "Il bracciale è disponibile in Colore misto oro A, Colore misto oro A + B, Colore misto oro B, Colore misto argento A, Colore misto argento A + B e Colore misto argento B."
+        },
+        {
+          "question": "Il bracciale è pensato per uomo o donna?",
+          "answer": "Il bracciale è indicato come adatto a tutti, quindi non è destinato a un solo genere."
+        },
+        {
+          "question": "Il bracciale presenta un crocifisso?",
+          "answer": "Le informazioni sul prodotto descrivono un ciondolo croce rosario. Un crocifisso raffigura specificamente Cristo sulla croce; se questa distinzione è importante per il vostro assortimento, confermate il dettaglio del ciondolo con noi prima di ordinare."
+        }
+      ],
+      "pricing": {
+        "price": "0.72",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.72",
+          "max": "1.97"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bracciale a grani con ciondoli occhio e croce rosario",
+          "description": "Gli acquirenti che scelgono tra tonalità oro e argento possono abbinare questo bracciale a grani in stile vintage a un regalo o a un'esposizione. Combina un ciondolo occhio con un ciondolo croce rosario su una struttura in lega di zinco, adatto a tutti, e disponibile in colore misto oro o argento nelle varianti A, B e A + B.",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm",
+          "image": [
+            "https://sc04.alicdn.com/kf/H59e37bfa53e6478086ed560f99ed75004.jpg",
+            "https://sc04.alicdn.com/kf/H631977d293494d50b298bec7c5bc1c3fp.jpg",
+            "https://sc04.alicdn.com/kf/Hd2c966bccaa140fd917316559e63b9adS.jpg",
+            "https://sc04.alicdn.com/kf/H899e79cb248b4187ba4cf417a949cba9o.jpg",
+            "https://sc04.alicdn.com/kf/H665934d8b8d54e8a9fccd6682b8daeb6g.jpg",
+            "https://sc04.alicdn.com/kf/Hed19729afe7c4c99b2780ea94e2689e9M.png"
+          ],
+          "category": "Bracciali rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale",
+              "value": "Lega di zinco"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Costruzione",
+              "value": "Bracciale a grani"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Ciondoli",
+              "value": "Ciondolo occhio e ciondolo croce rosario"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Stile",
+              "value": "Vintage"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Destinatario",
+              "value": "Adatto a tutti"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Opzioni colore",
+              "value": "Colore misto oro; Colore misto argento"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Varianti",
+              "value": "A, B e A + B in ciascun colore"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.72",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.72",
+              "maxPrice": "1.97",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Di che materiale è fatto il bracciale con ciondoli occhio e croce rosario?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il bracciale è realizzato in lega di zinco con costruzione a grani."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quali varianti posso ordinare?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il bracciale è disponibile in Colore misto oro A, Colore misto oro A + B, Colore misto oro B, Colore misto argento A, Colore misto argento A + B e Colore misto argento B."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Il bracciale è pensato per uomo o donna?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il bracciale è indicato come adatto a tutti, quindi non è destinato a un solo genere."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Il bracciale presenta un crocifisso?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le informazioni sul prodotto descrivono un ciondolo croce rosario. Un crocifisso raffigura specificamente Cristo sulla croce; se questa distinzione è importante per il vostro assortimento, confermate il dettaglio del ciondolo con noi prima di ordinare."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+            "contentHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:13.834Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+            "contentHash": "23805bcde387f10ef1951814390cc87528b48e91d787806864072dbefc6c35b2",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:49.191Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032292579",
+      "sourceId": "1602032292579",
+      "sourceFingerprint": "6122a2bd85c95b8b36ed9eed632ca853e07a36273cc1e392b3600d889317b350",
+      "locale": "it",
+      "slug": "wholesale-vintage-cross-charm-pendant-adjustable-pearl-bracelet-alloy-rhinestone-fashion-jewelry-women-gift",
+      "title": "Bracciale con perle e ciondolo croce vintage",
+      "eyebrow": "Bracciale regolabile con perle e ciondolo croce in stile vintage",
+      "summary": "Questo bracciale regolabile abbina una fascia in stile perla a un ciondolo a croce in stile vintage, realizzato in lega e impreziosito da strass. Gli acquirenti possono scegliere tra cinque varianti colorate, ciascuna identificata dal proprio codice di riferimento. La chiusura regolabile è pensata per adattarsi a diverse misure di polso.",
+      "description": "Elementi in stile perla compongono la fascia principale di questo bracciale, con un ciondolo a croce in lega che funge da punto focale. Gli strass sul ciondolo conferiscono una finitura di ispirazione vintage anziché un aspetto in metallo semplice. La chiusura regolabile consente al bracciale di adattarsi a diverse misure di polso, semplificando lo stoccaggio di un unico design per una clientela diversificata.\n\nIl ciondolo si presenta come una croce e non come un crocifisso, poiché i dati del prodotto descrivono un pendente a croce. Gli acquirenti che lo scelgono come gioielleria religiosa dovrebbero tenere presente questa distinzione durante la presentazione. Cinque varianti colorate, con riferimenti da ZJ16496 a ZJ16500, consentono un ordine misto o una selezione monocolore in base alla domanda.",
+      "catholicContext": "La croce è un simbolo cristiano; il crocifisso raffigura specificamente Cristo sulla croce, mentre una croce semplice no.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracciali rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hb2cf422c71784905a45bf946766c7984w.webp",
+      "imageAlt": "Bracciale con perle e ciondolo croce vintage",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb2cf422c71784905a45bf946766c7984w.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hcf65410cef9a4293a17bac773068f0c4G.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hccdc5adcbce141349f7e3c89ff7cfb90R.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hcb8b59d097e74fe6bfd0b43f57344b6dR.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbf8932eeb9134e00b3e04e8a48087cf2h.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H756ba8ce689447afaba985872dc88ca5a.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H60eb83383d064248a532143a430701aeQ.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage - colorful-zj16499",
+          "label": "colorful-zj16499",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha078ccd356b9479abd3f92ca1b8768f4h.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage - colorful-zj16498",
+          "label": "colorful-zj16498",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hc4c4f4f7b974454a99cbd16dd1a9d67f4.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage - colorful-zj16500",
+          "label": "colorful-zj16500",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbeb04a4482fa48298f59af4bc92c41d53.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage - colorful-zj16497",
+          "label": "colorful-zj16497",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb5b71be5344946d881d80ad3cfd3ee65D.webp",
+          "alt": "Bracciale con perle e ciondolo croce vintage - colorful-zj16496",
+          "label": "colorful-zj16496",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--1"
+        }
+      ],
+      "accent": "#8a7b55",
+      "features": [
+        "Fascia in stile perla con ciondolo a croce in lega",
+        "Strass sul ciondolo in stile vintage",
+        "Chiusura regolabile per diverse misure di polso",
+        "Cinque varianti colorate, riferimenti da ZJ16496 a ZJ16500",
+        "Progettato come bigiotteria moda da donna"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale",
+          "value": "Fascia in stile perla, ciondolo in lega, dettagli in strass"
+        },
+        {
+          "name": "Ciondolo",
+          "value": "Croce in stile vintage con dettagli in strass"
+        },
+        {
+          "name": "Misura",
+          "value": "Regolabile"
+        },
+        {
+          "name": "Varianti",
+          "value": "Colorate; ZJ16496, ZJ16497, ZJ16498, ZJ16499, ZJ16500"
+        },
+        {
+          "name": "Categoria",
+          "value": "Bracciali rosario"
+        }
+      ],
+      "applications": [
+        "Esposizione retail di gioielleria religiosa",
+        "Selezione regalo per donna",
+        "Accessorio moda quotidiano",
+        "Assortimento di bracciali in varianti miste"
+      ],
+      "faq": [
+        {
+          "question": "Quali materiali sono utilizzati in questo bracciale?",
+          "answer": "Il bracciale combina una fascia in stile perla con un ciondolo a croce in lega decorato con strass."
+        },
+        {
+          "question": "Quante varianti di colore sono disponibili?",
+          "answer": "Sono offerte cinque varianti colorate, con riferimenti ZJ16496, ZJ16497, ZJ16498, ZJ16499 e ZJ16500."
+        },
+        {
+          "question": "La chiusura regolabile si adatta a diverse misure di polso?",
+          "answer": "La chiusura è regolabile, quindi il bracciale è pensato per adattarsi a diverse misure di polso."
+        }
+      ],
+      "pricing": {
+        "price": "0.74",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.74",
+          "max": "1.16"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bracciale con perle e ciondolo croce vintage",
+          "description": "Questo bracciale regolabile abbina una fascia in stile perla a un ciondolo a croce in stile vintage, realizzato in lega e impreziosito da strass. Gli acquirenti possono scegliere tra cinque varianti colorate, ciascuna identificata dal proprio codice di riferimento. La chiusura regolabile è pensata per adattarsi a diverse misure di polso.",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hb2cf422c71784905a45bf946766c7984w.jpg",
+            "https://sc04.alicdn.com/kf/Hcf65410cef9a4293a17bac773068f0c4G.jpg",
+            "https://sc04.alicdn.com/kf/Hccdc5adcbce141349f7e3c89ff7cfb90R.jpg",
+            "https://sc04.alicdn.com/kf/Hcb8b59d097e74fe6bfd0b43f57344b6dR.jpg",
+            "https://sc04.alicdn.com/kf/Hbf8932eeb9134e00b3e04e8a48087cf2h.jpg",
+            "https://sc04.alicdn.com/kf/H756ba8ce689447afaba985872dc88ca5a.jpg"
+          ],
+          "category": "Bracciali rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale",
+              "value": "Fascia in stile perla, ciondolo in lega, dettagli in strass"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Ciondolo",
+              "value": "Croce in stile vintage con dettagli in strass"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Misura",
+              "value": "Regolabile"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Varianti",
+              "value": "Colorate; ZJ16496, ZJ16497, ZJ16498, ZJ16499, ZJ16500"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Categoria",
+              "value": "Bracciali rosario"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.74",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.74",
+              "maxPrice": "1.16",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quali materiali sono utilizzati in questo bracciale?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il bracciale combina una fascia in stile perla con un ciondolo a croce in lega decorato con strass."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quante varianti di colore sono disponibili?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sono offerte cinque varianti colorate, con riferimenti ZJ16496, ZJ16497, ZJ16498, ZJ16499 e ZJ16500."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "La chiusura regolabile si adatta a diverse misure di polso?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La chiusura è regolabile, quindi il bracciale è pensato per adattarsi a diverse misure di polso."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+            "contentHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:08.786Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+            "contentHash": "5285f2b16b2c0fe0c77e5069f1648a8e8087b30a9d4625c4a7b428a521872ba7",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:53.212Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032227973",
+      "sourceId": "1602032227973",
+      "sourceFingerprint": "88083a8d613f01abecbf9213eec54c6fd593e64b6bc0b1dda9526f8b00a003cf",
+      "locale": "it",
+      "slug": "wholesale-zinc-alloy-rhinestone-enamel-pendant-charm-keychain-car-hanging-ornament-vintage-jewelry-accessories",
+      "title": "Portachiavi decorativo con ciondolo in smalto e strass",
+      "eyebrow": "Ciondolo e ornamento da appendere in lega di zinco in stile vintage con dettagli in strass e smalto",
+      "summary": "Questo ciondolo in lega di zinco può essere usato come portachiavi o come piccolo ornamento da appendere. I dettagli in strass e smalto gli conferiscono un aspetto vintage. Gli acquirenti possono scegliere tra cinque varianti color oro rosa con forme e dimensioni diverse, tra cui uno stile ovale in smalto e uno rettangolare.",
+      "description": "Per gli acquirenti che compongono piccole gamme di accessori, questo ciondolo in lega di zinco può essere appeso come ornamento o agganciato alle chiavi come ciondolo. I dettagli in strass e smalto conferiscono a ogni variante un carattere vintage anziché una semplice finitura metallica.\n\nLa gamma comprende cinque varianti color oro rosa. Le forme includono un cuore con strass, un ovale in smalto, un ovale traforato, un rettangolo e un cuore abbinato a un elemento in perla. Le dimensioni vanno da circa 3,2 cm fino a 5,2 cm, così l'acquirente può raggrupparle per forma o per dimensione.",
+      "catholicContext": "Il Rosario è una preghiera cattolica incentrata sulla contemplazione degli eventi della vita di Gesù Cristo e della Vergine Maria, con i misteri raggruppati in Gaudiosi, Luminosi, Dolorosi e Gloriosi.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracciali rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hebbe5f4dbfaf4763ac85c84e8aebb2b4r.webp",
+      "imageAlt": "Portachiavi decorativo con ciondolo in smalto e strass",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hebbe5f4dbfaf4763ac85c84e8aebb2b4r.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H26ef477d1d4041f497b05e89cc3c062fA.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H1c8f63f83b2e46ea9295c4e696bd7254L.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H11007c7c431a4e6c9d0a442ad0a471a2Y.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H4f214f7d61f743a69b6342c7dc3ee56dd.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Haae1da59910d4ba2b058bfa98d407f53o.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass - ovale traforato 5,2 x 4,2 cm oro rosa",
+          "label": "ovale traforato 5,2 x 4,2 cm oro rosa",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H481c85613ee54fb7a1f582242091aabbH.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass - cuore in oro rosa con elemento in perla",
+          "label": "cuore in oro rosa con elemento in perla",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H12669842a4074f2c97db079445eb572dI.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass - rettangolo 4,7 x 3,2 cm oro rosa",
+          "label": "rettangolo 4,7 x 3,2 cm oro rosa",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6f75462c6c634ee3be72dd4816541ae2z.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass - ovale in smalto colorato 5 x 4,2 cm oro rosa con elemento in perla",
+          "label": "ovale in smalto colorato 5 x 4,2 cm oro rosa con elemento in perla",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H54abee25ff7a4ddeba33ea20965f58a4k.webp",
+          "alt": "Portachiavi decorativo con ciondolo in smalto e strass - cuore interamente in strass 4,3 cm oro rosa",
+          "label": "cuore interamente in strass 4,3 cm oro rosa",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--1"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "Ciondolo in lega di zinco che funge anche da ornamento da appendere o da portachiavi",
+        "Dettagli in strass e smalto per una finitura in stile vintage",
+        "Cinque varianti color oro rosa con forme a cuore, ovale e rettangolare",
+        "Dimensioni da circa 3,2 cm a 5,2 cm a seconda della variante",
+        "La variante ovale in smalto è abbinata a un elemento in perla"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale",
+          "value": "Lega di zinco con dettagli in strass e smalto"
+        },
+        {
+          "name": "Finitura",
+          "value": "Oro rosa"
+        },
+        {
+          "name": "Varianti",
+          "value": "Cuore interamente in strass 4,3 cm; ovale in smalto colorato 5 x 4,2 cm con elemento in perla; ovale traforato 5,2 x 4,2 cm; rettangolo 4,7 x 3,2 cm; cuore in oro rosa con elemento in perla"
+        },
+        {
+          "name": "Gamma di dimensioni",
+          "value": "Da circa 3,2 cm a 5,2 cm"
+        }
+      ],
+      "applications": [
+        "Ciondolo o pendente per portachiavi",
+        "Ornamento da appendere in auto",
+        "Accessorio per borsa o cursore lampo",
+        "Piccolo elemento decorativo da appendere"
+      ],
+      "faq": [
+        {
+          "question": "Di cosa sono fatti questi ciondoli?",
+          "answer": "Ogni ciondolo è realizzato in lega di zinco con dettagli in strass e smalto in finitura oro rosa."
+        },
+        {
+          "question": "Quante varianti sono disponibili e in cosa differiscono?",
+          "answer": "Ci sono cinque varianti color oro rosa: un cuore interamente in strass da 4,3 cm, uno stile ovale in smalto colorato da 5 x 4,2 cm con elemento in perla, un ovale traforato da 5,2 x 4,2 cm, un rettangolo da 4,7 x 3,2 cm e uno stile cuore in oro rosa con elemento in perla."
+        },
+        {
+          "question": "Qual è la dimensione più grande della gamma?",
+          "answer": "La variante ovale traforata è la più grande, con 5,2 x 4,2 cm, mentre il rettangolo è il più piccolo, con 4,7 x 3,2 cm."
+        }
+      ],
+      "pricing": {
+        "price": "0.76",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.55",
+          "max": "0.76"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Portachiavi decorativo con ciondolo in smalto e strass",
+          "description": "Questo ciondolo in lega di zinco può essere usato come portachiavi o come piccolo ornamento da appendere. I dettagli in strass e smalto gli conferiscono un aspetto vintage. Gli acquirenti possono scegliere tra cinque varianti color oro rosa con forme e dimensioni diverse, tra cui uno stile ovale in smalto e uno rettangolare.",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hebbe5f4dbfaf4763ac85c84e8aebb2b4r.jpg",
+            "https://sc04.alicdn.com/kf/H26ef477d1d4041f497b05e89cc3c062fA.jpg",
+            "https://sc04.alicdn.com/kf/H1c8f63f83b2e46ea9295c4e696bd7254L.jpg",
+            "https://sc04.alicdn.com/kf/H11007c7c431a4e6c9d0a442ad0a471a2Y.jpg",
+            "https://sc04.alicdn.com/kf/H4f214f7d61f743a69b6342c7dc3ee56dd.jpg"
+          ],
+          "category": "Bracciali rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale",
+              "value": "Lega di zinco con dettagli in strass e smalto"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Finitura",
+              "value": "Oro rosa"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Varianti",
+              "value": "Cuore interamente in strass 4,3 cm; ovale in smalto colorato 5 x 4,2 cm con elemento in perla; ovale traforato 5,2 x 4,2 cm; rettangolo 4,7 x 3,2 cm; cuore in oro rosa con elemento in perla"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Gamma di dimensioni",
+              "value": "Da circa 3,2 cm a 5,2 cm"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.76",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.55",
+              "maxPrice": "0.76",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Di cosa sono fatti questi ciondoli?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ogni ciondolo è realizzato in lega di zinco con dettagli in strass e smalto in finitura oro rosa."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quante varianti sono disponibili e in cosa differiscono?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ci sono cinque varianti color oro rosa: un cuore interamente in strass da 4,3 cm, uno stile ovale in smalto colorato da 5 x 4,2 cm con elemento in perla, un ovale traforato da 5,2 x 4,2 cm, un rettangolo da 4,7 x 3,2 cm e uno stile cuore in oro rosa con elemento in perla."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qual è la dimensione più grande della gamma?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La variante ovale traforata è la più grande, con 5,2 x 4,2 cm, mentre il rettangolo è il più piccolo, con 4,7 x 3,2 cm."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+            "contentHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:21.338Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+            "contentHash": "51d89777f6e6fb98213ec332781d273470019f1202fb59052fe2f3a97c79fbde",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:58.041Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032375137",
+      "sourceId": "1602032375137",
+      "sourceFingerprint": "c187308ec31bb14e5e441c9778d4db1c6f7f84d1f429afa659a8028f9a99bc6a",
+      "locale": "it",
+      "slug": "catholic-christmas-eve-wooden-hanging-plaque-decoration-party-holiday-gift-wholesale-wood-craft-ornament",
+      "title": "Placca da appendere in legno cattolica per la vigilia di Natale",
+      "eyebrow": "Decorazione a placca da appendere in legno cattolica per la vigilia di Natale",
+      "summary": "Una placca da appendere in legno dipinta con tema cattolico della vigilia di Natale. Realizzata a mano in legno, è adatta alla decorazione natalizia, alle idee regalo o agli assortimenti per il fai-da-te. La placca è prodotta a Zhejiang, Cina, ed è disponibile per ordini all'ingrosso.",
+      "description": "Questa placca da appendere in legno presenta un tema cattolico della vigilia di Natale, rendendola un pezzo mirato per gli allestimenti natalizi. La placca è realizzata a mano e dipinta a mano, con la finitura dipinta che conferisce a ogni pezzo il proprio dettaglio superficiale. La costruzione in legno la colloca nella categoria delle decorazioni e placche per l'arredo stagionale. La placca è prodotta a Zhejiang, Cina, ed è offerta per l'acquisto all'ingrosso. Può essere appesa come parte della decorazione natalizia o inclusa in un assortimento di regali religiosi.",
+      "catholicContext": "Il Catechismo cattolico riconosce le devozioni popolari, come il Rosario e le medaglie, come forme di pietà che circondano la vita sacramentale ma non sostituiscono la vita liturgica della Chiesa.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Decorazioni",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAFBTMb-AOXiPwuEY8CGNF94",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H1e24cc0f146949ee80d710da4fbcb4346.webp",
+      "imageAlt": "Placca da appendere in legno cattolica per la vigilia di Natale",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H1e24cc0f146949ee80d710da4fbcb4346.webp",
+          "alt": "Placca da appendere in legno cattolica per la vigilia di Natale"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H485e7e2802f44f9abbad2b7984bf4d9cS.webp",
+          "alt": "Placca da appendere in legno cattolica per la vigilia di Natale"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb06caf99b4e84ea7a7af15eae642fc6bF.webp",
+          "alt": "Placca da appendere in legno cattolica per la vigilia di Natale"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H86a19d672d724f8b81032b82e0171bd0L.webp",
+          "alt": "Placca da appendere in legno cattolica per la vigilia di Natale"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H2956d9afc91f44cb84a1ebd1f29a8121R.webp",
+          "alt": "Placca da appendere in legno cattolica per la vigilia di Natale"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8b6b4a",
+      "features": [
+        "Costruzione in legno",
+        "Realizzata a mano",
+        "Finitura dipinta",
+        "Tema cattolico della vigilia di Natale",
+        "Formato placca da appendere"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale",
+          "value": "Legno"
+        },
+        {
+          "name": "Tipo di prodotto",
+          "value": "Placca"
+        },
+        {
+          "name": "Tecnica",
+          "value": "Dipinta"
+        },
+        {
+          "name": "Caratteristica",
+          "value": "Realizzata a mano"
+        },
+        {
+          "name": "Tema",
+          "value": "Religioso"
+        },
+        {
+          "name": "Luogo di origine",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Decorazione natalizia",
+        "Regalo religioso",
+        "Decorazione per la casa",
+        "Assortimento di decorazioni per il fai-da-te"
+      ],
+      "faq": [
+        {
+          "question": "Di quale materiale è fatta la placca da appendere in legno cattolica per la vigilia di Natale?",
+          "answer": "La placca è realizzata in legno."
+        },
+        {
+          "question": "La placca è realizzata a mano e dipinta?",
+          "answer": "Sì, la placca è realizzata a mano e presenta una finitura dipinta."
+        },
+        {
+          "question": "Dove viene prodotta la placca?",
+          "answer": "Il luogo di origine è Zhejiang, Cina (CN;ZHE)."
+        }
+      ],
+      "pricing": {
+        "price": "1.35",
+        "regularPrice": "1.35",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.98",
+          "max": "1.35"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Placca da appendere in legno cattolica per la vigilia di Natale",
+          "description": "Una placca da appendere in legno dipinta con tema cattolico della vigilia di Natale. Realizzata a mano in legno, è adatta alla decorazione natalizia, alle idee regalo o agli assortimenti per il fai-da-te. La placca è prodotta a Zhejiang, Cina, ed è disponibile per ordini all'ingrosso.",
+          "sku": "ALI-AAFBTMb-AOXiPwuEY8CGNF94",
+          "image": [
+            "https://sc04.alicdn.com/kf/H1e24cc0f146949ee80d710da4fbcb4346.jpg",
+            "https://sc04.alicdn.com/kf/H485e7e2802f44f9abbad2b7984bf4d9cS.jpg",
+            "https://sc04.alicdn.com/kf/Hb06caf99b4e84ea7a7af15eae642fc6bF.jpg",
+            "https://sc04.alicdn.com/kf/H86a19d672d724f8b81032b82e0171bd0L.jpg",
+            "https://sc04.alicdn.com/kf/H2956d9afc91f44cb84a1ebd1f29a8121R.jpg"
+          ],
+          "category": "Decorazioni",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale",
+              "value": "Legno"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo di prodotto",
+              "value": "Placca"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tecnica",
+              "value": "Dipinta"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Caratteristica",
+              "value": "Realizzata a mano"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tema",
+              "value": "Religioso"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Luogo di origine",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.35",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.98",
+              "maxPrice": "1.35",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Di quale materiale è fatta la placca da appendere in legno cattolica per la vigilia di Natale?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La placca è realizzata in legno."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "La placca è realizzata a mano e dipinta?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sì, la placca è realizzata a mano e presenta una finitura dipinta."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dove viene prodotta la placca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il luogo di origine è Zhejiang, Cina (CN;ZHE)."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+            "contentHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:17.300Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+            "contentHash": "53c42539b866b1c5a118fdc1d8976e097fa58f9c33fa136185aba06547ba542a",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:00.961Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032278674",
+      "sourceId": "1602032278674",
+      "sourceFingerprint": "0506929a1e1144f95d6296b1324c5cceebd06f4f0db739f21b6ec958295bc5e4",
+      "locale": "it",
+      "slug": "wholesale-stainless-steel-square-photo-locket-adjustable-pull-chain-bracelet-fashion-jewelry-women-men-gift",
+      "title": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso",
+      "eyebrow": "Bracciali rosario",
+      "summary": "Bracciale con ciondolo portafoto quadrato in acciaio inossidabile e catena regolabile a strappo all'ingrosso, bigiotteria moda per donna e uomo, idea regalo",
+      "description": "Bracciale con ciondolo portafoto quadrato in acciaio inossidabile e catena regolabile a strappo all'ingrosso, bigiotteria moda per donna e uomo, idea regalo",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracciali rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H66f91b0ef41b49718afd1cd93128b49ed.webp",
+      "imageAlt": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H66f91b0ef41b49718afd1cd93128b49ed.webp",
+          "alt": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/He90181c1cda04fe58fad255c2224490fU.webp",
+          "alt": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6066425ff0964df8a3e98239419f3fa0f.webp",
+          "alt": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd11352cb6da64079b5755bbfb3c5c8e30.webp",
+          "alt": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H886aec1d8b784b94baa70d61d3a8765ff.webp",
+          "alt": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha1d64554ea0143e5a0688d9dc1dc2e8f2.webp",
+          "alt": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H73a05fd6ba21427ca1a550082375898dt.webp",
+          "alt": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso - gold-1",
+          "label": "gold-1",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbb12c12fc4344941b4e6e30e358d5fc0Q.webp",
+          "alt": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso - silver-2",
+          "label": "silver-2",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL-V--2"
+        }
+      ],
+      "accent": "#6f7c72",
+      "features": [
+        "Variante: Gold-1, Silver-2"
+      ],
+      "specifications": [
+        {
+          "name": "Variante",
+          "value": "Gold-1, Silver-2"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "1.23",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.23",
+          "max": "1.50"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Ciondolo Portafoto Quadrato in Acciaio Inossidabile con Catena Regolabile a Strappo all'Ingrosso",
+          "description": "Bracciale con ciondolo portafoto quadrato in acciaio inossidabile e catena regolabile a strappo all'ingrosso, bigiotteria moda per donna e uomo, idea regalo",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL",
+          "image": [
+            "https://sc04.alicdn.com/kf/H66f91b0ef41b49718afd1cd93128b49ed.jpg",
+            "https://sc04.alicdn.com/kf/He90181c1cda04fe58fad255c2224490fU.jpg",
+            "https://sc04.alicdn.com/kf/H6066425ff0964df8a3e98239419f3fa0f.jpg",
+            "https://sc04.alicdn.com/kf/Hd11352cb6da64079b5755bbfb3c5c8e30.jpg",
+            "https://sc04.alicdn.com/kf/H886aec1d8b784b94baa70d61d3a8765ff.jpg",
+            "https://sc04.alicdn.com/kf/Ha1d64554ea0143e5a0688d9dc1dc2e8f2.jpg"
+          ],
+          "category": "Bracciali rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variante",
+              "value": "Gold-1, Silver-2"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.23",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.23",
+              "maxPrice": "1.50",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+            "contentHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:35.206Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+            "contentHash": "6345187796d48e06c07cb0b67a4c47c37bc08db089c835afe2ab34ed43ac6462",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:03.052Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602033163746",
+      "sourceId": "1602033163746",
+      "sourceFingerprint": "0bc82ff7250fba80ad5db90cf8bc920b85305b9d7a7f541b50bbb70dc61ccc44",
+      "locale": "it",
+      "slug": "wholesale-wooden-animal-figurine-2d-printed-desktop-home-decoration-ornament-gift-love-style",
+      "title": "Decorazione a forma di animale in legno con stampa UV 2D",
+      "eyebrow": "Decorazione a forma di animale in legno con stampa UV 2D",
+      "summary": "Una decorazione a forma di animale in legno, impreziosita da stampa UV 2D, pensata per l'esposizione su scrivania e in casa. L'immagine stampata piatta è applicata su un corpo in legno, conferendo all'ornamento una struttura leggera ed ecologica. Si presta come piccolo accento decorativo, souvenir o articolo regalo per le occasioni festive e quotidiane.",
+      "description": "Questa decorazione a forma di animale è ricavata dal legno e rifinita con stampa UV 2D, così il disegno viene stampato direttamente sulla superficie del legno anziché applicato come strato separato. Il risultato è un ornamento piatto e grafico che conserva l'aspetto naturale della base in legno pur presentando un chiaro motivo animale stampato.\n\nTrattandosi di una decorazione da scrivania di piccole dimensioni, si presta all'esposizione su piani di lavoro, mensole e tavoli in abitazioni, uffici e allestimenti retail. Il materiale in legno ecologico e la finitura stampata lo rendono una scelta pratica per assortimenti di regali e souvenir, compresi i programmi stagionali. Non è una figura intagliata tridimensionale; gli acquirenti devono tenere conto del formato stampato piatto 2D quando impostano le aspettative.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Decorazioni",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAFATMb-AOXiPwuEY8CGOFf7",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hf19aa67f2b91479b90dd9987548d2a46D.webp",
+      "imageAlt": "Decorazione a forma di animale in legno con stampa UV 2D",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hf19aa67f2b91479b90dd9987548d2a46D.webp",
+          "alt": "Decorazione a forma di animale in legno con stampa UV 2D"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H98f0f917c71645b0a73c29e31fcf0412s.webp",
+          "alt": "Decorazione a forma di animale in legno con stampa UV 2D"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hfe733b59778d4a80b02b79e451639afaq.webp",
+          "alt": "Decorazione a forma di animale in legno con stampa UV 2D"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hf0356fb997ca483e9b1574c7fe085940T.webp",
+          "alt": "Decorazione a forma di animale in legno con stampa UV 2D"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha4ec2db31ba047678adb555cb259a370W.webp",
+          "alt": "Decorazione a forma di animale in legno con stampa UV 2D"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#9a6b63",
+      "features": [
+        "Struttura in legno con design animale stampato in UV 2D",
+        "Grafica stampata piatta anziché figura tridimensionale intagliata",
+        "Materiale in legno ecologico",
+        "Pensata per la decorazione di scrivanie e abitazioni",
+        "Tema animale adatto ad assortimenti di regali e souvenir"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale",
+          "value": "Legno"
+        },
+        {
+          "name": "Tipo di prodotto",
+          "value": "Statuetta"
+        },
+        {
+          "name": "Tecnica",
+          "value": "Stampa UV"
+        },
+        {
+          "name": "Formato di stampa",
+          "value": "2D"
+        },
+        {
+          "name": "Tema",
+          "value": "Animale"
+        },
+        {
+          "name": "Caratteristica",
+          "value": "Ecologico"
+        },
+        {
+          "name": "Luogo di origine",
+          "value": "Zhejiang, Cina"
+        }
+      ],
+      "applications": [
+        "Decorazione per scrivanie e mensole in abitazioni e uffici",
+        "Articoli regalo e souvenir",
+        "Assortimenti per allestimenti stagionali e festivi",
+        "Accenti decorativi per matrimoni ed eventi"
+      ],
+      "faq": [
+        {
+          "question": "È una statuetta tridimensionale intagliata?",
+          "answer": "No. Le caratteristiche del prodotto indicano una stampa UV 2D su una statuetta in legno, quindi il disegno animale è un'immagine stampata piatta su un corpo in legno, non una scultura tridimensionale intagliata."
+        },
+        {
+          "question": "Quali materiali e metodi di stampa vengono utilizzati?",
+          "answer": "La statuetta è realizzata in legno e decorata mediante stampa UV, un processo che fissa il disegno stampato sulla superficie. Il materiale in legno è indicato come ecologico."
+        },
+        {
+          "question": "Dove viene realizzata la statuetta?",
+          "answer": "Il luogo di origine indicato è Zhejiang, Cina (CN;ZHE)."
+        }
+      ],
+      "pricing": {
+        "price": "1.50",
+        "regularPrice": "1.50",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.08",
+          "max": "1.50"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Decorazione a forma di animale in legno con stampa UV 2D",
+          "description": "Una decorazione a forma di animale in legno, impreziosita da stampa UV 2D, pensata per l'esposizione su scrivania e in casa. L'immagine stampata piatta è applicata su un corpo in legno, conferendo all'ornamento una struttura leggera ed ecologica. Si presta come piccolo accento decorativo, souvenir o articolo regalo per le occasioni festive e quotidiane.",
+          "sku": "ALI-AAFATMb-AOXiPwuEY8CGOFf7",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hf19aa67f2b91479b90dd9987548d2a46D.jpg",
+            "https://sc04.alicdn.com/kf/H98f0f917c71645b0a73c29e31fcf0412s.jpg",
+            "https://sc04.alicdn.com/kf/Hfe733b59778d4a80b02b79e451639afaq.jpg",
+            "https://sc04.alicdn.com/kf/Hf0356fb997ca483e9b1574c7fe085940T.jpg",
+            "https://sc04.alicdn.com/kf/Ha4ec2db31ba047678adb555cb259a370W.jpg"
+          ],
+          "category": "Decorazioni",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale",
+              "value": "Legno"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo di prodotto",
+              "value": "Statuetta"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tecnica",
+              "value": "Stampa UV"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Formato di stampa",
+              "value": "2D"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tema",
+              "value": "Animale"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Caratteristica",
+              "value": "Ecologico"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Luogo di origine",
+              "value": "Zhejiang, Cina"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.50",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.08",
+              "maxPrice": "1.50",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "È una statuetta tridimensionale intagliata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Le caratteristiche del prodotto indicano una stampa UV 2D su una statuetta in legno, quindi il disegno animale è un'immagine stampata piatta su un corpo in legno, non una scultura tridimensionale intagliata."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quali materiali e metodi di stampa vengono utilizzati?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La statuetta è realizzata in legno e decorata mediante stampa UV, un processo che fissa il disegno stampato sulla superficie. Il materiale in legno è indicato come ecologico."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dove viene realizzata la statuetta?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il luogo di origine indicato è Zhejiang, Cina (CN;ZHE)."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+            "contentHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:30.056Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+            "contentHash": "d4d0109f30abcbf22f1d3b1b9f26373ddb74c93cd164de986e7432f339c24fbb",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:06.769Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601591889447",
+      "sourceId": "1601591889447",
+      "sourceFingerprint": "b1dbf3b67485a393b113ba833b6418f318dc2990416373ec12f5e8fc3cf65f4c",
+      "locale": "it",
+      "slug": "zinc-alloy-gold-plated-lobster-clasp-diy-jewelry-accessories-necklace-clasp-bracelet-keychain-pendant-full-specifications",
+      "title": "Moschettone in lega di zinco placcato oro",
+      "eyebrow": "Moschettone in lega di zinco placcato oro",
+      "summary": "Questo moschettone in lega di zinco placcato oro è dotato di una chiusura a molla per un fissaggio sicuro. È disponibile in undici misure da 10 mm a 34 mm, adatte a tutto, dai bracciali delicati ai portachiavi. Il moschettone è un componente pratico per l'assemblaggio e la riparazione di gioielli.",
+      "description": "La finitura placcata oro conferisce a questo moschettone in lega di zinco un aspetto luminoso e lucido che si abbina bene a catene e componenti in tonalità oro. La sua chiusura a molla si apre agevolmente e scatta in chiusura, rendendolo una scelta affidabile per collane e bracciali che necessitano di una chiusura sicura. Il moschettone è disponibile in misure da 10 mm a 34 mm, così puoi abbinarlo a diversi spessori di cordino, catena o filo. Utilizzalo per gioielli fai da te, portachiavi, appendini per pendenti e progetti creativi in generale. La base in lega di zinco offre durabilità per l'uso quotidiano, mentre la placcatura oro aggiunge un tocco decorativo.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accessori",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAHJTMb-AOXiPwuEY8Fg9oQ-",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H9b58d16c6a0a4984afd04eaa20def770s.webp",
+      "imageAlt": "Moschettone in lega di zinco placcato oro",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9b58d16c6a0a4984afd04eaa20def770s.webp",
+          "alt": "Moschettone in lega di zinco placcato oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H59922f225ef24ccf930b01cc5f2e08b4E.webp",
+          "alt": "Moschettone in lega di zinco placcato oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H3095ebb2d0f440bfbfb634d86cc8cb04c.webp",
+          "alt": "Moschettone in lega di zinco placcato oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H4baa3f3f494342cb8103ae165e45197dJ.webp",
+          "alt": "Moschettone in lega di zinco placcato oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H8fb29fb053e44e478a11ceefdf396ebau.webp",
+          "alt": "Moschettone in lega di zinco placcato oro"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9b58d16c6a0a4984afd04eaa20def770s.webp",
+          "alt": "Moschettone in lega di zinco placcato oro - 23 mm",
+          "label": "23 mm",
+          "sku": "ALI-AAHJTMb-AOXiPwuEY8Fg9oQ--V--8"
+        }
+      ],
+      "accent": "#7a6d92",
+      "features": [
+        "Costruzione in lega di zinco placcato oro",
+        "Chiusura a molla per un fissaggio sicuro",
+        "Disponibile in 11 misure da 10 mm a 34 mm",
+        "Adatto per collane, bracciali, portachiavi e pendenti",
+        "Finitura luminosa in tonalità oro che si abbina ai componenti dorati"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale",
+          "value": "Lega di zinco"
+        },
+        {
+          "name": "Finitura",
+          "value": "Placcato oro"
+        },
+        {
+          "name": "Misure disponibili",
+          "value": "10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm, 34 mm"
+        },
+        {
+          "name": "Tipo di chiusura",
+          "value": "Moschettone"
+        }
+      ],
+      "applications": [
+        "Creazione di collane fai da te",
+        "Assemblaggio di bracciali",
+        "Fissaggio per portachiavi",
+        "Appensione di pendenti"
+      ],
+      "faq": [
+        {
+          "question": "Quali misure sono disponibili per questo moschettone?",
+          "answer": "Il moschettone è disponibile in 10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm e 34 mm."
+        },
+        {
+          "question": "Di che materiale è fatto il moschettone?",
+          "answer": "È realizzato in lega di zinco con finitura placcata oro."
+        },
+        {
+          "question": "Questo moschettone può essere utilizzato per i portachiavi?",
+          "answer": "Sì, il moschettone è adatto sia per il fissaggio dei portachiavi sia per la creazione di gioielli."
+        }
+      ],
+      "pricing": {
+        "price": "0.03",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.03",
+          "max": "0.19"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Moschettone in lega di zinco placcato oro",
+          "description": "Questo moschettone in lega di zinco placcato oro è dotato di una chiusura a molla per un fissaggio sicuro. È disponibile in undici misure da 10 mm a 34 mm, adatte a tutto, dai bracciali delicati ai portachiavi. Il moschettone è un componente pratico per l'assemblaggio e la riparazione di gioielli.",
+          "sku": "ALI-AAHJTMb-AOXiPwuEY8Fg9oQ-",
+          "image": [
+            "https://sc04.alicdn.com/kf/H9b58d16c6a0a4984afd04eaa20def770s.png",
+            "https://sc04.alicdn.com/kf/H59922f225ef24ccf930b01cc5f2e08b4E.jpg",
+            "https://sc04.alicdn.com/kf/H3095ebb2d0f440bfbfb634d86cc8cb04c.jpg",
+            "https://sc04.alicdn.com/kf/H4baa3f3f494342cb8103ae165e45197dJ.png",
+            "https://sc04.alicdn.com/kf/H8fb29fb053e44e478a11ceefdf396ebau.png"
+          ],
+          "category": "Accessori",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale",
+              "value": "Lega di zinco"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Finitura",
+              "value": "Placcato oro"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Misure disponibili",
+              "value": "10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm, 34 mm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo di chiusura",
+              "value": "Moschettone"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.03",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.03",
+              "maxPrice": "0.19",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quali misure sono disponibili per questo moschettone?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il moschettone è disponibile in 10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm e 34 mm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Di che materiale è fatto il moschettone?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "È realizzato in lega di zinco con finitura placcata oro."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Questo moschettone può essere utilizzato per i portachiavi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sì, il moschettone è adatto sia per il fissaggio dei portachiavi sia per la creazione di gioielli."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+            "contentHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:29.214Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+            "contentHash": "0aa052b6854825762cba00655f78dc7e73c7b9d897398dc354824c7b4ab9f81c",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:10.163Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602033254816",
+      "sourceId": "1602033254816",
+      "sourceFingerprint": "f4799565609052c0c2f6997627093084933f430e26dbffd13bd65df878099d43",
+      "locale": "it",
+      "slug": "wholesale-zinc-alloy-artificial-stone-cross-pendant-charm-bohemian-necklace-diy-jewelry-accessories-women-men-unisex",
+      "title": "Ciondolo a croce in lega di zinco e pietra artificiale",
+      "eyebrow": "Ciondolo a croce in lega di zinco e pietra artificiale per bigiotteria fai da te",
+      "summary": "Un ciondolo a croce realizzato in lega di zinco e pietra artificiale, destinato alla bigiotteria fai da te e al montaggio di collane. Gli acquirenti possono scegliere tra tredici varianti elencate: dodici in blu e una in bianco. Il ciondolo si adatta a design unisex, quindi lo stesso pezzo può essere utilizzato sia nelle linee da uomo che da donna.",
+      "description": "Questo ciondolo a croce combina una montatura in lega di zinco con pietra artificiale. Il prodotto è indicato per la bigiotteria fai da te e la creazione di collane, quindi gli acquirenti forniscono autonomamente catena, cordino o accessori; il ciondolo è il componente pendente e non una collana finita.\n\nLe varianti sono identificate da un codice: dodici opzioni blu (Blue-A39321, Blue-A40019, Blue-A40026, Blue-A40027, Blue-A40028, Blue-A40050, Blue-A41812, Blue-A90256, Blue-A91903, Blue-B29337, Blue-B29340 e Blue-B72046) e un'opzione bianca (White-A62786). Il titolo descrive lo stile come bohémien e unisex, un aspetto importante quando lo si confronta con formati di ciondolo più rigorosi.\n\nIl titolo indica un semplice ciondolo a croce, senza corpus raffigurato, quindi gli acquirenti che cercano un crocifisso dovrebbero verificare il design prima di ordinare.",
+      "catholicContext": "Una semplice croce, non un crocifisso, poiché il prodotto è descritto solo come ciondolo a croce senza corpus di Cristo indicato; i due termini non sono intercambiabili.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accessori",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hfbd5a0659c99420892d71640d439f4b45.webp",
+      "imageAlt": "Ciondolo a croce in lega di zinco e pietra artificiale",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hfbd5a0659c99420892d71640d439f4b45.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H17cb47c1dc3444a495f455d0f9d60d63v.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6a57146a2b354a0c866eed3e333545fdl.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Habbc2fa4d85045d5a7ca17ae719c843d8.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H22e6130415ae4391933950675002cb9e9.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H51c90c5760344c52a009a7a9ecaf5ee6E.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-b29337",
+          "label": "blue-b29337",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--12"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H4c09c8e31541454ab4cb1b1e64a94d56k.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-a91903",
+          "label": "blue-a91903",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--13"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9aaed03069ce433296f2290912648e9aS.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-a40019",
+          "label": "blue-a40019",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H40fb3c47c1274712a1c35481c473442d7.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-a40026",
+          "label": "blue-a40026",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H83cfb1c9a2b441f594e5bcaf5b82e1d6y.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-a41812",
+          "label": "blue-a41812",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H3954d91b46634556b6a4f20cbd45f2b4r.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-a40050",
+          "label": "blue-a40050",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--10"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H54deecf8cd54435982e92441ed7c58cfd.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-a40027",
+          "label": "blue-a40027",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--11"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha1664c8462884f2ab7b5537f88c0fc4es.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-a39321",
+          "label": "blue-a39321",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--8"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hacaeb2110c9342d1abeba582263f40c2f.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - white-a62786",
+          "label": "white-a62786",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--9"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H221e90e5df774e8c89b978f799530f9ab.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-b29340",
+          "label": "blue-b29340",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H209c5df3527c417e8765201163a0f2a0Z.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-b72046",
+          "label": "blue-b72046",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H59423edbb31c459eb7532b48bdebca77K.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-a90256",
+          "label": "blue-a90256",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H5e09503194ef41838ccdd03ad624396cB.webp",
+          "alt": "Ciondolo a croce in lega di zinco e pietra artificiale - blue-a40028",
+          "label": "blue-a40028",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--5"
+        }
+      ],
+      "accent": "#8a7b55",
+      "features": [
+        "Realizzato in lega di zinco e pietra artificiale",
+        "Ciondolo a croce per bigiotteria fai da te e creazione di collane",
+        "Tredici varianti elencate: dodici blu e una bianca",
+        "Varianti blu identificate dai codici A39321, A40019, A40026, A40027, A40028, A40050, A41812, A90256, A91903, B29337, B29340 e B72046",
+        "Variante bianca indicata come White-A62786",
+        "Descritto come bohémien e unisex"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale",
+          "value": "Lega di zinco e pietra artificiale"
+        },
+        {
+          "name": "Tipo di prodotto",
+          "value": "Ciondolo a croce"
+        },
+        {
+          "name": "Uso previsto",
+          "value": "Bigiotteria fai da te e accessori per collane"
+        },
+        {
+          "name": "Numero di varianti",
+          "value": "13 elencate (12 blu, 1 bianca)"
+        },
+        {
+          "name": "Codici varianti blu",
+          "value": "A39321, A40019, A40026, A40027, A40028, A40050, A41812, A90256, A91903, B29337, B29340, B72046"
+        },
+        {
+          "name": "Codice variante bianca",
+          "value": "A62786"
+        },
+        {
+          "name": "Stile descritto",
+          "value": "Bohémien, unisex"
+        }
+      ],
+      "applications": [
+        "Montaggio di collane fai da te",
+        "Componenti per bigiotteria",
+        "Design di gioielli unisex",
+        "Pezzi pendenti in stile bohémien"
+      ],
+      "faq": [
+        {
+          "question": "Di cosa è fatto il ciondolo a croce?",
+          "answer": "Il ciondolo è descritto in lega di zinco con pietra artificiale. Nelle informazioni sul prodotto non sono specificati né il tipo di pietra né la placcatura o la finitura."
+        },
+        {
+          "question": "Quante varianti sono disponibili?",
+          "answer": "Sono elencate tredici varianti: dodici blu e una bianca. Ognuna è identificata da un codice, ad esempio Blue-A39321 o White-A62786."
+        },
+        {
+          "question": "È un crocifisso o una semplice croce?",
+          "answer": "Il prodotto è descritto come ciondolo a croce e non è indicato alcun corpus di Cristo. Gli acquirenti che necessitano di un crocifisso dovrebbero verificare il design prima di ordinare."
+        }
+      ],
+      "pricing": {
+        "price": "0.40",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.40",
+          "max": "1.37"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Ciondolo a croce in lega di zinco e pietra artificiale",
+          "description": "Un ciondolo a croce realizzato in lega di zinco e pietra artificiale, destinato alla bigiotteria fai da te e al montaggio di collane. Gli acquirenti possono scegliere tra tredici varianti elencate: dodici in blu e una in bianco. Il ciondolo si adatta a design unisex, quindi lo stesso pezzo può essere utilizzato sia nelle linee da uomo che da donna.",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hfbd5a0659c99420892d71640d439f4b45.jpg",
+            "https://sc04.alicdn.com/kf/H17cb47c1dc3444a495f455d0f9d60d63v.jpg",
+            "https://sc04.alicdn.com/kf/H6a57146a2b354a0c866eed3e333545fdl.jpg",
+            "https://sc04.alicdn.com/kf/Habbc2fa4d85045d5a7ca17ae719c843d8.jpg",
+            "https://sc04.alicdn.com/kf/H22e6130415ae4391933950675002cb9e9.jpg"
+          ],
+          "category": "Accessori",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale",
+              "value": "Lega di zinco e pietra artificiale"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo di prodotto",
+              "value": "Ciondolo a croce"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Uso previsto",
+              "value": "Bigiotteria fai da te e accessori per collane"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Numero di varianti",
+              "value": "13 elencate (12 blu, 1 bianca)"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Codici varianti blu",
+              "value": "A39321, A40019, A40026, A40027, A40028, A40050, A41812, A90256, A91903, B29337, B29340, B72046"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Codice variante bianca",
+              "value": "A62786"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Stile descritto",
+              "value": "Bohémien, unisex"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.40",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.40",
+              "maxPrice": "1.37",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Di cosa è fatto il ciondolo a croce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il ciondolo è descritto in lega di zinco con pietra artificiale. Nelle informazioni sul prodotto non sono specificati né il tipo di pietra né la placcatura o la finitura."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quante varianti sono disponibili?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sono elencate tredici varianti: dodici blu e una bianca. Ognuna è identificata da un codice, ad esempio Blue-A39321 o White-A62786."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "È un crocifisso o una semplice croce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il prodotto è descritto come ciondolo a croce e non è indicato alcun corpus di Cristo. Gli acquirenti che necessitano di un crocifisso dovrebbero verificare il design prima di ordinare."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+            "contentHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:30.099Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+            "contentHash": "8baac4b92d0f71d71e6ea0bc8725c435f839aeaf195e4c7184bf43df34867f0d",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:15.316Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602033259219",
+      "sourceId": "1602033259219",
+      "sourceFingerprint": "417c4b8274b207f7d5d00e431755547aa6275447ef42d95c89f088d20ac8e667",
+      "locale": "it",
+      "slug": "christmas-wooden-nativity-scene-manger-led-light-home-decor-ornament-wholesale-crafts",
+      "title": "Presepe in legno natalizio con luce LED per la casa",
+      "eyebrow": "Decorazioni",
+      "summary": "Presepe in legno natalizio con luce LED, decorazione per la casa, artigianato all'ingrosso",
+      "description": "Presepe in legno natalizio con luce LED, decorazione per la casa, artigianato all'ingrosso",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Decorazioni",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hb25f3f3a511b48dfaa1e8f0a8384b331W.webp",
+      "imageAlt": "Presepe in legno natalizio con luce LED per la casa",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb25f3f3a511b48dfaa1e8f0a8384b331W.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hef91e746b7c84e72ac8560416edde88bb.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbf26edec432d4014875d342640f665f7W.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hfbc21c5447514e5c88321939b23a8932e.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb20db9beb0ec4ceab292404333ce8a66h.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H2a1363c66bb643fabfdf6b9b329be2edh.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H699cc451fd62499699e3f0e87c260fdeR.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa - luminous-medium-manger",
+          "label": "luminous-medium-manger",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd832da36acbf430286c8c0edf208166c7.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa - luminous-large-manger-b",
+          "label": "luminous-large-manger-b",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hf7de1448dfcb46aab6e1359e90fd859cM.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa - non-luminous-large-manger-b",
+          "label": "non-luminous-large-manger-b",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hc44907f0148347dfbabfe587404179fam.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa - non-luminous-large-manger-a",
+          "label": "non-luminous-large-manger-a",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hcba0ce06c1814f7b814a0c5881dbae07u.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa - non-luminous-trumpet-manger",
+          "label": "non-luminous-trumpet-manger",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6bb1537d288a420e804aac8dc9227f739.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa - non-luminous-medium-manger",
+          "label": "non-luminous-medium-manger",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha24495214960466bbc5975f95b534ba1f.webp",
+          "alt": "Presepe in legno natalizio con luce LED per la casa - luminous-large-manger-a",
+          "label": "luminous-large-manger-a",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--1"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "Variante: Presepe grande luminoso A, Presepe grande luminoso B, Presepe medio luminoso, Presepe grande non luminoso A, Presepe grande non luminoso B, Presepe medio non luminoso, Presepe con tromba non luminoso"
+      ],
+      "specifications": [
+        {
+          "name": "Variante",
+          "value": "Presepe grande luminoso A, Presepe grande luminoso B, Presepe medio luminoso, Presepe grande non luminoso A, Presepe grande non luminoso B, Presepe medio non luminoso, Presepe con tromba non luminoso"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "3.39",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.39",
+          "max": "13.52"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Presepe in legno natalizio con luce LED per la casa",
+          "description": "Presepe in legno natalizio con luce LED, decorazione per la casa, artigianato all'ingrosso",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hb25f3f3a511b48dfaa1e8f0a8384b331W.jpg",
+            "https://sc04.alicdn.com/kf/Hef91e746b7c84e72ac8560416edde88bb.jpg",
+            "https://sc04.alicdn.com/kf/Hbf26edec432d4014875d342640f665f7W.jpg",
+            "https://sc04.alicdn.com/kf/Hfbc21c5447514e5c88321939b23a8932e.jpg",
+            "https://sc04.alicdn.com/kf/Hb20db9beb0ec4ceab292404333ce8a66h.jpg",
+            "https://sc04.alicdn.com/kf/H2a1363c66bb643fabfdf6b9b329be2edh.jpg"
+          ],
+          "category": "Decorazioni",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variante",
+              "value": "Presepe grande luminoso A, Presepe grande luminoso B, Presepe medio luminoso, Presepe grande non luminoso A, Presepe grande non luminoso B, Presepe medio non luminoso, Presepe con tromba non luminoso"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.39",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.39",
+              "maxPrice": "13.52",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+            "contentHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:51.084Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+            "contentHash": "4e103ff28adcb180728acd8b7637c97c9989b3f29f47167d2a9bb92f2ecb4525",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:17.376Z",
             "model": "deepseek-v4-flash"
           }
         }

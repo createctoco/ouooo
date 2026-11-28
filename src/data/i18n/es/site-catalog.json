@@ -2,13 +2,18 @@
   "schemaVersion": 3,
   "locale": "es",
   "sourceLocale": "en",
-  "sourceCatalogHash": "efff2b5301ddceb1aac31d9496624ec6924cf0580ea3f9d8e81d5e2227edfbc0",
-  "generatedAt": "2026-11-26T22:41:33.665Z",
+  "sourceCatalogHash": "8565b130796ff672f3a15833b536de05cf8f2943168c0dc799da3cd2bf96a3d3",
+  "generatedAt": "2026-11-28T21:30:13.929Z",
   "sync": {
     "mode": "incremental",
-    "cursor": "2026-11-25T22:52:04.717Z",
+    "cursor": "2026-11-27T22:24:54.398Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602033163746",
+      "1601591889447",
+      "1602033254816",
+      "1602033259219"
+    ],
     "deletedProductIds": [
       "AAHyTG7BAOVioqqEY6eonUzd",
       "AAHcTG7BAOVioqqEY6eepIEV",
@@ -30,12 +35,23 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1088,
+    "ready": 1098,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1088,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 10,
+    "generatedProductIds": [
+      "1601496647677",
+      "1602032339071",
+      "1602032292579",
+      "1602032227973",
+      "1602032375137",
+      "1602032278674",
+      "1602033163746",
+      "1601591889447",
+      "1602033254816",
+      "1602033259219"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 6,
     "dropped": 0,
@@ -256204,6 +256220,2300 @@
             "contentHash": "42120cb4e5abf6bfa5dc68464079176e9dfee66dbbb6bf6f6d9f184cc5b2a358",
             "attempts": 1,
             "updatedAt": "2026-11-25T22:54:24.322Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601496647677",
+      "sourceId": "1601496647677",
+      "sourceFingerprint": "d4814e1cd2319976e572ee93a6100476cd315a5812b55861242bb09dc0188f06",
+      "locale": "es",
+      "slug": "catholic-rosary-beads-made-of-stainless-steel-womens-bracelet-copper-color-gold-plated-non-fading-color-retaining",
+      "title": "Pulsera de rosario de acero inoxidable chapado en oro",
+      "eyebrow": "Pulsera de rosario",
+      "summary": "Esta pulsera de rosario combina un cálido acabado cobre-oro con una estructura de acero inoxidable. La superficie chapada en oro está diseñada para resistir el desvanecimiento, y la pulsera está disponible en tres variantes. Su forma compacta la convierte en un accesorio devocional fácil de llevar.",
+      "description": "Una pulsera de rosario en tono cobre-oro, fabricada en acero inoxidable y acabada con chapado en oro. La retención de color no desvanecible ayuda a mantener el cálido aspecto metálico con el tiempo. Disponible en tres variantes —Gold 3, Gold-1 y Gold-2— la pulsera ofrece una elección de estilos dentro de la misma paleta cobre-oro. La base de acero inoxidable aporta solidez a la pieza sin comprometer su apariencia delicada. Como pulsera de rosario, es un artículo devocional compacto para uso personal o como regalo.",
+      "catholicContext": "El Rosario es una oración católica centrada en la contemplación de los acontecimientos de la vida de Jesucristo y de la Virgen María.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseras de rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hb10749af6ecd498093872c2ab6a4c9c1k.webp",
+      "imageAlt": "Pulsera de rosario de acero inoxidable chapado en oro",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb10749af6ecd498093872c2ab6a4c9c1k.webp",
+          "alt": "Pulsera de rosario de acero inoxidable chapado en oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H1d1de3eb593c418981b324d6fb7f0620l.webp",
+          "alt": "Pulsera de rosario de acero inoxidable chapado en oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb0acffa88841409fb520042fca80f5012.webp",
+          "alt": "Pulsera de rosario de acero inoxidable chapado en oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H3a338b2a2b6e415f87269770a2c0ee03x.webp",
+          "alt": "Pulsera de rosario de acero inoxidable chapado en oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H2fdd3767ec3f4d32b373bc7b139e6be56.webp",
+          "alt": "Pulsera de rosario de acero inoxidable chapado en oro"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H09ab9778d17d4352b69940c41241b2ec0.webp",
+          "alt": "Pulsera de rosario de acero inoxidable chapado en oro - gold-1",
+          "label": "gold-1",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd4a39cba423941aabe1c40c7b72c97586.webp",
+          "alt": "Pulsera de rosario de acero inoxidable chapado en oro - gold-2",
+          "label": "gold-2",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H65a95355c2b04e029e539fe9db72a6c9q.webp",
+          "alt": "Pulsera de rosario de acero inoxidable chapado en oro - gold-3",
+          "label": "gold-3",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k-V--3"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Base de acero inoxidable con chapado en oro",
+        "Tono de color cobre-oro",
+        "Retención de color no desvanecible",
+        "Tres variantes: Gold 3, Gold-1, Gold-2",
+        "Formato de pulsera de rosario"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Acero inoxidable"
+        },
+        {
+          "name": "Acabado",
+          "value": "Chapado en oro"
+        },
+        {
+          "name": "Color",
+          "value": "Cobre oro"
+        },
+        {
+          "name": "Variantes",
+          "value": "Gold 3, Gold-1, Gold-2"
+        },
+        {
+          "name": "Categoría",
+          "value": "Pulseras de rosario"
+        }
+      ],
+      "applications": [
+        "Devoción personal",
+        "Regalo para un amigo o familiar católico",
+        "Inventario de suministros parroquiales o librería religiosa",
+        "Recuerdo para recaudación de fondos o evento ministerial"
+      ],
+      "faq": [
+        {
+          "question": "¿De qué material está hecha la pulsera de rosario?",
+          "answer": "La pulsera está hecha de acero inoxidable con chapado en oro."
+        },
+        {
+          "question": "¿El chapado en oro se desvanece con el tiempo?",
+          "answer": "El producto se describe con retención de color no desvanecible, lo que ayuda a mantener su apariencia con el cuidado adecuado."
+        },
+        {
+          "question": "¿Qué variantes están disponibles?",
+          "answer": "Hay tres variantes: Gold 3, Gold-1 y Gold-2."
+        }
+      ],
+      "pricing": {
+        "price": "3.19",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.90",
+          "max": "3.19"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Pulsera de rosario de acero inoxidable chapado en oro",
+          "description": "Esta pulsera de rosario combina un cálido acabado cobre-oro con una estructura de acero inoxidable. La superficie chapada en oro está diseñada para resistir el desvanecimiento, y la pulsera está disponible en tres variantes. Su forma compacta la convierte en un accesorio devocional fácil de llevar.",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FmBc3k",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hb10749af6ecd498093872c2ab6a4c9c1k.png",
+            "https://sc04.alicdn.com/kf/H1d1de3eb593c418981b324d6fb7f0620l.png",
+            "https://sc04.alicdn.com/kf/Hb0acffa88841409fb520042fca80f5012.png",
+            "https://sc04.alicdn.com/kf/H3a338b2a2b6e415f87269770a2c0ee03x.png",
+            "https://sc04.alicdn.com/kf/H2fdd3767ec3f4d32b373bc7b139e6be56.png"
+          ],
+          "category": "Pulseras de rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Acero inoxidable"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Acabado",
+              "value": "Chapado en oro"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Color",
+              "value": "Cobre oro"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes",
+              "value": "Gold 3, Gold-1, Gold-2"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Categoría",
+              "value": "Pulseras de rosario"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.90",
+              "maxPrice": "3.19",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿De qué material está hecha la pulsera de rosario?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La pulsera está hecha de acero inoxidable con chapado en oro."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿El chapado en oro se desvanece con el tiempo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El producto se describe con retención de color no desvanecible, lo que ayuda a mantener su apariencia con el cuidado adecuado."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué variantes están disponibles?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Hay tres variantes: Gold 3, Gold-1 y Gold-2."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+            "contentHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:08.717Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "2f76694087618ec9fe4437e90921b96fd266a93d9c994177f2983f1d4dc585b0",
+            "contentHash": "277a3fa0b5ebbad14f07bd1238f25e3ca6fea7786037e563e962406e4b217e78",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:44.409Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032339071",
+      "sourceId": "1602032339071",
+      "sourceFingerprint": "06bba8ce054c60f59cc57591c4c6eda6d3d1b184d4c120043f151ef8a527693e",
+      "locale": "es",
+      "slug": "wholesale-vintage-evil-eye-rosary-cross-charm-bracelet-zinc-alloy-religious-beaded-bracelet-jewelry-gift-unisex",
+      "title": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario",
+      "eyebrow": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario de estilo vintage en aleación de zinc",
+      "summary": "Los compradores que eligen entre tonos dorado y plateado pueden combinar esta pulsera de cuentas de estilo vintage con un regalo o una exhibición. Combina un dije de ojo turco con un dije de cruz de rosario en una estructura de aleación de zinc, de uso unisex, y está disponible en color dorado o plateado mixto en las variantes A, B y A + B.",
+      "description": "Esta pulsera combina un dije de ojo turco con un dije de cruz de rosario sobre una construcción de cuentas en aleación de zinc. El aspecto vintage se aprecia en el acabado de color mixto en lugar de un tono uniforme, y la composición se percibe como unisex.\n\nLos compradores eligen entre las familias de color dorado y plateado, y luego seleccionan la variante A, B o la combinada A + B según la variedad que deseen ofrecer. Dado que A y B son variantes separadas, se puede crear un surtido mixto a partir de una sola línea de producto en lugar de varias.",
+      "catholicContext": "El rosario es una oración católica centrada en la contemplación de los acontecimientos de la vida de Jesucristo y de la Virgen María; las cuentas de estilo rosario y el dije de cruz de la pulsera se relacionan con esa tradición devocional, aunque el artículo no es en sí mismo un sacramental.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseras de rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H59e37bfa53e6478086ed560f99ed75004.webp",
+      "imageAlt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H59e37bfa53e6478086ed560f99ed75004.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H631977d293494d50b298bec7c5bc1c3fp.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd2c966bccaa140fd917316559e63b9adS.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H899e79cb248b4187ba4cf417a949cba9o.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H665934d8b8d54e8a9fccd6682b8daeb6g.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hed19729afe7c4c99b2780ea94e2689e9M.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H41858682231140608b1dad1c67130e14j.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario - mixed-color-silver-b",
+          "label": "mixed-color-silver-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H0e2a5da7558743b493904e42e74172ddO.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario - mixed-color-silver-a",
+          "label": "mixed-color-silver-a",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H81645a8c56114c76af82609b80cfc9bdm.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario - mixed-color-gold-b",
+          "label": "mixed-color-gold-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9ee04f1f7a51490dabf9116d58ffcdd5s.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario - mixed-color-gold-a",
+          "label": "mixed-color-gold-a",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbb9cfaff4e71427895a6546bb27db975I.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario - mixed-color-silver-a-b",
+          "label": "mixed-color-silver-a-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H7221132c0115402e91a85384cdfebfa6d.webp",
+          "alt": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario - mixed-color-gold-a-b",
+          "label": "mixed-color-gold-a-b",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm-V--5"
+        }
+      ],
+      "accent": "#7a6d92",
+      "features": [
+        "Combina un dije de ojo turco con un dije de cruz de rosario",
+        "Construcción de cuentas en aleación de zinc",
+        "Acabado de color mixto de estilo vintage",
+        "Estilo unisex",
+        "Disponible en dorado mixto o plateado mixto"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aleación de zinc"
+        },
+        {
+          "name": "Construcción",
+          "value": "Pulsera de cuentas"
+        },
+        {
+          "name": "Dijes",
+          "value": "Dije de ojo turco y dije de cruz de rosario"
+        },
+        {
+          "name": "Estilo",
+          "value": "Vintage"
+        },
+        {
+          "name": "Usuario",
+          "value": "Unisex"
+        },
+        {
+          "name": "Opciones de color",
+          "value": "Dorado mixto; Plateado mixto"
+        },
+        {
+          "name": "Variantes",
+          "value": "A, B y A + B en cada color"
+        }
+      ],
+      "applications": [
+        "Venta minorista de regalos y surtidos de joyería con dijes",
+        "Exhibición de joyería junto a piezas de cuentas de estilo rosario",
+        "Stock de accesorios unisex en tonos dorado o plateado",
+        "Selecciones de variantes mixtas A + B para variedad de color"
+      ],
+      "faq": [
+        {
+          "question": "¿De qué material está hecha la pulsera de cuentas con dijes de ojo turco y cruz de rosario?",
+          "answer": "La pulsera está hecha de aleación de zinc con construcción de cuentas."
+        },
+        {
+          "question": "¿Qué variantes puedo pedir?",
+          "answer": "La pulsera está disponible en Dorado mixto A, Dorado mixto A + B, Dorado mixto B, Plateado mixto A, Plateado mixto A + B y Plateado mixto B."
+        },
+        {
+          "question": "¿La pulsera está diseñada para hombres o para mujeres?",
+          "answer": "La pulsera se presenta como unisex, por lo que no está designada para un solo género."
+        },
+        {
+          "question": "¿La pulsera lleva un crucifijo?",
+          "answer": "Los datos del producto describen un dije de cruz de rosario. Un crucifijo representa específicamente a Cristo en la cruz, así que confirme con nosotros el detalle del dije antes de hacer el pedido si esa distinción es importante para su surtido."
+        }
+      ],
+      "pricing": {
+        "price": "0.72",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.72",
+          "max": "1.97"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Pulsera de cuentas con dijes de ojo turco y cruz de rosario",
+          "description": "Los compradores que eligen entre tonos dorado y plateado pueden combinar esta pulsera de cuentas de estilo vintage con un regalo o una exhibición. Combina un dije de ojo turco con un dije de cruz de rosario en una estructura de aleación de zinc, de uso unisex, y está disponible en color dorado o plateado mixto en las variantes A, B y A + B.",
+          "sku": "ALI-AAEVTMb-AOXiPwuEY8CGN8Jm",
+          "image": [
+            "https://sc04.alicdn.com/kf/H59e37bfa53e6478086ed560f99ed75004.jpg",
+            "https://sc04.alicdn.com/kf/H631977d293494d50b298bec7c5bc1c3fp.jpg",
+            "https://sc04.alicdn.com/kf/Hd2c966bccaa140fd917316559e63b9adS.jpg",
+            "https://sc04.alicdn.com/kf/H899e79cb248b4187ba4cf417a949cba9o.jpg",
+            "https://sc04.alicdn.com/kf/H665934d8b8d54e8a9fccd6682b8daeb6g.jpg",
+            "https://sc04.alicdn.com/kf/Hed19729afe7c4c99b2780ea94e2689e9M.png"
+          ],
+          "category": "Pulseras de rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Aleación de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Construcción",
+              "value": "Pulsera de cuentas"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Dijes",
+              "value": "Dije de ojo turco y dije de cruz de rosario"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Estilo",
+              "value": "Vintage"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Usuario",
+              "value": "Unisex"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Opciones de color",
+              "value": "Dorado mixto; Plateado mixto"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes",
+              "value": "A, B y A + B en cada color"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.72",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.72",
+              "maxPrice": "1.97",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿De qué material está hecha la pulsera de cuentas con dijes de ojo turco y cruz de rosario?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La pulsera está hecha de aleación de zinc con construcción de cuentas."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué variantes puedo pedir?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La pulsera está disponible en Dorado mixto A, Dorado mixto A + B, Dorado mixto B, Plateado mixto A, Plateado mixto A + B y Plateado mixto B."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿La pulsera está diseñada para hombres o para mujeres?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La pulsera se presenta como unisex, por lo que no está designada para un solo género."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿La pulsera lleva un crucifijo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Los datos del producto describen un dije de cruz de rosario. Un crucifijo representa específicamente a Cristo en la cruz, así que confirme con nosotros el detalle del dije antes de hacer el pedido si esa distinción es importante para su surtido."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+            "contentHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:13.834Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "f2eb4234b17ef090c8f6b5ab95daf63ab2815a5fec19f72ea38d0215775a253f",
+            "contentHash": "bbc9a70700c3c7ad703dbadae7f7a41718f06f934c14ea61f1aa0cb5192b8caf",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:48.488Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032292579",
+      "sourceId": "1602032292579",
+      "sourceFingerprint": "6122a2bd85c95b8b36ed9eed632ca853e07a36273cc1e392b3600d889317b350",
+      "locale": "es",
+      "slug": "wholesale-vintage-cross-charm-pendant-adjustable-pearl-bracelet-alloy-rhinestone-fashion-jewelry-women-gift",
+      "title": "Pulsera de perlas con dije de cruz vintage",
+      "eyebrow": "Pulsera de perlas ajustable con dije de cruz estilo vintage",
+      "summary": "Esta pulsera ajustable combina una banda estilo perla con un dije de cruz de estilo vintage engastado en aleación y acentuado con pedrería. Los compradores pueden elegir entre cinco variantes coloridas, cada una identificada por su propio código de referencia. El cierre ajustable está diseñado para adaptarse a una variedad de tamaños de muñeca.",
+      "description": "Los elementos estilo perla forman la banda principal de esta pulsera, con un dije de cruz de aleación colgando como punto focal. Los acentos de pedrería se sitúan sobre el dije, dándole un acabado de inspiración vintage en lugar de un aspecto de metal liso. El cierre ajustable permite que la pulsera se adapte a diferentes tamaños de muñeca, lo que simplifica el almacenamiento de un solo diseño para toda una base de clientes.\n\nEl dije se lee como una cruz y no como un crucifijo, ya que los datos del producto describen un colgante de cruz. Los compradores que lo adquieran como joyería religiosa deben tener en cuenta esa distinción al publicarlo. Cinco variantes coloridas, con referencias ZJ16496 a ZJ16500, permiten un pedido mixto o una selección de un solo color según la demanda.",
+      "catholicContext": "Una cruz es un símbolo cristiano; un crucifijo representa específicamente a Cristo en la cruz, mientras que una cruz simple no lo hace.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseras de rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hb2cf422c71784905a45bf946766c7984w.webp",
+      "imageAlt": "Pulsera de perlas con dije de cruz vintage",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb2cf422c71784905a45bf946766c7984w.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hcf65410cef9a4293a17bac773068f0c4G.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hccdc5adcbce141349f7e3c89ff7cfb90R.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hcb8b59d097e74fe6bfd0b43f57344b6dR.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbf8932eeb9134e00b3e04e8a48087cf2h.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H756ba8ce689447afaba985872dc88ca5a.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H60eb83383d064248a532143a430701aeQ.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage - colorful-zj16499",
+          "label": "colorful-zj16499",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha078ccd356b9479abd3f92ca1b8768f4h.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage - colorful-zj16498",
+          "label": "colorful-zj16498",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hc4c4f4f7b974454a99cbd16dd1a9d67f4.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage - colorful-zj16500",
+          "label": "colorful-zj16500",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbeb04a4482fa48298f59af4bc92c41d53.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage - colorful-zj16497",
+          "label": "colorful-zj16497",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb5b71be5344946d881d80ad3cfd3ee65D.webp",
+          "alt": "Pulsera de perlas con dije de cruz vintage - colorful-zj16496",
+          "label": "colorful-zj16496",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6-V--1"
+        }
+      ],
+      "accent": "#8a7b55",
+      "features": [
+        "Banda de pulsera estilo perla con dije de cruz de aleación",
+        "Acentos de pedrería en el dije de estilo vintage",
+        "Cierre ajustable para una variedad de tamaños de muñeca",
+        "Cinco variantes coloridas, referencias ZJ16496 a ZJ16500",
+        "Diseñada como joyería de moda para mujer"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Banda estilo perla, dije de aleación, acentos de pedrería"
+        },
+        {
+          "name": "Dije",
+          "value": "Cruz de estilo vintage con detalles de pedrería"
+        },
+        {
+          "name": "Tamaño",
+          "value": "Ajustable"
+        },
+        {
+          "name": "Variantes",
+          "value": "Coloridas; ZJ16496, ZJ16497, ZJ16498, ZJ16499, ZJ16500"
+        },
+        {
+          "name": "Categoría",
+          "value": "Pulseras de rosario"
+        }
+      ],
+      "applications": [
+        "Exhibición minorista de joyería religiosa",
+        "Selección de regalos para mujer",
+        "Accesorio de moda para el día a día",
+        "Surtido de pulseras con variantes mixtas"
+      ],
+      "faq": [
+        {
+          "question": "¿Qué materiales se utilizan en esta pulsera?",
+          "answer": "La pulsera combina una banda estilo perla con un dije de cruz de aleación decorado con pedrería."
+        },
+        {
+          "question": "¿Cuántas variantes de color hay disponibles?",
+          "answer": "Se ofrecen cinco variantes coloridas, con referencias ZJ16496, ZJ16497, ZJ16498, ZJ16499 y ZJ16500."
+        },
+        {
+          "question": "¿El cierre ajustable se adapta a diferentes tamaños de muñeca?",
+          "answer": "El cierre es ajustable, por lo que la pulsera está pensada para adaptarse a una variedad de tamaños de muñeca."
+        }
+      ],
+      "pricing": {
+        "price": "0.74",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.74",
+          "max": "1.16"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Pulsera de perlas con dije de cruz vintage",
+          "description": "Esta pulsera ajustable combina una banda estilo perla con un dije de cruz de estilo vintage engastado en aleación y acentuado con pedrería. Los compradores pueden elegir entre cinco variantes coloridas, cada una identificada por su propio código de referencia. El cierre ajustable está diseñado para adaptarse a una variedad de tamaños de muñeca.",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CGNpj6",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hb2cf422c71784905a45bf946766c7984w.jpg",
+            "https://sc04.alicdn.com/kf/Hcf65410cef9a4293a17bac773068f0c4G.jpg",
+            "https://sc04.alicdn.com/kf/Hccdc5adcbce141349f7e3c89ff7cfb90R.jpg",
+            "https://sc04.alicdn.com/kf/Hcb8b59d097e74fe6bfd0b43f57344b6dR.jpg",
+            "https://sc04.alicdn.com/kf/Hbf8932eeb9134e00b3e04e8a48087cf2h.jpg",
+            "https://sc04.alicdn.com/kf/H756ba8ce689447afaba985872dc88ca5a.jpg"
+          ],
+          "category": "Pulseras de rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Banda estilo perla, dije de aleación, acentos de pedrería"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Dije",
+              "value": "Cruz de estilo vintage con detalles de pedrería"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tamaño",
+              "value": "Ajustable"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes",
+              "value": "Coloridas; ZJ16496, ZJ16497, ZJ16498, ZJ16499, ZJ16500"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Categoría",
+              "value": "Pulseras de rosario"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.74",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.74",
+              "maxPrice": "1.16",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué materiales se utilizan en esta pulsera?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La pulsera combina una banda estilo perla con un dije de cruz de aleación decorado con pedrería."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuántas variantes de color hay disponibles?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Se ofrecen cinco variantes coloridas, con referencias ZJ16496, ZJ16497, ZJ16498, ZJ16499 y ZJ16500."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿El cierre ajustable se adapta a diferentes tamaños de muñeca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El cierre es ajustable, por lo que la pulsera está pensada para adaptarse a una variedad de tamaños de muñeca."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+            "contentHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:08.786Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "d7053b419ca10cd985874b75329482a5c92a7a5eb7d42672f1203952a1858f56",
+            "contentHash": "8cf2d74200318e6904391b5b2bd54265f5c79e7ffdd56bbb65671313b7029af7",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:51.980Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032227973",
+      "sourceId": "1602032227973",
+      "sourceFingerprint": "88083a8d613f01abecbf9213eec54c6fd593e64b6bc0b1dda9526f8b00a003cf",
+      "locale": "es",
+      "slug": "wholesale-zinc-alloy-rhinestone-enamel-pendant-charm-keychain-car-hanging-ornament-vintage-jewelry-accessories",
+      "title": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte",
+      "eyebrow": "Dije colgante y adorno para colgar de aleación de zinc de estilo vintage con detalles de circonita y esmalte",
+      "summary": "Este dije de aleación de zinc funciona como pieza de llavero o como pequeño adorno para colgar. Los detalles de circonita y esmalte le dan un aspecto vintage. Los compradores pueden elegir entre cinco variantes en tono oro rosa con diferentes formas y tamaños, incluyendo un estilo ovalado con esmalte y un rectángulo.",
+      "description": "Para compradores que arman pequeñas líneas de accesorios, este dije de aleación de zinc se puede colgar como adorno o enganchar a las llaves como pieza colgante. Los detalles de circonita y esmalte le dan a cada variante un carácter vintage en lugar de un acabado metálico liso.\n\nLa gama cubre cinco variantes en oro rosa. Las formas incluyen un corazón con circonitas, un óvalo con esmalte, un óvalo hueco, un rectángulo y un corazón combinado con una pieza de perla. Los tamaños van de aproximadamente 3,2 cm hasta 5,2 cm, por lo que el comprador puede agruparlas por forma o por escala.",
+      "catholicContext": "El Rosario es una oración católica centrada en la contemplación de los acontecimientos de la vida de Jesucristo y de la Virgen María, con misterios agrupados en Gozosos, Luminosos, Dolorosos y Gloriosos.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseras de rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hebbe5f4dbfaf4763ac85c84e8aebb2b4r.webp",
+      "imageAlt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hebbe5f4dbfaf4763ac85c84e8aebb2b4r.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H26ef477d1d4041f497b05e89cc3c062fA.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H1c8f63f83b2e46ea9295c4e696bd7254L.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H11007c7c431a4e6c9d0a442ad0a471a2Y.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H4f214f7d61f743a69b6342c7dc3ee56dd.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Haae1da59910d4ba2b058bfa98d407f53o.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte - oval-hollow-5-2-4-2cm-rose-gold",
+          "label": "oval-hollow-5-2-4-2cm-rose-gold",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H481c85613ee54fb7a1f582242091aabbH.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte - rose-gold-love-pearl-piece",
+          "label": "rose-gold-love-pearl-piece",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H12669842a4074f2c97db079445eb572dI.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte - rectangle-4-7-3-2cm-rose-gold",
+          "label": "rectangle-4-7-3-2cm-rose-gold",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6f75462c6c634ee3be72dd4816541ae2z.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte - oval-enamel-color-5-4-2cm-rose-gold-pearl-piece",
+          "label": "oval-enamel-color-5-4-2cm-rose-gold-pearl-piece",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H54abee25ff7a4ddeba33ea20965f58a4k.webp",
+          "alt": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte - love-full-diamond-4-3cm-rose-gold",
+          "label": "love-full-diamond-4-3cm-rose-gold",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc-V--1"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "Dije de aleación de zinc que funciona como adorno para colgar o pieza de llavero",
+        "Detalles de circonita y esmalte para un acabado de estilo vintage",
+        "Cinco variantes en oro rosa con formas de corazón, óvalo y rectángulo",
+        "Tamaños que van de aproximadamente 3,2 cm a 5,2 cm según la variante",
+        "La variante ovalada con esmalte se combina con una pieza de perla"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aleación de zinc con detalles de circonita y esmalte"
+        },
+        {
+          "name": "Acabado",
+          "value": "Oro rosa"
+        },
+        {
+          "name": "Variantes",
+          "value": "Love Full Diamond 4,3 cm; Óvalo con esmalte de color 5 x 4,2 cm con pieza de perla; Óvalo hueco 5,2 x 4,2 cm; Rectángulo 4,7 x 3,2 cm; Love en oro rosa con pieza de perla"
+        },
+        {
+          "name": "Rango de tamaño",
+          "value": "Aproximadamente de 3,2 cm a 5,2 cm"
+        }
+      ],
+      "applications": [
+        "Dije para llavero o colgante",
+        "Adorno colgante para automóvil",
+        "Accesorio para bolso o tirador de cremallera",
+        "Pequeña pieza decorativa para colgar"
+      ],
+      "faq": [
+        {
+          "question": "¿De qué están hechos estos dijes?",
+          "answer": "Cada dije está hecho de aleación de zinc con detalles de circonita y esmalte en un acabado oro rosa."
+        },
+        {
+          "question": "¿Cuántas variantes hay disponibles y en qué se diferencian?",
+          "answer": "Hay cinco variantes en oro rosa: un Love Full Diamond de 4,3 cm, un estilo ovalado con esmalte de color de 5 x 4,2 cm con una pieza de perla, un óvalo hueco de 5,2 x 4,2 cm, un rectángulo de 4,7 x 3,2 cm, y un estilo love en oro rosa con una pieza de perla."
+        },
+        {
+          "question": "¿Cuál es el tamaño más grande de la gama?",
+          "answer": "La variante de óvalo hueco es la más grande con 5,2 x 4,2 cm, mientras que el rectángulo es el más pequeño con 4,7 x 3,2 cm."
+        }
+      ],
+      "pricing": {
+        "price": "0.76",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.55",
+          "max": "0.76"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Llavero o Adorno Colgante con Dije de Circonita y Esmalte",
+          "description": "Este dije de aleación de zinc funciona como pieza de llavero o como pequeño adorno para colgar. Los detalles de circonita y esmalte le dan un aspecto vintage. Los compradores pueden elegir entre cinco variantes en tono oro rosa con diferentes formas y tamaños, incluyendo un estilo ovalado con esmalte y un rectángulo.",
+          "sku": "ALI-AAGXTMb-AOXiPwuEY8CGKZyc",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hebbe5f4dbfaf4763ac85c84e8aebb2b4r.jpg",
+            "https://sc04.alicdn.com/kf/H26ef477d1d4041f497b05e89cc3c062fA.jpg",
+            "https://sc04.alicdn.com/kf/H1c8f63f83b2e46ea9295c4e696bd7254L.jpg",
+            "https://sc04.alicdn.com/kf/H11007c7c431a4e6c9d0a442ad0a471a2Y.jpg",
+            "https://sc04.alicdn.com/kf/H4f214f7d61f743a69b6342c7dc3ee56dd.jpg"
+          ],
+          "category": "Pulseras de rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Aleación de zinc con detalles de circonita y esmalte"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Acabado",
+              "value": "Oro rosa"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes",
+              "value": "Love Full Diamond 4,3 cm; Óvalo con esmalte de color 5 x 4,2 cm con pieza de perla; Óvalo hueco 5,2 x 4,2 cm; Rectángulo 4,7 x 3,2 cm; Love en oro rosa con pieza de perla"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Rango de tamaño",
+              "value": "Aproximadamente de 3,2 cm a 5,2 cm"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.76",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.55",
+              "maxPrice": "0.76",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿De qué están hechos estos dijes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cada dije está hecho de aleación de zinc con detalles de circonita y esmalte en un acabado oro rosa."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuántas variantes hay disponibles y en qué se diferencian?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Hay cinco variantes en oro rosa: un Love Full Diamond de 4,3 cm, un estilo ovalado con esmalte de color de 5 x 4,2 cm con una pieza de perla, un óvalo hueco de 5,2 x 4,2 cm, un rectángulo de 4,7 x 3,2 cm, y un estilo love en oro rosa con una pieza de perla."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuál es el tamaño más grande de la gama?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La variante de óvalo hueco es la más grande con 5,2 x 4,2 cm, mientras que el rectángulo es el más pequeño con 4,7 x 3,2 cm."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+            "contentHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:21.338Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "c14a7221dc5a1376c57c3165b71d493833e80a3e86f17f1f8e6695cf51d9cd14",
+            "contentHash": "a8e1615aabc31beb56749e2fb4213e603d3012739c6d6307a428902d83df55a1",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:56.827Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032375137",
+      "sourceId": "1602032375137",
+      "sourceFingerprint": "c187308ec31bb14e5e441c9778d4db1c6f7f84d1f429afa659a8028f9a99bc6a",
+      "locale": "es",
+      "slug": "catholic-christmas-eve-wooden-hanging-plaque-decoration-party-holiday-gift-wholesale-wood-craft-ornament",
+      "title": "Placa colgante de madera católica de Nochebuena",
+      "eyebrow": "Decoración de placa colgante de madera católica de Nochebuena",
+      "summary": "Una placa colgante de madera pintada con temática católica de Nochebuena. Hecha a mano en madera, es adecuada para decoración navideña, para regalar o para surtidos de manualidades. La placa se produce en Zhejiang, China, y está disponible para pedidos al por mayor.",
+      "description": "Esta placa colgante de madera lleva una temática católica de Nochebuena, lo que la convierte en una pieza enfocada para exhibiciones navideñas. La placa está hecha a mano y pintada a mano, y el acabado pintado da a cada pieza su detalle superficial. La construcción en madera la mantiene dentro de la categoría de adornos y placas para decoración de temporada. La placa está fabricada en Zhejiang, China, y se ofrece para compra al por mayor. Se puede colgar como parte de la decoración navideña o incluir en un surtido de regalos religiosos.",
+      "catholicContext": "El Catecismo católico reconoce las devociones populares, como el Rosario y las medallas, como formas de piedad que rodean la vida sacramental, pero no sustituyen la vida litúrgica de la Iglesia.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Adornos",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAFBTMb-AOXiPwuEY8CGNF94",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H1e24cc0f146949ee80d710da4fbcb4346.webp",
+      "imageAlt": "Placa colgante de madera católica de Nochebuena",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H1e24cc0f146949ee80d710da4fbcb4346.webp",
+          "alt": "Placa colgante de madera católica de Nochebuena"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H485e7e2802f44f9abbad2b7984bf4d9cS.webp",
+          "alt": "Placa colgante de madera católica de Nochebuena"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb06caf99b4e84ea7a7af15eae642fc6bF.webp",
+          "alt": "Placa colgante de madera católica de Nochebuena"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H86a19d672d724f8b81032b82e0171bd0L.webp",
+          "alt": "Placa colgante de madera católica de Nochebuena"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H2956d9afc91f44cb84a1ebd1f29a8121R.webp",
+          "alt": "Placa colgante de madera católica de Nochebuena"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8b6b4a",
+      "features": [
+        "Construcción en madera",
+        "Hecha a mano",
+        "Acabado pintado",
+        "Temática católica de Nochebuena",
+        "Formato de placa colgante"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Madera"
+        },
+        {
+          "name": "Tipo de producto",
+          "value": "Placa"
+        },
+        {
+          "name": "Técnica",
+          "value": "Pintada"
+        },
+        {
+          "name": "Característica",
+          "value": "Hecha a mano"
+        },
+        {
+          "name": "Temática",
+          "value": "Religiosa"
+        },
+        {
+          "name": "Lugar de origen",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Decoración navideña",
+        "Regalo religioso",
+        "Decoración del hogar",
+        "Surtido de adornos de manualidades"
+      ],
+      "faq": [
+        {
+          "question": "¿De qué material está hecha la placa colgante de madera católica de Nochebuena?",
+          "answer": "La placa está hecha de madera."
+        },
+        {
+          "question": "¿La placa está hecha a mano y pintada?",
+          "answer": "Sí, la placa está hecha a mano y tiene un acabado pintado."
+        },
+        {
+          "question": "¿Dónde se produce la placa?",
+          "answer": "El lugar de origen es Zhejiang, China (CN;ZHE)."
+        }
+      ],
+      "pricing": {
+        "price": "1.35",
+        "regularPrice": "1.35",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.98",
+          "max": "1.35"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Placa colgante de madera católica de Nochebuena",
+          "description": "Una placa colgante de madera pintada con temática católica de Nochebuena. Hecha a mano en madera, es adecuada para decoración navideña, para regalar o para surtidos de manualidades. La placa se produce en Zhejiang, China, y está disponible para pedidos al por mayor.",
+          "sku": "ALI-AAFBTMb-AOXiPwuEY8CGNF94",
+          "image": [
+            "https://sc04.alicdn.com/kf/H1e24cc0f146949ee80d710da4fbcb4346.jpg",
+            "https://sc04.alicdn.com/kf/H485e7e2802f44f9abbad2b7984bf4d9cS.jpg",
+            "https://sc04.alicdn.com/kf/Hb06caf99b4e84ea7a7af15eae642fc6bF.jpg",
+            "https://sc04.alicdn.com/kf/H86a19d672d724f8b81032b82e0171bd0L.jpg",
+            "https://sc04.alicdn.com/kf/H2956d9afc91f44cb84a1ebd1f29a8121R.jpg"
+          ],
+          "category": "Adornos",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Madera"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de producto",
+              "value": "Placa"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Técnica",
+              "value": "Pintada"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Característica",
+              "value": "Hecha a mano"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Temática",
+              "value": "Religiosa"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lugar de origen",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.35",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.98",
+              "maxPrice": "1.35",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿De qué material está hecha la placa colgante de madera católica de Nochebuena?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La placa está hecha de madera."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿La placa está hecha a mano y pintada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, la placa está hecha a mano y tiene un acabado pintado."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Dónde se produce la placa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El lugar de origen es Zhejiang, China (CN;ZHE)."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+            "contentHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:17.300Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "66ceea68b8f7ab5ea242fe41309f2e1dbfc57c1df7125571a227746ea8f172b7",
+            "contentHash": "406e197b66e6af102c108a32ce627d4cc4be939db4a9488a69eaa8112d64e2a8",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:29:59.341Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602032278674",
+      "sourceId": "1602032278674",
+      "sourceFingerprint": "0506929a1e1144f95d6296b1324c5cceebd06f4f0db739f21b6ec958295bc5e4",
+      "locale": "es",
+      "slug": "wholesale-stainless-steel-square-photo-locket-adjustable-pull-chain-bracelet-fashion-jewelry-women-men-gift",
+      "title": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor",
+      "eyebrow": "Pulseras de rosario",
+      "summary": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor, pulsera de moda, joyería para mujer y hombre, regalo",
+      "description": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor, pulsera de moda, joyería para mujer y hombre, regalo",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseras de rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H66f91b0ef41b49718afd1cd93128b49ed.webp",
+      "imageAlt": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H66f91b0ef41b49718afd1cd93128b49ed.webp",
+          "alt": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/He90181c1cda04fe58fad255c2224490fU.webp",
+          "alt": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6066425ff0964df8a3e98239419f3fa0f.webp",
+          "alt": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd11352cb6da64079b5755bbfb3c5c8e30.webp",
+          "alt": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H886aec1d8b784b94baa70d61d3a8765ff.webp",
+          "alt": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha1d64554ea0143e5a0688d9dc1dc2e8f2.webp",
+          "alt": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H73a05fd6ba21427ca1a550082375898dt.webp",
+          "alt": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor - gold-1",
+          "label": "gold-1",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbb12c12fc4344941b4e6e30e358d5fc0Q.webp",
+          "alt": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor - silver-2",
+          "label": "silver-2",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL-V--2"
+        }
+      ],
+      "accent": "#6f7c72",
+      "features": [
+        "Variante: Gold-1, Silver-2"
+      ],
+      "specifications": [
+        {
+          "name": "Variante",
+          "value": "Gold-1, Silver-2"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "1.23",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.23",
+          "max": "1.50"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor",
+          "description": "Dije cuadrado para foto de acero inoxidable con cadena ajustable al por mayor, pulsera de moda, joyería para mujer y hombre, regalo",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8CGNtaL",
+          "image": [
+            "https://sc04.alicdn.com/kf/H66f91b0ef41b49718afd1cd93128b49ed.jpg",
+            "https://sc04.alicdn.com/kf/He90181c1cda04fe58fad255c2224490fU.jpg",
+            "https://sc04.alicdn.com/kf/H6066425ff0964df8a3e98239419f3fa0f.jpg",
+            "https://sc04.alicdn.com/kf/Hd11352cb6da64079b5755bbfb3c5c8e30.jpg",
+            "https://sc04.alicdn.com/kf/H886aec1d8b784b94baa70d61d3a8765ff.jpg",
+            "https://sc04.alicdn.com/kf/Ha1d64554ea0143e5a0688d9dc1dc2e8f2.jpg"
+          ],
+          "category": "Pulseras de rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variante",
+              "value": "Gold-1, Silver-2"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.23",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.23",
+              "maxPrice": "1.50",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+            "contentHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+            "attempts": 0,
+            "updatedAt": "2026-11-27T22:25:35.206Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "d1a08398967b13e70cb1f5fbcca3fbc3e1eaac358f10a050e03804ac717f2963",
+            "contentHash": "36f0196de8114f43078c45f286e3186e7314b043d7949258ce7f86db92029048",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:00.729Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602033163746",
+      "sourceId": "1602033163746",
+      "sourceFingerprint": "0bc82ff7250fba80ad5db90cf8bc920b85305b9d7a7f541b50bbb70dc61ccc44",
+      "locale": "es",
+      "slug": "wholesale-wooden-animal-figurine-2d-printed-desktop-home-decoration-ornament-gift-love-style",
+      "title": "Adorno de figura animal en madera con impresión UV 2D",
+      "eyebrow": "Figura animal en madera con impresión UV 2D",
+      "summary": "Una figura animal en madera decorada con impresión UV 2D, pensada para exhibición en escritorio y hogar. La imagen impresa plana se asienta sobre un cuerpo de madera, lo que da al adorno una construcción ligera y ecológica. Funciona como un pequeño acento decorativo, recuerdo o artículo de regalo en ocasiones festivas y cotidianas.",
+      "description": "Esta figura animal está cortada en madera y acabada con impresión UV 2D, por lo que el diseño se imprime directamente sobre la superficie de la madera en lugar de aplicarse como una capa separada. El resultado es un adorno plano y gráfico que conserva el aspecto natural de la base de madera mientras lleva un motivo animal impreso claramente.\n\nComo se trata de una decoración de escritorio a pequeña escala, se adapta a su colocación en encimeras, estantes y mesas en hogares, oficinas y exhibiciones minoristas. El material de madera ecológico y el acabado impreso lo convierten en una opción práctica para surtidos de regalo y recuerdo, incluidos los programas de temporada. No es una figura tallada en tres dimensiones; los compradores deben planificar en torno al formato impreso plano 2D al establecer expectativas.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Adornos",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAFATMb-AOXiPwuEY8CGOFf7",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hf19aa67f2b91479b90dd9987548d2a46D.webp",
+      "imageAlt": "Adorno de figura animal en madera con impresión UV 2D",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hf19aa67f2b91479b90dd9987548d2a46D.webp",
+          "alt": "Adorno de figura animal en madera con impresión UV 2D"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H98f0f917c71645b0a73c29e31fcf0412s.webp",
+          "alt": "Adorno de figura animal en madera con impresión UV 2D"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hfe733b59778d4a80b02b79e451639afaq.webp",
+          "alt": "Adorno de figura animal en madera con impresión UV 2D"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hf0356fb997ca483e9b1574c7fe085940T.webp",
+          "alt": "Adorno de figura animal en madera con impresión UV 2D"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha4ec2db31ba047678adb555cb259a370W.webp",
+          "alt": "Adorno de figura animal en madera con impresión UV 2D"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#9a6b63",
+      "features": [
+        "Construcción en madera con diseño animal impreso en UV 2D",
+        "Gráfico impreso plano en lugar de una figura tallada en tres dimensiones",
+        "Material de madera ecológico",
+        "Fabricado para decoración de escritorio y hogar",
+        "Temática animal adecuada para surtidos de regalo y recuerdo"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Madera"
+        },
+        {
+          "name": "Tipo de producto",
+          "value": "Figura"
+        },
+        {
+          "name": "Técnica",
+          "value": "Impresión UV"
+        },
+        {
+          "name": "Formato de impresión",
+          "value": "2D"
+        },
+        {
+          "name": "Temática",
+          "value": "Animal"
+        },
+        {
+          "name": "Característica",
+          "value": "Ecológico"
+        },
+        {
+          "name": "Lugar de origen",
+          "value": "Zhejiang, China"
+        }
+      ],
+      "applications": [
+        "Decoración de escritorio y estantes en hogares y oficinas",
+        "Artículos de regalo y recuerdo",
+        "Surtidos de exhibición de temporada y festivos",
+        "Acentos decorativos para bodas y eventos"
+      ],
+      "faq": [
+        {
+          "question": "¿Es esta una figura tallada en tres dimensiones?",
+          "answer": "No. Los datos del producto especifican impresión UV 2D sobre una figura de madera, por lo que el diseño animal es una imagen impresa plana sobre un cuerpo de madera en lugar de una escultura tallada en tres dimensiones."
+        },
+        {
+          "question": "¿Qué material y método de impresión se utilizan?",
+          "answer": "La figura está hecha de madera y decorada mediante impresión UV, un proceso que cura el diseño impreso sobre la superficie. El material de madera se indica como ecológico."
+        },
+        {
+          "question": "¿Dónde se fabrica la figura?",
+          "answer": "El lugar de origen indicado es Zhejiang, China (CN;ZHE)."
+        }
+      ],
+      "pricing": {
+        "price": "1.50",
+        "regularPrice": "1.50",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.08",
+          "max": "1.50"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Adorno de figura animal en madera con impresión UV 2D",
+          "description": "Una figura animal en madera decorada con impresión UV 2D, pensada para exhibición en escritorio y hogar. La imagen impresa plana se asienta sobre un cuerpo de madera, lo que da al adorno una construcción ligera y ecológica. Funciona como un pequeño acento decorativo, recuerdo o artículo de regalo en ocasiones festivas y cotidianas.",
+          "sku": "ALI-AAFATMb-AOXiPwuEY8CGOFf7",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hf19aa67f2b91479b90dd9987548d2a46D.jpg",
+            "https://sc04.alicdn.com/kf/H98f0f917c71645b0a73c29e31fcf0412s.jpg",
+            "https://sc04.alicdn.com/kf/Hfe733b59778d4a80b02b79e451639afaq.jpg",
+            "https://sc04.alicdn.com/kf/Hf0356fb997ca483e9b1574c7fe085940T.jpg",
+            "https://sc04.alicdn.com/kf/Ha4ec2db31ba047678adb555cb259a370W.jpg"
+          ],
+          "category": "Adornos",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Madera"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de producto",
+              "value": "Figura"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Técnica",
+              "value": "Impresión UV"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Formato de impresión",
+              "value": "2D"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Temática",
+              "value": "Animal"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Característica",
+              "value": "Ecológico"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lugar de origen",
+              "value": "Zhejiang, China"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.50",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.08",
+              "maxPrice": "1.50",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Es esta una figura tallada en tres dimensiones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Los datos del producto especifican impresión UV 2D sobre una figura de madera, por lo que el diseño animal es una imagen impresa plana sobre un cuerpo de madera en lugar de una escultura tallada en tres dimensiones."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué material y método de impresión se utilizan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La figura está hecha de madera y decorada mediante impresión UV, un proceso que cura el diseño impreso sobre la superficie. El material de madera se indica como ecológico."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Dónde se fabrica la figura?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El lugar de origen indicado es Zhejiang, China (CN;ZHE)."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+            "contentHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:30.056Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "1de68b1a45b39d559dc99fcfe6e6b22a513558dd6cd324b45d8ed7cd7d846b55",
+            "contentHash": "be4db5bde18f91f10777b52a2df5f8068bd1b2cf9501cabc454e225fd495ccd5",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:04.015Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601591889447",
+      "sourceId": "1601591889447",
+      "sourceFingerprint": "b1dbf3b67485a393b113ba833b6418f318dc2990416373ec12f5e8fc3cf65f4c",
+      "locale": "es",
+      "slug": "zinc-alloy-gold-plated-lobster-clasp-diy-jewelry-accessories-necklace-clasp-bracelet-keychain-pendant-full-specifications",
+      "title": "Cierre de langosta de aleación de zinc bañado en oro",
+      "eyebrow": "Cierre de langosta de aleación de zinc bañado en oro",
+      "summary": "Este cierre de langosta de aleación de zinc bañado en oro cuenta con un mecanismo de resorte para un cierre seguro. Está disponible en once tamaños, desde 10 mm hasta 34 mm, adecuados tanto para pulseras delicadas como para llaveros. El cierre es un componente práctico para el ensamblaje y la reparación de joyas.",
+      "description": "El acabado bañado en oro le da a este cierre de langosta de aleación de zinc un aspecto brillante y pulido que combina bien con cadenas y componentes de tono dorado. Su mecanismo de resorte se abre suavemente y se cierra de golpe, lo que lo convierte en una opción fiable para collares y pulseras que necesitan un cierre seguro. El cierre está disponible en tamaños de 10 mm a 34 mm, para que pueda adaptarlo a diferentes grosores de cordón, cadena o alambre. Úselo para joyería DIY, llaveros, accesorios para colgantes y proyectos de manualidades en general. La base de aleación de zinc ofrece durabilidad para el uso diario, mientras que el baño de oro añade un toque decorativo.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accesorios",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAHJTMb-AOXiPwuEY8Fg9oQ-",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/H9b58d16c6a0a4984afd04eaa20def770s.webp",
+      "imageAlt": "Cierre de langosta de aleación de zinc bañado en oro",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9b58d16c6a0a4984afd04eaa20def770s.webp",
+          "alt": "Cierre de langosta de aleación de zinc bañado en oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H59922f225ef24ccf930b01cc5f2e08b4E.webp",
+          "alt": "Cierre de langosta de aleación de zinc bañado en oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H3095ebb2d0f440bfbfb634d86cc8cb04c.webp",
+          "alt": "Cierre de langosta de aleación de zinc bañado en oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H4baa3f3f494342cb8103ae165e45197dJ.webp",
+          "alt": "Cierre de langosta de aleación de zinc bañado en oro"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H8fb29fb053e44e478a11ceefdf396ebau.webp",
+          "alt": "Cierre de langosta de aleación de zinc bañado en oro"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9b58d16c6a0a4984afd04eaa20def770s.webp",
+          "alt": "Cierre de langosta de aleación de zinc bañado en oro - 23 mm",
+          "label": "23 mm",
+          "sku": "ALI-AAHJTMb-AOXiPwuEY8Fg9oQ--V--8"
+        }
+      ],
+      "accent": "#7a6d92",
+      "features": [
+        "Construcción de aleación de zinc bañada en oro",
+        "Mecanismo de resorte para un cierre seguro",
+        "Disponible en 11 tamaños de 10 mm a 34 mm",
+        "Adecuado para collares, pulseras, llaveros y colgantes",
+        "Acabado dorado brillante que complementa los componentes de color dorado"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aleación de zinc"
+        },
+        {
+          "name": "Acabado",
+          "value": "Bañado en oro"
+        },
+        {
+          "name": "Tamaños disponibles",
+          "value": "10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm, 34 mm"
+        },
+        {
+          "name": "Tipo de cierre",
+          "value": "Cierre de langosta"
+        }
+      ],
+      "applications": [
+        "Fabricación de collares DIY",
+        "Ensamblaje de pulseras",
+        "Fijación para llaveros",
+        "Colgado de colgantes"
+      ],
+      "faq": [
+        {
+          "question": "¿Qué tamaños están disponibles para este cierre de langosta?",
+          "answer": "El cierre está disponible en 10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm y 34 mm."
+        },
+        {
+          "question": "¿De qué material está hecho el cierre?",
+          "answer": "Está hecho de aleación de zinc con un acabado bañado en oro."
+        },
+        {
+          "question": "¿Se puede usar este cierre para llaveros?",
+          "answer": "Sí, el cierre de langosta es adecuado tanto para la fijación de llaveros como para la fabricación de joyas."
+        }
+      ],
+      "pricing": {
+        "price": "0.03",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.03",
+          "max": "0.19"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Cierre de langosta de aleación de zinc bañado en oro",
+          "description": "Este cierre de langosta de aleación de zinc bañado en oro cuenta con un mecanismo de resorte para un cierre seguro. Está disponible en once tamaños, desde 10 mm hasta 34 mm, adecuados tanto para pulseras delicadas como para llaveros. El cierre es un componente práctico para el ensamblaje y la reparación de joyas.",
+          "sku": "ALI-AAHJTMb-AOXiPwuEY8Fg9oQ-",
+          "image": [
+            "https://sc04.alicdn.com/kf/H9b58d16c6a0a4984afd04eaa20def770s.png",
+            "https://sc04.alicdn.com/kf/H59922f225ef24ccf930b01cc5f2e08b4E.jpg",
+            "https://sc04.alicdn.com/kf/H3095ebb2d0f440bfbfb634d86cc8cb04c.jpg",
+            "https://sc04.alicdn.com/kf/H4baa3f3f494342cb8103ae165e45197dJ.png",
+            "https://sc04.alicdn.com/kf/H8fb29fb053e44e478a11ceefdf396ebau.png"
+          ],
+          "category": "Accesorios",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Aleación de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Acabado",
+              "value": "Bañado en oro"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tamaños disponibles",
+              "value": "10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm, 34 mm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de cierre",
+              "value": "Cierre de langosta"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.03",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.03",
+              "maxPrice": "0.19",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué tamaños están disponibles para este cierre de langosta?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El cierre está disponible en 10 mm, 12 mm, 14 mm, 15 mm, 16 mm, 18 mm, 21 mm, 23 mm, 25 mm, 30 mm y 34 mm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿De qué material está hecho el cierre?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Está hecho de aleación de zinc con un acabado bañado en oro."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Se puede usar este cierre para llaveros?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, el cierre de langosta es adecuado tanto para la fijación de llaveros como para la fabricación de joyas."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+            "contentHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:29.214Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "dff9b93d833b17911394d7c3d10a07f607fd64be3ca5e04189de984860ad56f6",
+            "contentHash": "6f7c8d71a9f128412b88c35fb727d95cd47854ac659c59eb6ef139aeab8d3121",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:07.157Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602033254816",
+      "sourceId": "1602033254816",
+      "sourceFingerprint": "f4799565609052c0c2f6997627093084933f430e26dbffd13bd65df878099d43",
+      "locale": "es",
+      "slug": "wholesale-zinc-alloy-artificial-stone-cross-pendant-charm-bohemian-necklace-diy-jewelry-accessories-women-men-unisex",
+      "title": "Dije de cruz de aleación de zinc con piedra artificial",
+      "eyebrow": "Dije de cruz de aleación de zinc y piedra artificial para bisutería DIY",
+      "summary": "Dije de cruz fabricado con aleación de zinc y piedra artificial, pensado para bisutería DIY y montaje de collares. Los compradores pueden elegir entre trece variantes listadas: doce en azul y una en blanco. El dije se adapta a diseños unisex, por lo que la misma pieza puede usarse tanto en líneas masculinas como femeninas.",
+      "description": "Este dije de cruz combina un engaste de aleación de zinc con piedra artificial. El producto está listado para bisutería DIY y elaboración de collares, por lo que los compradores aportan la cadena, el cordón o los herrajes; el dije es el componente colgante y no un collar terminado.\n\nLas variantes se identifican por código: doce opciones azules (Blue-A39321, Blue-A40019, Blue-A40026, Blue-A40027, Blue-A40028, Blue-A40050, Blue-A41812, Blue-A90256, Blue-A91903, Blue-B29337, Blue-B29340 y Blue-B72046) y una opción blanca (White-A62786). El título describe el estilo como bohemio y unisex, lo cual es relevante al compararlo con formatos de dije más estrictos.\n\nEl título indica un dije de cruz simple, sin corpus representado, por lo que los compradores que busquen un crucifijo deben confirmar el diseño antes de hacer el pedido.",
+      "catholicContext": "Se trata de una cruz simple, no de un crucifijo, ya que el producto se describe únicamente como dije de cruz y no se indica ningún corpus de Cristo; ambos términos no son intercambiables.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accesorios",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hfbd5a0659c99420892d71640d439f4b45.webp",
+      "imageAlt": "Dije de cruz de aleación de zinc con piedra artificial",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hfbd5a0659c99420892d71640d439f4b45.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H17cb47c1dc3444a495f455d0f9d60d63v.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6a57146a2b354a0c866eed3e333545fdl.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Habbc2fa4d85045d5a7ca17ae719c843d8.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H22e6130415ae4391933950675002cb9e9.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H51c90c5760344c52a009a7a9ecaf5ee6E.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-b29337",
+          "label": "blue-b29337",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--12"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H4c09c8e31541454ab4cb1b1e64a94d56k.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-a91903",
+          "label": "blue-a91903",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--13"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H9aaed03069ce433296f2290912648e9aS.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-a40019",
+          "label": "blue-a40019",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H40fb3c47c1274712a1c35481c473442d7.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-a40026",
+          "label": "blue-a40026",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H83cfb1c9a2b441f594e5bcaf5b82e1d6y.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-a41812",
+          "label": "blue-a41812",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H3954d91b46634556b6a4f20cbd45f2b4r.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-a40050",
+          "label": "blue-a40050",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--10"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H54deecf8cd54435982e92441ed7c58cfd.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-a40027",
+          "label": "blue-a40027",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--11"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha1664c8462884f2ab7b5537f88c0fc4es.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-a39321",
+          "label": "blue-a39321",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--8"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hacaeb2110c9342d1abeba582263f40c2f.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - white-a62786",
+          "label": "white-a62786",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--9"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H221e90e5df774e8c89b978f799530f9ab.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-b29340",
+          "label": "blue-b29340",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H209c5df3527c417e8765201163a0f2a0Z.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-b72046",
+          "label": "blue-b72046",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H59423edbb31c459eb7532b48bdebca77K.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-a90256",
+          "label": "blue-a90256",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H5e09503194ef41838ccdd03ad624396cB.webp",
+          "alt": "Dije de cruz de aleación de zinc con piedra artificial - blue-a40028",
+          "label": "blue-a40028",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5-V--5"
+        }
+      ],
+      "accent": "#8a7b55",
+      "features": [
+        "Fabricado con aleación de zinc y piedra artificial",
+        "Dije de cruz para bisutería DIY y elaboración de collares",
+        "Trece variantes listadas: doce azules y una blanca",
+        "Variantes azules identificadas por los códigos A39321, A40019, A40026, A40027, A40028, A40050, A41812, A90256, A91903, B29337, B29340 y B72046",
+        "Variante blanca listada como White-A62786",
+        "Descrito como bohemio y unisex"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aleación de zinc y piedra artificial"
+        },
+        {
+          "name": "Tipo de producto",
+          "value": "Dije de cruz"
+        },
+        {
+          "name": "Uso previsto",
+          "value": "Bisutería DIY y accesorios para collares"
+        },
+        {
+          "name": "Cantidad de variantes",
+          "value": "13 listadas (12 azules, 1 blanca)"
+        },
+        {
+          "name": "Códigos de variantes azules",
+          "value": "A39321, A40019, A40026, A40027, A40028, A40050, A41812, A90256, A91903, B29337, B29340, B72046"
+        },
+        {
+          "name": "Código de variante blanca",
+          "value": "A62786"
+        },
+        {
+          "name": "Estilo descrito",
+          "value": "Bohemio, unisex"
+        }
+      ],
+      "applications": [
+        "Montaje de collares DIY",
+        "Componentes para elaboración de bisutería",
+        "Diseños de bisutería unisex",
+        "Piezas colgantes de estilo bohemio"
+      ],
+      "faq": [
+        {
+          "question": "¿De qué está hecho el dije de cruz?",
+          "answer": "El dije se describe como aleación de zinc con piedra artificial. La información del producto no especifica el tipo de piedra, el baño ni el acabado."
+        },
+        {
+          "question": "¿Cuántas variantes hay disponibles?",
+          "answer": "Se listan trece variantes: doce azules y una blanca. Cada una se identifica con un código, como Blue-A39321 o White-A62786."
+        },
+        {
+          "question": "¿Es un crucifijo o una cruz simple?",
+          "answer": "El producto se describe como dije de cruz y no se indica ningún corpus de Cristo. Los compradores que necesiten un crucifijo deben confirmar el diseño antes de hacer el pedido."
+        }
+      ],
+      "pricing": {
+        "price": "0.40",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.40",
+          "max": "1.37"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Dije de cruz de aleación de zinc con piedra artificial",
+          "description": "Dije de cruz fabricado con aleación de zinc y piedra artificial, pensado para bisutería DIY y montaje de collares. Los compradores pueden elegir entre trece variantes listadas: doce en azul y una en blanco. El dije se adapta a diseños unisex, por lo que la misma pieza puede usarse tanto en líneas masculinas como femeninas.",
+          "sku": "ALI-AAHzTMb-AOXiPwuEY8CGOcu5",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hfbd5a0659c99420892d71640d439f4b45.jpg",
+            "https://sc04.alicdn.com/kf/H17cb47c1dc3444a495f455d0f9d60d63v.jpg",
+            "https://sc04.alicdn.com/kf/H6a57146a2b354a0c866eed3e333545fdl.jpg",
+            "https://sc04.alicdn.com/kf/Habbc2fa4d85045d5a7ca17ae719c843d8.jpg",
+            "https://sc04.alicdn.com/kf/H22e6130415ae4391933950675002cb9e9.jpg"
+          ],
+          "category": "Accesorios",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Aleación de zinc y piedra artificial"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de producto",
+              "value": "Dije de cruz"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Uso previsto",
+              "value": "Bisutería DIY y accesorios para collares"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Cantidad de variantes",
+              "value": "13 listadas (12 azules, 1 blanca)"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Códigos de variantes azules",
+              "value": "A39321, A40019, A40026, A40027, A40028, A40050, A41812, A90256, A91903, B29337, B29340, B72046"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Código de variante blanca",
+              "value": "A62786"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Estilo descrito",
+              "value": "Bohemio, unisex"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.40",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.40",
+              "maxPrice": "1.37",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿De qué está hecho el dije de cruz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El dije se describe como aleación de zinc con piedra artificial. La información del producto no especifica el tipo de piedra, el baño ni el acabado."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuántas variantes hay disponibles?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Se listan trece variantes: doce azules y una blanca. Cada una se identifica con un código, como Blue-A39321 o White-A62786."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Es un crucifijo o una cruz simple?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El producto se describe como dije de cruz y no se indica ningún corpus de Cristo. Los compradores que necesiten un crucifijo deben confirmar el diseño antes de hacer el pedido."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+            "contentHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:30.099Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "1045dc331fab9ffc4571d1f5f3561b98d30c83f3ffb99b352ced87548f50dc57",
+            "contentHash": "b49be7e82d5e22eaa46bbf28c3d989e3d5e84718c4e4027d898eb03e6cdf34dc",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:11.904Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602033259219",
+      "sourceId": "1602033259219",
+      "sourceFingerprint": "417c4b8274b207f7d5d00e431755547aa6275447ef42d95c89f088d20ac8e667",
+      "locale": "es",
+      "slug": "christmas-wooden-nativity-scene-manger-led-light-home-decor-ornament-wholesale-crafts",
+      "title": "Decoración navideña de madera con belén y luz LED para el hogar",
+      "eyebrow": "Adornos",
+      "summary": "Adorno navideño de madera con belén y luz LED para el hogar, artesanías al por mayor",
+      "description": "Adorno navideño de madera con belén y luz LED para el hogar, artesanías al por mayor",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Adornos",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/11/Hb25f3f3a511b48dfaa1e8f0a8384b331W.webp",
+      "imageAlt": "Decoración navideña de madera con belén y luz LED para el hogar",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb25f3f3a511b48dfaa1e8f0a8384b331W.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hef91e746b7c84e72ac8560416edde88bb.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hbf26edec432d4014875d342640f665f7W.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hfbc21c5447514e5c88321939b23a8932e.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hb20db9beb0ec4ceab292404333ce8a66h.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H2a1363c66bb643fabfdf6b9b329be2edh.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H699cc451fd62499699e3f0e87c260fdeR.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar - luminous-medium-manger",
+          "label": "luminous-medium-manger",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hd832da36acbf430286c8c0edf208166c7.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar - luminous-large-manger-b",
+          "label": "luminous-large-manger-b",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hf7de1448dfcb46aab6e1359e90fd859cM.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar - non-luminous-large-manger-b",
+          "label": "non-luminous-large-manger-b",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hc44907f0148347dfbabfe587404179fam.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar - non-luminous-large-manger-a",
+          "label": "non-luminous-large-manger-a",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Hcba0ce06c1814f7b814a0c5881dbae07u.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar - non-luminous-trumpet-manger",
+          "label": "non-luminous-trumpet-manger",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/H6bb1537d288a420e804aac8dc9227f739.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar - non-luminous-medium-manger",
+          "label": "non-luminous-medium-manger",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/11/Ha24495214960466bbc5975f95b534ba1f.webp",
+          "alt": "Decoración navideña de madera con belén y luz LED para el hogar - luminous-large-manger-a",
+          "label": "luminous-large-manger-a",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK-V--1"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "Variante: Belén grande luminoso A, Belén grande luminoso B, Belén mediano luminoso, Belén grande no luminoso A, Belén grande no luminoso B, Belén mediano no luminoso, Belén con trompeta no luminoso"
+      ],
+      "specifications": [
+        {
+          "name": "Variante",
+          "value": "Belén grande luminoso A, Belén grande luminoso B, Belén mediano luminoso, Belén grande no luminoso A, Belén grande no luminoso B, Belén mediano no luminoso, Belén con trompeta no luminoso"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "3.39",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.39",
+          "max": "13.52"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Decoración navideña de madera con belén y luz LED para el hogar",
+          "description": "Adorno navideño de madera con belén y luz LED para el hogar, artesanías al por mayor",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CGOdjK",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hb25f3f3a511b48dfaa1e8f0a8384b331W.jpg",
+            "https://sc04.alicdn.com/kf/Hef91e746b7c84e72ac8560416edde88bb.jpg",
+            "https://sc04.alicdn.com/kf/Hbf26edec432d4014875d342640f665f7W.jpg",
+            "https://sc04.alicdn.com/kf/Hfbc21c5447514e5c88321939b23a8932e.jpg",
+            "https://sc04.alicdn.com/kf/Hb20db9beb0ec4ceab292404333ce8a66h.jpg",
+            "https://sc04.alicdn.com/kf/H2a1363c66bb643fabfdf6b9b329be2edh.jpg"
+          ],
+          "category": "Adornos",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variante",
+              "value": "Belén grande luminoso A, Belén grande luminoso B, Belén mediano luminoso, Belén grande no luminoso A, Belén grande no luminoso B, Belén mediano no luminoso, Belén con trompeta no luminoso"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.39",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.39",
+              "maxPrice": "13.52",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+            "contentHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+            "attempts": 0,
+            "updatedAt": "2026-11-28T21:27:51.084Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "1c259bd24e8e2182fdbb2cb165281cd412c43a8d4e807cf562eaa5cff5a8de55",
+            "contentHash": "84cb1e2c8e31498e16337b5e37202d5a7ff60bad9e1daa595d30db7359b51632",
+            "attempts": 1,
+            "updatedAt": "2026-11-28T21:30:13.926Z",
             "model": "deepseek-v4-flash"
           }
         }
