@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "synchronized_at": "2026-12-02T12:02:31.153Z",
-  "sync_cursor": "2026-12-01T04:19:13.862Z",
+  "synchronized_at": "2026-12-03T16:09:43.707Z",
+  "sync_cursor": "2026-12-03T16:08:46.576Z",
   "sync_mode": "incremental",
   "modified_after": null,
-  "changed_products": 0,
+  "changed_products": 3,
   "deleted_products": 0,
-  "changed_source_ids": [],
+  "changed_source_ids": ["1602038209188", "1602038197268", "1602038159450"],
   "deleted_source_ids": [],
-  "source_total": 1110,
-  "total": 1110,
+  "source_total": 1113,
+  "total": 1113,
   "queue": {
     "batchSize": 10,
-    "processedThisRun": 0,
+    "processedThisRun": 3,
     "remaining": 0
   },
   "products": [
@@ -353235,6 +353235,600 @@
           "image": {
             "url": "https://mecrt.com/wp-content/uploads/2026/11/H08c7f2fca0e64f0f9504a7da6f2e5fa7m.webp",
             "source_url": "https://sc04.alicdn.com/kf/H08c7f2fca0e64f0f9504a7da6f2e5fa7m.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "wp_id": 19294,
+      "source_id": "1602038209188",
+      "source_plain_id": "1602038209188",
+      "sku": "ALI-AAEQTMb-AOXiPwuEY8CGTVC9",
+      "slug": "wholesale-zinc-alloy-rhinestone-open-cross-heart-ring-adjustable-finger-ring-valentine-gift-fashion-jewelry-women",
+      "title": "Wholesale Zinc Alloy Rhinestone Open Cross Heart Ring Adjustable Finger Ring Valentine Gift Fashion Jewelry Women",
+      "status": "publish",
+      "product_type": "variable",
+      "url": "https://mecrt.com/product/wholesale-zinc-alloy-rhinestone-open-cross-heart-ring-adjustable-finger-ring-valentine-gift-fashion-jewelry-women/",
+      "modified_at": "2026-12-02T19:32:09+00:00",
+      "source_modified_at": "2026-12-03 03:28:42",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 161,
+          "name": "Rings",
+          "slug": "rings"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Variant",
+          "slug": "pa_variant",
+          "values": ["01KC gold", "02 White K"],
+          "variation": true,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "",
+        "price": "2.06",
+        "tiers": [
+          {
+            "start_quantity": "600",
+            "price": "2.06",
+            "source_sku_id": "110079553057"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "1.71",
+            "source_sku_id": "110079553057"
+          },
+          {
+            "start_quantity": "12000",
+            "price": "1.49",
+            "source_sku_id": "110079553057"
+          },
+          {
+            "start_quantity": "600",
+            "price": "2.06",
+            "source_sku_id": "110079553058"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "1.71",
+            "source_sku_id": "110079553058"
+          },
+          {
+            "start_quantity": "12000",
+            "price": "1.49",
+            "source_sku_id": "110079553058"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19299,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd6652029643e402fb5a364bd15c88ba4X.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hd6652029643e402fb5a364bd15c88ba4X.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19300,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H300d39c5f6a147b18efad0cb549c4d59O.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H300d39c5f6a147b18efad0cb549c4d59O.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19301,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1b715bcaae684af3900f1321c6db667dK.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H1b715bcaae684af3900f1321c6db667dK.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19302,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc172a623ad2c46308eb76999c2e35be2u.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hc172a623ad2c46308eb76999c2e35be2u.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19303,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H173d6f5de2934a2187e3c7d5444620eaB.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H173d6f5de2934a2187e3c7d5444620eaB.jpg",
+          "alt": "",
+          "width": 1064,
+          "height": 1063
+        },
+        {
+          "id": 19304,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0b626bcd802b468e9b9b947bc9fe3b1cY.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H0b626bcd802b468e9b9b947bc9fe3b1cY.jpg",
+          "alt": "",
+          "width": 1064,
+          "height": 1063
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Wholesale-Zinc-Alloy-Rhinestone-Open-Cross_1602038209188.html",
+        "group_id": "942768163",
+        "category_id": "201650701",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/Hd6652029643e402fb5a364bd15c88ba4X.jpg",
+          "https://sc04.alicdn.com/kf/H300d39c5f6a147b18efad0cb549c4d59O.jpg",
+          "https://sc04.alicdn.com/kf/H1b715bcaae684af3900f1321c6db667dK.jpg",
+          "https://sc04.alicdn.com/kf/Hc172a623ad2c46308eb76999c2e35be2u.jpg",
+          "https://sc04.alicdn.com/kf/H173d6f5de2934a2187e3c7d5444620eaB.jpg",
+          "https://sc04.alicdn.com/kf/H0b626bcd802b468e9b9b947bc9fe3b1cY.jpg"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/H0542f762e054495f9e40b87ce50bbeebH.jpg",
+          "https://sc04.alicdn.com/kf/H2f6c60c07b00435492adb00cc521ec342.jpg",
+          "https://sc04.alicdn.com/kf/Heee4d4ae3a0143b5ab225ae9620363087.jpg",
+          "https://sc04.alicdn.com/kf/H06ae3fbe370142e49960c9e97e277d34Z.jpg",
+          "https://sc04.alicdn.com/kf/H1f35feadff2f48cdb7448292c4e2b787T.jpg",
+          "https://sc04.alicdn.com/kf/H36ceba6a4cab4323a93048d05dd2c0b0j.jpg",
+          "https://sc04.alicdn.com/kf/H9aa41b470dc24f1188df0a3f1a5b1d87t.jpg"
+        ]
+      },
+      "variations": [
+        {
+          "wp_id": 19297,
+          "sku": "ALI-AAEQTMb-AOXiPwuEY8CGTVC9-V--1",
+          "source_sku_id": "110079553057",
+          "source_variant_value_id": "-1",
+          "attributes": {
+            "pa_variant": "01kc-gold"
+          },
+          "regular_price": "2.06",
+          "price": "2.06",
+          "price_tiers": [
+            {
+              "start_quantity": "600",
+              "price": "2.06",
+              "source_sku_id": "110079553057"
+            },
+            {
+              "start_quantity": "1200",
+              "price": "1.71",
+              "source_sku_id": "110079553057"
+            },
+            {
+              "start_quantity": "12000",
+              "price": "1.49",
+              "source_sku_id": "110079553057"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc0b979d120d2498c8e6b00d534eb4242X.webp",
+            "source_url": "https://sc04.alicdn.com/kf/Hc0b979d120d2498c8e6b00d534eb4242X.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "wp_id": 19298,
+          "sku": "ALI-AAEQTMb-AOXiPwuEY8CGTVC9-V--2",
+          "source_sku_id": "110079553058",
+          "source_variant_value_id": "-2",
+          "attributes": {
+            "pa_variant": "02-white-k"
+          },
+          "regular_price": "2.06",
+          "price": "2.06",
+          "price_tiers": [
+            {
+              "start_quantity": "600",
+              "price": "2.06",
+              "source_sku_id": "110079553058"
+            },
+            {
+              "start_quantity": "1200",
+              "price": "1.71",
+              "source_sku_id": "110079553058"
+            },
+            {
+              "start_quantity": "12000",
+              "price": "1.49",
+              "source_sku_id": "110079553058"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/H343152c2ae76475a8b7e1cc91e075511K.webp",
+            "source_url": "https://sc04.alicdn.com/kf/H343152c2ae76475a8b7e1cc91e075511K.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "wp_id": 19317,
+      "source_id": "1602038159450",
+      "source_plain_id": "1602038159450",
+      "sku": "ALI-AAFXTMb-AOXiPwuEY8CGTBJD",
+      "slug": "wholesale-acrylic-religious-virgin-mary-standing-figurine-desk-ornament-catholic-christmas-gift-home-decor-crafts",
+      "title": "Wholesale Acrylic Religious Virgin Mary Standing Figurine Desk Ornament Catholic Christmas Gift Home Decor Crafts",
+      "status": "publish",
+      "product_type": "simple",
+      "url": "https://mecrt.com/product/wholesale-acrylic-religious-virgin-mary-standing-figurine-desk-ornament-catholic-christmas-gift-home-decor-crafts/",
+      "modified_at": "2026-12-02T19:32:09+00:00",
+      "source_modified_at": "2026-12-03 03:19:13",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 84,
+          "name": "Ornaments",
+          "slug": "ornaments"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Material",
+          "slug": "material",
+          "values": ["Plastic"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Feature",
+          "slug": "feature",
+          "values": ["Durable"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Technique",
+          "slug": "technique",
+          "values": ["Other"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Pattern",
+          "slug": "pattern",
+          "values": ["Holiday"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Product Type",
+          "slug": "product-type",
+          "values": ["Figurine"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Style",
+          "slug": "style",
+          "values": ["Religious"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Application",
+          "slug": "application",
+          "values": [
+            "Christmas",
+            "Valentine's Day",
+            "Mother's Day",
+            "Earth Day",
+            "Business Gift",
+            "Art & Collectible",
+            "Halloween",
+            "Holiday Decoration & Gift",
+            "Home Decoration",
+            "Chinese New Year",
+            "Thanksgiving",
+            "Wedding Decoration & Gift",
+            "Father's Day",
+            "Back to School",
+            "New Year",
+            "Souvenir",
+            "April Fool's Day",
+            "Easter",
+            "Graduation"
+          ],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Place of Origin",
+          "slug": "place-of-origin",
+          "values": ["CN;ZHE"],
+          "variation": false,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "1.23",
+        "price": "1.23",
+        "tiers": [
+          {
+            "start_quantity": "-1",
+            "price": "1.23",
+            "source_sku_id": "110079515475"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19318,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Haae0cc7a6c004690a9f8aad57109211cq.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Haae0cc7a6c004690a9f8aad57109211cq.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 19319,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9f71e5ff6c294a73ae9dc7fafb53ea26m.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H9f71e5ff6c294a73ae9dc7fafb53ea26m.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 19320,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hee203ced2b6a4e9ab89930074ed173bbr.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hee203ced2b6a4e9ab89930074ed173bbr.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 19321,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hfa6789be06a34f55af21ec83c1c4cd22B.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hfa6789be06a34f55af21ec83c1c4cd22B.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 19322,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hac9346525b814278a103536728d88c5ex.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hac9346525b814278a103536728d88c5ex.jpg",
+          "alt": "",
+          "width": 1348,
+          "height": 1348
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Wholesale-Acrylic-Religious-Virgin-Mary-Standing_1602038159450.html",
+        "group_id": "948466247",
+        "category_id": "1717",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/Haae0cc7a6c004690a9f8aad57109211cq.jpg",
+          "https://sc04.alicdn.com/kf/H9f71e5ff6c294a73ae9dc7fafb53ea26m.jpg",
+          "https://sc04.alicdn.com/kf/Hee203ced2b6a4e9ab89930074ed173bbr.jpg",
+          "https://sc04.alicdn.com/kf/Hfa6789be06a34f55af21ec83c1c4cd22B.jpg",
+          "https://sc04.alicdn.com/kf/Hac9346525b814278a103536728d88c5ex.jpg"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/H93f9f6dc3737452dbdaacacb32d58a3eI.jpg",
+          "https://sc04.alicdn.com/kf/H5ed8f750e4534801a09573da5ec911c4B.jpg",
+          "https://sc04.alicdn.com/kf/Hfbe7b5ebd1ea434a938f6cfa8c5020eeU.jpg",
+          "https://sc04.alicdn.com/kf/H8a0b7b93ecf442ec9e2fa3f7b215fa94n.jpg",
+          "https://sc04.alicdn.com/kf/H69e77b44d534437e956d8b80145948e5Y.jpg",
+          "https://sc04.alicdn.com/kf/H77d8b23e7c7449b2bb31f83629340fcfo.jpg",
+          "https://sc04.alicdn.com/kf/H2597183ec4da495d9eee9f5537bdbfc9i.jpg",
+          "https://sc04.alicdn.com/kf/H8e5ea10b36404848bd0cc15386cacfe6Z.jpg",
+          "https://sc04.alicdn.com/kf/Hda73a747f3204991bfb4e281094b8673S.jpg"
+        ]
+      },
+      "variations": []
+    },
+    {
+      "wp_id": 19305,
+      "source_id": "1602038197268",
+      "source_plain_id": "1602038197268",
+      "sku": "ALI-AAG1TMb-AOXiPwuEY8CGTKYN",
+      "slug": "wholesale-stainless-steel-st-benedict-medal-charm-adjustable-pull-chain-bracelet-religious-jewelry-unisex",
+      "title": "Wholesale Stainless Steel St Benedict Medal Charm Adjustable Pull Chain Bracelet Religious Jewelry Unisex",
+      "status": "publish",
+      "product_type": "variable",
+      "url": "https://mecrt.com/product/wholesale-stainless-steel-st-benedict-medal-charm-adjustable-pull-chain-bracelet-religious-jewelry-unisex/",
+      "modified_at": "2026-12-02T19:32:09+00:00",
+      "source_modified_at": "2026-12-03 03:25:21",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 20,
+          "name": "Rosary bracelets",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Variant",
+          "slug": "pa_variant",
+          "values": [
+            "Saint Benedict Fangjen pull bracelet gold",
+            "Saint Benedict Fangjen pull bracelet gold and silver",
+            "Saint Benedict Fangjen pull bracelet silver"
+          ],
+          "variation": true,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "",
+        "price": "1.77",
+        "tiers": [
+          {
+            "start_quantity": "-1",
+            "price": "1.77",
+            "source_sku_id": "110079534389"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "2.42",
+            "source_sku_id": "110079534388"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "2.04",
+            "source_sku_id": "110079534390"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19312,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1d5dd41739fe4bd0a9ffa6f0b6d53dc9l.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H1d5dd41739fe4bd0a9ffa6f0b6d53dc9l.jpg",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 19313,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb336f10ccd944e66b9ed70648224d441B.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hb336f10ccd944e66b9ed70648224d441B.jpg",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 19314,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H73105f041d5b4c82b0af2898123cc32f9.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H73105f041d5b4c82b0af2898123cc32f9.jpg",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 19315,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H086220c340a3431b8f64ce3730da63566.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H086220c340a3431b8f64ce3730da63566.jpg",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 19316,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8f41899fc3e9468e8e4d9366651cfa0cR.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H8f41899fc3e9468e8e4d9366651cfa0cR.jpg",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Wholesale-Stainless-Steel-St-Benedict-Medal_1602038197268.html",
+        "group_id": "940281856",
+        "category_id": "202122001",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/H1d5dd41739fe4bd0a9ffa6f0b6d53dc9l.jpg",
+          "https://sc04.alicdn.com/kf/Hb336f10ccd944e66b9ed70648224d441B.jpg",
+          "https://sc04.alicdn.com/kf/H73105f041d5b4c82b0af2898123cc32f9.jpg",
+          "https://sc04.alicdn.com/kf/H086220c340a3431b8f64ce3730da63566.jpg",
+          "https://sc04.alicdn.com/kf/H8f41899fc3e9468e8e4d9366651cfa0cR.jpg"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/H74148c1eccbf4dbb92f3b0cfc0a87abfs.jpg",
+          "https://sc04.alicdn.com/kf/H9bc292dddd7b4ad7a1051cccc5187202x.jpg",
+          "https://sc04.alicdn.com/kf/Ha8872270a4a645128697d27385505462f.jpg",
+          "https://sc04.alicdn.com/kf/H2cb0b2e7718d499f9e1f9bc62467bafbP.jpg",
+          "https://sc04.alicdn.com/kf/H4dc58c2e698e4cdabd6791a57a65f9f9h.jpg",
+          "https://sc04.alicdn.com/kf/H924a9dd7ef2f4e69a51bfedb17a58f26L.jpg"
+        ]
+      },
+      "variations": [
+        {
+          "wp_id": 19309,
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CGTKYN-V--2",
+          "source_sku_id": "110079534389",
+          "source_variant_value_id": "-2",
+          "attributes": {
+            "pa_variant": "saint-benedict-fangjen-pull-bracelet-silver"
+          },
+          "regular_price": "1.77",
+          "price": "1.77",
+          "price_tiers": [
+            {
+              "start_quantity": "-1",
+              "price": "1.77",
+              "source_sku_id": "110079534389"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/H521e98f9d905452a942028651c457d2dz.webp",
+            "source_url": "https://sc04.alicdn.com/kf/H521e98f9d905452a942028651c457d2dz.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "wp_id": 19310,
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CGTKYN-V--1",
+          "source_sku_id": "110079534388",
+          "source_variant_value_id": "-1",
+          "attributes": {
+            "pa_variant": "saint-benedict-fangjen-pull-bracelet-gold"
+          },
+          "regular_price": "2.42",
+          "price": "2.42",
+          "price_tiers": [
+            {
+              "start_quantity": "-1",
+              "price": "2.42",
+              "source_sku_id": "110079534388"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/H0b0eaccb3b174376b81d88ac9a8d9fc4y.webp",
+            "source_url": "https://sc04.alicdn.com/kf/H0b0eaccb3b174376b81d88ac9a8d9fc4y.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "wp_id": 19311,
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CGTKYN-V--3",
+          "source_sku_id": "110079534390",
+          "source_variant_value_id": "-3",
+          "attributes": {
+            "pa_variant": "saint-benedict-fangjen-pull-bracelet-gold-and-silver"
+          },
+          "regular_price": "2.04",
+          "price": "2.04",
+          "price_tiers": [
+            {
+              "start_quantity": "-1",
+              "price": "2.04",
+              "source_sku_id": "110079534390"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/H7dbc601b5d264a13ad6c18573f1bb888E.webp",
+            "source_url": "https://sc04.alicdn.com/kf/H7dbc601b5d264a13ad6c18573f1bb888E.jpg",
             "alt": ""
           }
         }

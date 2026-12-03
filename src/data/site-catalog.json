@@ -1,12 +1,16 @@
 {
   "schemaVersion": 3,
   "locale": "en",
-  "generatedAt": "2026-12-02T12:02:32.256Z",
+  "generatedAt": "2026-12-03T16:09:21.497Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-01T04:19:13.862Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602038209188",
+      "1602038197268",
+      "1602038159450"
+    ],
     "deletedProductIds": [
       "AAHyTG7BAOVioqqEY6eonUzd",
       "AAHcTG7BAOVioqqEY6eepIEV",
@@ -14,7 +18,7 @@
     ]
   },
   "enrichmentSummary": {
-    "generated": 0,
+    "generated": 3,
     "reused": 1110,
     "source_fallback": 0
   },
@@ -253385,6 +253389,658 @@
             "contentHash": "04c1f9c00c5e2a8301565eade0152a7c71500c6f7052570915da11bc1b16d4c2",
             "attempts": 0,
             "updatedAt": "2026-12-01T04:19:26.621Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602038209188",
+      "sourceId": "1602038209188",
+      "sourceFingerprint": "3c411939cb2e853b41a890a9271b58ac465860b251e63a51b572d010f3b743af",
+      "locale": "en",
+      "slug": "wholesale-zinc-alloy-rhinestone-open-cross-heart-ring-adjustable-finger-ring-valentine-gift-fashion-jewelry-women",
+      "title": "Zinc Alloy Rhinestone Open Cross Adjustable Ring",
+      "eyebrow": "Zinc alloy rhinestone open cross ring with adjustable band",
+      "summary": "This open cross ring is made of zinc alloy with rhinestone accents and an adjustable finger band. The design comes in two finishes, 01KC gold and 02 White K, and is listed in the women's fashion jewelry category.",
+      "description": "Zinc alloy forms the base of this open cross ring, with rhinestones set into the cross motif for a bright, faceted look. The band is adjustable, so a single ring size can suit a range of fingers and reduce the size spread a buyer needs to carry. The open cross outline leaves the center of the design unset.\n\nThe ring is offered in 01KC gold and 02 White K. Buyers can order the two finishes as a small coordinated range or split them across separate displays. Because the cross is a plain outline with no corpus, describe it as a cross ring rather than a crucifix ring in listings.",
+      "catholicContext": "The open cross motif is a plain cross design; it is not a crucifix, since no corpus of Christ is described.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "161",
+          "name": "Rings",
+          "slug": "rings"
+        }
+      ],
+      "sku": "ALI-AAEQTMb-AOXiPwuEY8CGTVC9",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hd6652029643e402fb5a364bd15c88ba4X.webp",
+      "imageAlt": "Zinc Alloy Rhinestone Open Cross Adjustable Ring",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd6652029643e402fb5a364bd15c88ba4X.webp",
+          "alt": "Zinc Alloy Rhinestone Open Cross Adjustable Ring"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H300d39c5f6a147b18efad0cb549c4d59O.webp",
+          "alt": "Zinc Alloy Rhinestone Open Cross Adjustable Ring"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1b715bcaae684af3900f1321c6db667dK.webp",
+          "alt": "Zinc Alloy Rhinestone Open Cross Adjustable Ring"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc172a623ad2c46308eb76999c2e35be2u.webp",
+          "alt": "Zinc Alloy Rhinestone Open Cross Adjustable Ring"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H173d6f5de2934a2187e3c7d5444620eaB.webp",
+          "alt": "Zinc Alloy Rhinestone Open Cross Adjustable Ring"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0b626bcd802b468e9b9b947bc9fe3b1cY.webp",
+          "alt": "Zinc Alloy Rhinestone Open Cross Adjustable Ring"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc0b979d120d2498c8e6b00d534eb4242X.webp",
+          "alt": "Zinc Alloy Rhinestone Open Cross Adjustable Ring - 01kc-gold",
+          "label": "01kc-gold",
+          "sku": "ALI-AAEQTMb-AOXiPwuEY8CGTVC9-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H343152c2ae76475a8b7e1cc91e075511K.webp",
+          "alt": "Zinc Alloy Rhinestone Open Cross Adjustable Ring - 02-white-k",
+          "label": "02-white-k",
+          "sku": "ALI-AAEQTMb-AOXiPwuEY8CGTVC9-V--2"
+        }
+      ],
+      "accent": "#8b6b4a",
+      "features": [
+        "Zinc alloy ring body",
+        "Rhinestone accents on the cross motif",
+        "Adjustable finger band",
+        "Two finishes: 01KC gold and 02 White K",
+        "Open cross outline without a corpus"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Zinc alloy with rhinestones"
+        },
+        {
+          "name": "Design",
+          "value": "Open cross with rhinestones"
+        },
+        {
+          "name": "Band",
+          "value": "Adjustable"
+        },
+        {
+          "name": "Finishes",
+          "value": "01KC gold; 02 White K"
+        },
+        {
+          "name": "Category",
+          "value": "Rings"
+        }
+      ],
+      "applications": [
+        "Women's fashion jewelry retail displays",
+        "Cross-themed gift assortments",
+        "Adjustable ring options for mixed-size selling",
+        "Coordinated gold and silver-tone finish pairings"
+      ],
+      "faq": [
+        {
+          "question": "What is the open cross ring made of?",
+          "answer": "The open cross ring is made of zinc alloy and set with rhinestones."
+        },
+        {
+          "question": "Which finishes are available?",
+          "answer": "The ring comes in two finishes: 01KC gold and 02 White K."
+        },
+        {
+          "question": "How does the adjustable band work?",
+          "answer": "The ring has an adjustable finger band, so its fit can be adjusted rather than fixed to one ring size."
+        }
+      ],
+      "pricing": {
+        "price": "2.06",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.49",
+          "max": "2.06"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Zinc Alloy Rhinestone Open Cross Adjustable Ring",
+          "description": "Zinc alloy open cross ring with rhinestone accents and an adjustable band. Comes in 01KC gold and 02 White K finishes for women's fashion jewelry assortments.",
+          "sku": "ALI-AAEQTMb-AOXiPwuEY8CGTVC9",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hd6652029643e402fb5a364bd15c88ba4X.jpg",
+            "https://sc04.alicdn.com/kf/H300d39c5f6a147b18efad0cb549c4d59O.jpg",
+            "https://sc04.alicdn.com/kf/H1b715bcaae684af3900f1321c6db667dK.jpg",
+            "https://sc04.alicdn.com/kf/Hc172a623ad2c46308eb76999c2e35be2u.jpg",
+            "https://sc04.alicdn.com/kf/H173d6f5de2934a2187e3c7d5444620eaB.jpg",
+            "https://sc04.alicdn.com/kf/H0b626bcd802b468e9b9b947bc9fe3b1cY.jpg"
+          ],
+          "category": "Rings",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Zinc alloy with rhinestones"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Design",
+              "value": "Open cross with rhinestones"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Band",
+              "value": "Adjustable"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Finishes",
+              "value": "01KC gold; 02 White K"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Category",
+              "value": "Rings"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "2.06",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.49",
+              "maxPrice": "2.06",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the open cross ring made of?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The open cross ring is made of zinc alloy and set with rhinestones."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which finishes are available?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The ring comes in two finishes: 01KC gold and 02 White K."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does the adjustable band work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The ring has an adjustable finger band, so its fit can be adjusted rather than fixed to one ring size."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "a98a2da38a9efa1107967a5733cdc2d8499f28fd39fb328d466fa9d2e75fc816",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "a98a2da38a9efa1107967a5733cdc2d8499f28fd39fb328d466fa9d2e75fc816",
+            "contentHash": "a98a2da38a9efa1107967a5733cdc2d8499f28fd39fb328d466fa9d2e75fc816",
+            "attempts": 0,
+            "updatedAt": "2026-12-03T16:09:12.819Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602038159450",
+      "sourceId": "1602038159450",
+      "sourceFingerprint": "70ffec7a50521c84636230ef3c3a04461e4da1acc2be23aace6aa942f36ae598",
+      "locale": "en",
+      "slug": "wholesale-acrylic-religious-virgin-mary-standing-figurine-desk-ornament-catholic-christmas-gift-home-decor-crafts",
+      "title": "Acrylic Virgin Mary Standing Figurine",
+      "eyebrow": "Acrylic Virgin Mary standing figurine",
+      "summary": "This standing Virgin Mary figurine uses acrylic and durable plastic in a religious style. The clear, light-catching material gives the Marian figure a clean, contemporary look for a desk, shelf, or holiday display, and its compact standing form suits both everyday home decor and seasonal gifting.",
+      "description": "The standing Virgin Mary figure has a smooth, clear acrylic body that lets light pass through and keeps the Marian silhouette easy to read from a distance. A simple religious style keeps the focus on the figure rather than added ornament.\n\nDurable plastic construction supports the acrylic form as a desk ornament or seasonal decoration. The figurine is intended for display use, and its neutral finish allows it to sit on a home shelf, office desk, or holiday table without competing with surrounding decor.",
+      "catholicContext": "Marian devotion centers on the Virgin Mary, venerated in Catholic tradition; a retail figurine is not itself a sacramental or blessed object.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ornaments",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAFXTMb-AOXiPwuEY8CGTBJD",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Haae0cc7a6c004690a9f8aad57109211cq.webp",
+      "imageAlt": "Acrylic Virgin Mary Standing Figurine",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Haae0cc7a6c004690a9f8aad57109211cq.webp",
+          "alt": "Acrylic Virgin Mary Standing Figurine"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9f71e5ff6c294a73ae9dc7fafb53ea26m.webp",
+          "alt": "Acrylic Virgin Mary Standing Figurine"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hee203ced2b6a4e9ab89930074ed173bbr.webp",
+          "alt": "Acrylic Virgin Mary Standing Figurine"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hfa6789be06a34f55af21ec83c1c4cd22B.webp",
+          "alt": "Acrylic Virgin Mary Standing Figurine"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hac9346525b814278a103536728d88c5ex.webp",
+          "alt": "Acrylic Virgin Mary Standing Figurine"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6f7c72",
+      "features": [
+        "Standing Virgin Mary figurine in a religious style",
+        "Made with acrylic and durable plastic",
+        "Clear material that catches and passes light",
+        "Designed as a desk ornament and home decor piece",
+        "Suitable for holiday decoration and gifting"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Acrylic and plastic"
+        },
+        {
+          "name": "Product Type",
+          "value": "Figurine"
+        },
+        {
+          "name": "Style",
+          "value": "Religious"
+        },
+        {
+          "name": "Pattern",
+          "value": "Holiday"
+        },
+        {
+          "name": "Feature",
+          "value": "Durable"
+        },
+        {
+          "name": "Place of Origin",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Desk ornament",
+        "Home decoration",
+        "Holiday decoration and gift",
+        "Souvenir"
+      ],
+      "faq": [
+        {
+          "question": "What material is the Virgin Mary figurine made from?",
+          "answer": "The figurine is made from acrylic and plastic, with durable construction intended for display use."
+        },
+        {
+          "question": "How is the figurine meant to be displayed?",
+          "answer": "It is a standing figurine designed as a desk ornament, home decor item, or holiday decoration and gift."
+        },
+        {
+          "question": "Does the figurine come in different sizes or colors?",
+          "answer": "The supplied product information does not list size or color variants for this figurine."
+        }
+      ],
+      "pricing": {
+        "price": "1.23",
+        "regularPrice": "1.23",
+        "currency": "USD",
+        "onSale": false
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Acrylic Virgin Mary Standing Figurine",
+          "description": "Acrylic Virgin Mary standing figurine in a religious style, durable plastic construction, suitable for desk ornament, home decor, or holiday gifting.",
+          "sku": "ALI-AAFXTMb-AOXiPwuEY8CGTBJD",
+          "image": [
+            "https://sc04.alicdn.com/kf/Haae0cc7a6c004690a9f8aad57109211cq.jpg",
+            "https://sc04.alicdn.com/kf/H9f71e5ff6c294a73ae9dc7fafb53ea26m.jpg",
+            "https://sc04.alicdn.com/kf/Hee203ced2b6a4e9ab89930074ed173bbr.jpg",
+            "https://sc04.alicdn.com/kf/Hfa6789be06a34f55af21ec83c1c4cd22B.jpg",
+            "https://sc04.alicdn.com/kf/Hac9346525b814278a103536728d88c5ex.jpg"
+          ],
+          "category": "Ornaments",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Acrylic and plastic"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Product Type",
+              "value": "Figurine"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religious"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pattern",
+              "value": "Holiday"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Feature",
+              "value": "Durable"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Place of Origin",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.23",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What material is the Virgin Mary figurine made from?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The figurine is made from acrylic and plastic, with durable construction intended for display use."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How is the figurine meant to be displayed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is a standing figurine designed as a desk ornament, home decor item, or holiday decoration and gift."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the figurine come in different sizes or colors?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The supplied product information does not list size or color variants for this figurine."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "308893bd31313235986a1f0d727f1348c3a62492450d403396b6f8ff74b3f1e8",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "308893bd31313235986a1f0d727f1348c3a62492450d403396b6f8ff74b3f1e8",
+            "contentHash": "308893bd31313235986a1f0d727f1348c3a62492450d403396b6f8ff74b3f1e8",
+            "attempts": 0,
+            "updatedAt": "2026-12-03T16:09:19.436Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602038197268",
+      "sourceId": "1602038197268",
+      "sourceFingerprint": "41231b4cde7f65712e47d56def59ac4aa854e8f82bb1d184544a5fa0da123965",
+      "locale": "en",
+      "slug": "wholesale-stainless-steel-st-benedict-medal-charm-adjustable-pull-chain-bracelet-religious-jewelry-unisex",
+      "title": "Saint Benedict Medal Pull-Chain Bracelet",
+      "eyebrow": "Adjustable pull-chain Saint Benedict medal bracelet",
+      "summary": "A stainless steel bracelet built around a Saint Benedict medal charm, adjusted by a pull chain rather than a clasp. The unisex design comes in gold, silver, or a gold-and-silver two-tone variant. It is a straightforward devotional jewelry piece for display alongside rosary bracelets or other religious accessories.",
+      "description": "This bracelet uses a sliding pull chain to set the fit, so the wearer adjusts it by drawing the chain through rather than fastening a clasp. A Saint Benedict medal charm hangs from the chain as the central element. The bracelet is made of stainless steel and is offered in three finishes: gold, silver, and a combination of gold and silver. It is classed as unisex and sits in the rosary bracelet category of religious jewelry.",
+      "catholicContext": "Medals are among the forms of popular piety that surround sacramental life in Catholic tradition.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Rosary bracelets",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAG1TMb-AOXiPwuEY8CGTKYN",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H1d5dd41739fe4bd0a9ffa6f0b6d53dc9l.webp",
+      "imageAlt": "Saint Benedict Medal Pull-Chain Bracelet",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1d5dd41739fe4bd0a9ffa6f0b6d53dc9l.webp",
+          "alt": "Saint Benedict Medal Pull-Chain Bracelet"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb336f10ccd944e66b9ed70648224d441B.webp",
+          "alt": "Saint Benedict Medal Pull-Chain Bracelet"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H73105f041d5b4c82b0af2898123cc32f9.webp",
+          "alt": "Saint Benedict Medal Pull-Chain Bracelet"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H086220c340a3431b8f64ce3730da63566.webp",
+          "alt": "Saint Benedict Medal Pull-Chain Bracelet"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8f41899fc3e9468e8e4d9366651cfa0cR.webp",
+          "alt": "Saint Benedict Medal Pull-Chain Bracelet"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H521e98f9d905452a942028651c457d2dz.webp",
+          "alt": "Saint Benedict Medal Pull-Chain Bracelet - saint-benedict-fangjen-pull-bracelet-silver",
+          "label": "saint-benedict-fangjen-pull-bracelet-silver",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CGTKYN-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0b0eaccb3b174376b81d88ac9a8d9fc4y.webp",
+          "alt": "Saint Benedict Medal Pull-Chain Bracelet - saint-benedict-fangjen-pull-bracelet-gold",
+          "label": "saint-benedict-fangjen-pull-bracelet-gold",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CGTKYN-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7dbc601b5d264a13ad6c18573f1bb888E.webp",
+          "alt": "Saint Benedict Medal Pull-Chain Bracelet - saint-benedict-fangjen-pull-bracelet-gold-and-silver",
+          "label": "saint-benedict-fangjen-pull-bracelet-gold-and-silver",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CGTKYN-V--3"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Stainless steel construction",
+        "Saint Benedict medal charm",
+        "Adjustable pull-chain closure",
+        "Unisex design",
+        "Available in gold, silver, or gold-and-silver finish"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Stainless steel"
+        },
+        {
+          "name": "Charm",
+          "value": "Saint Benedict medal"
+        },
+        {
+          "name": "Closure",
+          "value": "Adjustable pull chain"
+        },
+        {
+          "name": "Finishes",
+          "value": "Gold, silver, gold and silver"
+        },
+        {
+          "name": "Gender",
+          "value": "Unisex"
+        }
+      ],
+      "applications": [
+        "Personal devotional wear",
+        "Religious jewelry retail display",
+        "Gift selection alongside rosary bracelets",
+        "Unisex accessory assortment"
+      ],
+      "faq": [
+        {
+          "question": "What material is the Saint Benedict medal bracelet made of?",
+          "answer": "The bracelet is made of stainless steel, as stated in the product title and attributes."
+        },
+        {
+          "question": "How does the bracelet adjust to fit?",
+          "answer": "It uses an adjustable pull chain rather than a standard clasp; the chain slides to adjust the fit."
+        },
+        {
+          "question": "Which color variants are available?",
+          "answer": "The bracelet comes in gold, silver, and a gold-and-silver two-tone version."
+        }
+      ],
+      "pricing": {
+        "price": "1.77",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.77",
+          "max": "2.42"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Saint Benedict Medal Pull-Chain Bracelet",
+          "description": "Unisex stainless steel bracelet with a Saint Benedict medal charm and adjustable pull chain, available in gold, silver, or a gold-and-silver two-tone finish.",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CGTKYN",
+          "image": [
+            "https://sc04.alicdn.com/kf/H1d5dd41739fe4bd0a9ffa6f0b6d53dc9l.jpg",
+            "https://sc04.alicdn.com/kf/Hb336f10ccd944e66b9ed70648224d441B.jpg",
+            "https://sc04.alicdn.com/kf/H73105f041d5b4c82b0af2898123cc32f9.jpg",
+            "https://sc04.alicdn.com/kf/H086220c340a3431b8f64ce3730da63566.jpg",
+            "https://sc04.alicdn.com/kf/H8f41899fc3e9468e8e4d9366651cfa0cR.jpg"
+          ],
+          "category": "Rosary bracelets",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Stainless steel"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Charm",
+              "value": "Saint Benedict medal"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Closure",
+              "value": "Adjustable pull chain"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Finishes",
+              "value": "Gold, silver, gold and silver"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Gender",
+              "value": "Unisex"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.77",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.77",
+              "maxPrice": "2.42",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What material is the Saint Benedict medal bracelet made of?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The bracelet is made of stainless steel, as stated in the product title and attributes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does the bracelet adjust to fit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It uses an adjustable pull chain rather than a standard clasp; the chain slides to adjust the fit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which color variants are available?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The bracelet comes in gold, silver, and a gold-and-silver two-tone version."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "8ced58c05deae54e7d2069d32c9cb1946c2e77cc644ff802db26ae0bfaf15305",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "8ced58c05deae54e7d2069d32c9cb1946c2e77cc644ff802db26ae0bfaf15305",
+            "contentHash": "8ced58c05deae54e7d2069d32c9cb1946c2e77cc644ff802db26ae0bfaf15305",
+            "attempts": 0,
+            "updatedAt": "2026-12-03T16:09:20.743Z",
             "model": "deepseek-v4-flash"
           }
         }
