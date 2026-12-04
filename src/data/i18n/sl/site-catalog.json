@@ -2,16 +2,16 @@
   "schemaVersion": 3,
   "locale": "sl",
   "sourceLocale": "en",
-  "sourceCatalogHash": "6ba57fcc8a4b8a468b9e144a0b1455f20e6ccccd3254a051b31a51d0c5d2b218",
-  "generatedAt": "2026-12-03T16:14:33.976Z",
+  "sourceCatalogHash": "1d47fb97971d1a540859c8d31e34d86cc05eb047639175d95846c8e3ed947bb5",
+  "generatedAt": "2026-12-04T21:48:59.500Z",
   "sync": {
     "mode": "incremental",
-    "cursor": "2026-12-01T04:19:13.862Z",
+    "cursor": "2026-12-03T16:08:46.576Z",
     "modifiedAfter": null,
     "changedProductIds": [
-      "1602038209188",
-      "1602038197268",
-      "1602038159450"
+      "1602039528020",
+      "1602039743949",
+      "1602041042262"
     ],
     "deletedProductIds": [
       "AAHyTG7BAOVioqqEY6eonUzd",
@@ -34,15 +34,15 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1101,
+    "ready": 1104,
     "skipped": 0,
     "skippedProductIds": [],
-    "reused": 1098,
+    "reused": 1101,
     "generated": 3,
     "generatedProductIds": [
-      "1602038209188",
-      "1602038159450",
-      "1602038197268"
+      "1602039528020",
+      "1602039743949",
+      "1602041042262"
     ],
     "gaveUp": 0,
     "gaveUpSkipped": 12,
@@ -257802,6 +257802,697 @@
             "contentHash": "42ea86db48cb0ce72d18b521531f7672d7e4744a607ac7a537ddefd454416b28",
             "attempts": 1,
             "updatedAt": "2026-12-03T16:14:33.973Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602039528020",
+      "sourceId": "1602039528020",
+      "sourceFingerprint": "5d609ef32ca35e99372c38f08ffd9b71c429592b1a45a515ff8be0537181ebf3",
+      "locale": "sl",
+      "slug": "bohemian-stainless-steel-oval-cross-pendant-colorful-braided-cord-bracelet-wholesale-fashion-jewelry-unisex",
+      "title": "Zapestnica z ovalnim križem na pleteni vrvici iz nerjavnega jekla",
+      "eyebrow": "Zapestnica z obeskom v obliki ovalnega križa iz nerjavnega jekla na pisani pleteni vrvici",
+      "summary": "Nerjavno jeklo je glavni material te uniseksne zapestnice, ki združuje obesek v obliki ovalnega križa s pisano pleteno vrvico v obliki perlic. Kos je opredeljen kot nakit v verskem stilu in nima vstavljenega kamna. Ustreza trgovinam, ki gradijo ponudbo obeskov s križem s privlačnostjo za oba spola.",
+      "description": "Odločilna specifikacija je obesek: ovalni križ iz nerjavnega jekla, obešen na pisano pleteno vrvico. Nerjavno jeklo je navedeno kot glavni material nakita, zapestnica pa je izdelana kot tip s perlicami in ne kot trdna zapestnica.\n\nV kos ni vstavljen noben glavni kamen, zato vizualno zanimivost zagotavljata barva vrvice in oblika križa. Slog je zabeležen kot verski, dizajn pa je naveden kot uniseks, kar širi možno umestitev v ponudbo nakita.\n\nOUOOO dobavlja zapestnico pod lastnim imenom blagovne znamke. Kupci, ki primerjajo obeske s križem po materialih in slogih vrvic, lahko to obravnavajo kot različico na vrvici kot alternativo različicam na kovinski verižici.",
+      "catholicContext": "Preprost obesek s križem je krščanski simbol; ni razpelo, ki bi prikazovalo Kristusovo telo na križu.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Rožnovenske zapestnice",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAFMTMb-AOXiPwuEY8CGWXBN",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H009cc194e0a04ee5add5a5c4cdc68c8ee.webp",
+      "imageAlt": "Zapestnica z ovalnim križem na pleteni vrvici iz nerjavnega jekla",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H009cc194e0a04ee5add5a5c4cdc68c8ee.webp",
+          "alt": "Zapestnica z ovalnim križem na pleteni vrvici iz nerjavnega jekla"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H585ff89ab64340fcbb97fa18cbcee9ee8.webp",
+          "alt": "Zapestnica z ovalnim križem na pleteni vrvici iz nerjavnega jekla"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6aa40c3c1ebe4fccb8328a3b7f7f87a2g.webp",
+          "alt": "Zapestnica z ovalnim križem na pleteni vrvici iz nerjavnega jekla"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5e541ee9ca594ffe8e377986d2997696z.webp",
+          "alt": "Zapestnica z ovalnim križem na pleteni vrvici iz nerjavnega jekla"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0b3b32d55b58422a93f0c53a7d75fee24.webp",
+          "alt": "Zapestnica z ovalnim križem na pleteni vrvici iz nerjavnega jekla"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "Obesek v obliki ovalnega križa iz nerjavnega jekla",
+        "Konstrukcija iz pisane pletene vrvice",
+        "Tip zapestnice s perlicami",
+        "V kos ni vstavljen noben glavni kamen",
+        "Naveden kot uniseks dizajn v verskem stilu"
+      ],
+      "specifications": [
+        {
+          "name": "Glavni material nakita",
+          "value": "Nerjavno jeklo"
+        },
+        {
+          "name": "Tip zapestnice",
+          "value": "Zapestnica s perlicami"
+        },
+        {
+          "name": "Oblika obeska",
+          "value": "Ovalni križ"
+        },
+        {
+          "name": "Vrvica",
+          "value": "Pisana pletena vrvica"
+        },
+        {
+          "name": "Glavni kamen",
+          "value": "Brez"
+        },
+        {
+          "name": "Slog",
+          "value": "Verski"
+        },
+        {
+          "name": "Ime blagovne znamke",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [
+        "Maloprodajna predstavitev nakita z obeskom s križem",
+        "Uniseks ponudbe zapestnic",
+        "Trženje dodatkov v verskem stilu",
+        "Ponudbe zapestnic na vrvici ob možnostih na kovinski verižici"
+      ],
+      "faq": [
+        {
+          "question": "Iz katerega materiala je izdelan obesek s križem?",
+          "answer": "Obesek je iz nerjavnega jekla, ki je navedeno kot glavni material nakita za zapestnico."
+        },
+        {
+          "question": "Ali je ta zapestnica razpelo?",
+          "answer": "Ne. Dejstva o izdelku opisujejo obesek v obliki ovalnega križa, razpelo pa bi zahtevalo upodobitev Kristusa na križu, kar tukaj ni navedeno."
+        },
+        {
+          "question": "Ali zapestnica vsebuje kakšne kamne?",
+          "answer": "Za zapestnico ni navedenega glavnega kamna; dizajn temelji na križu iz nerjavnega jekla in pisani pleteni vrvici."
+        }
+      ],
+      "pricing": {
+        "price": "2.04",
+        "regularPrice": "2.04",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.47",
+          "max": "2.04"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Zapestnica z ovalnim križem na pleteni vrvici iz nerjavnega jekla",
+          "description": "Nerjavno jeklo je glavni material te uniseksne zapestnice, ki združuje obesek v obliki ovalnega križa s pisano pleteno vrvico v obliki perlic. Kos je opredeljen kot nakit v verskem stilu in nima vstavljenega kamna. Ustreza trgovinam, ki gradijo ponudbo obeskov s križem s privlačnostjo za oba spola.",
+          "sku": "ALI-AAFMTMb-AOXiPwuEY8CGWXBN",
+          "image": [
+            "https://sc04.alicdn.com/kf/H009cc194e0a04ee5add5a5c4cdc68c8ee.jpg",
+            "https://sc04.alicdn.com/kf/H585ff89ab64340fcbb97fa18cbcee9ee8.jpg",
+            "https://sc04.alicdn.com/kf/H6aa40c3c1ebe4fccb8328a3b7f7f87a2g.jpg",
+            "https://sc04.alicdn.com/kf/H5e541ee9ca594ffe8e377986d2997696z.jpg",
+            "https://sc04.alicdn.com/kf/H0b3b32d55b58422a93f0c53a7d75fee24.jpg"
+          ],
+          "category": "Rožnovenske zapestnice",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Glavni material nakita",
+              "value": "Nerjavno jeklo"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tip zapestnice",
+              "value": "Zapestnica s perlicami"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Oblika obeska",
+              "value": "Ovalni križ"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Vrvica",
+              "value": "Pisana pletena vrvica"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Glavni kamen",
+              "value": "Brez"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Slog",
+              "value": "Verski"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Ime blagovne znamke",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "2.04",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.47",
+              "maxPrice": "2.04",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Iz katerega materiala je izdelan obesek s križem?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Obesek je iz nerjavnega jekla, ki je navedeno kot glavni material nakita za zapestnico."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ali je ta zapestnica razpelo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ne. Dejstva o izdelku opisujejo obesek v obliki ovalnega križa, razpelo pa bi zahtevalo upodobitev Kristusa na križu, kar tukaj ni navedeno."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ali zapestnica vsebuje kakšne kamne?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Za zapestnico ni navedenega glavnega kamna; dizajn temelji na križu iz nerjavnega jekla in pisani pleteni vrvici."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "e51b0f7a6a3e18a910071b4eff8cf5dc3dcf4a84bc348bf4941fcfd06277dc49",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "e51b0f7a6a3e18a910071b4eff8cf5dc3dcf4a84bc348bf4941fcfd06277dc49",
+            "contentHash": "e51b0f7a6a3e18a910071b4eff8cf5dc3dcf4a84bc348bf4941fcfd06277dc49",
+            "attempts": 0,
+            "updatedAt": "2026-12-04T21:44:18.983Z",
+            "model": "deepseek-v4-flash"
+          },
+          "sl": {
+            "status": "ready",
+            "sourceHash": "e51b0f7a6a3e18a910071b4eff8cf5dc3dcf4a84bc348bf4941fcfd06277dc49",
+            "contentHash": "235a72f29a8a73339386053bff45c61067134d33ac64270ec59b87ecabd6ac1a",
+            "attempts": 1,
+            "updatedAt": "2026-12-04T21:48:49.193Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602039743949",
+      "sourceId": "1602039743949",
+      "sourceFingerprint": "ec076ca15febfebeea07bd652a035250260cb21e644ac81f61a286e361eebdf7",
+      "locale": "sl",
+      "slug": "wholesale-zinc-alloy-cross-sacred-heart-jesus-religious-brooch-pin-catholic-gift-fashion-jewelry-accessories-unisex",
+      "title": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem",
+      "eyebrow": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem",
+      "summary": "Ta broška iz cinkove zlitine združuje križ in Jezusovo Presveto Srce v enem univerzalnem dodatku. Na voljo je v štirih barvnih različicah, kar kupcem ponuja kompaktno versko nakitno možnost za komplete katoliških daril ali za prikaz modnih dodatkov.",
+      "description": "Ta broška združuje dva prepoznavna katoliška simbola: križ in Jezusovo Presveto Srce. Oba sta izdelana iz cinkove zlitine, materiala, ki se pogosto uporablja za lite nakitne komponente. Oblika je univerzalna, zato lahko isti priponko postavite v moške in ženske oddelke dodatkov brez ločenega trženja. Štiri barvne različice (colorful-1 do colorful-4) kupcu omogočajo testiranje več kot enega zaključka v enem naročilu. Ker podatki o izdelku ne navajajo dimenzij ali vrste zapiranja, te podrobnosti pred dokončno postavitvijo stojala preverite. Priponka je primerna kot majhno pobožno darilo ali kot del širše ponudbe verskega nakita.",
+      "catholicContext": "Katoliški katekizem uvršča medalje in podobne pobožne predmete med oblike ljudske pobožnosti, ki obdajajo zakramentalno življenje; takšni predmeti sami po sebi niso zakramenti, razen če niso blagoslovljeni.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "210",
+          "name": "Broska",
+          "slug": "brooch"
+        }
+      ],
+      "sku": "ALI-AAH-TMb-AOXiPwuEY8CHpM_U",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hc7e78af81583401a89607931b7abf1bdA.webp",
+      "imageAlt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc7e78af81583401a89607931b7abf1bdA.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H25e75cabf3654475a1c6cd89ef522340w.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H34ebdb31e6f84c67baacdccc3216ce94P.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3750fb9e36ff4b098a2dbe8e5ab7b1682.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc8575141c0fc4b2587cb13800db3bf5eT.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9c9797b40e4742fe9d66d25edf8d95544.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf96c90f5cb0745aa94041120360d698c7.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem - colorful-4",
+          "label": "colorful-4",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CHpM_U-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hef27b0b5052c4f6f8dbed3ff517a65691.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem - colorful-2",
+          "label": "colorful-2",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CHpM_U-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H414619416e744504b1222459806e677c5.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem - colorful-3",
+          "label": "colorful-3",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CHpM_U-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H2a3fa86862a84881968ec7c067e543b5i.webp",
+          "alt": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem - colorful-1",
+          "label": "colorful-1",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CHpM_U-V--1"
+        }
+      ],
+      "accent": "#8a7b55",
+      "features": [
+        "Izdelava iz cinkove zlitine",
+        "Motiv križa in Jezusovega Presvetega Srca",
+        "Univerzalna oblika broške",
+        "Štiri barvne različice: colorful-1, colorful-2, colorful-3, colorful-4"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Cinkova zlitina"
+        },
+        {
+          "name": "Oblika",
+          "value": "Križ z Jezusovim Presvetim Srcem"
+        },
+        {
+          "name": "Različica",
+          "value": "colorful-1, colorful-2, colorful-3, colorful-4"
+        },
+        {
+          "name": "Ciljni uporabnik",
+          "value": "Univerzalno"
+        }
+      ],
+      "applications": [
+        "Maloprodaja katoliških daril",
+        "Prikaz verskega nakita",
+        "Ponudba modnih dodatkov",
+        "Podarjanje majhnih pobožnih priponk"
+      ],
+      "faq": [
+        {
+          "question": "Iz katerega materiala je broška?",
+          "answer": "Broška je iz cinkove zlitine, v skladu s podatki o izdelku."
+        },
+        {
+          "question": "Koliko barvnih različic je na voljo?",
+          "answer": "Na voljo so štiri barvne različice: colorful-1, colorful-2, colorful-3 in colorful-4."
+        },
+        {
+          "question": "Ali je ta priponka razpelo ali križ?",
+          "answer": "Podatki o izdelku opisujejo križ in Jezusovo Presveto Srce. Ne navajajo, da bi bil prisoten Kristusov korpus, zato je treba izdelek obravnavati kot križ, ne kot razpelo."
+        }
+      ],
+      "pricing": {
+        "price": "0.44",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.32",
+          "max": "0.44"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Broška iz cinkove zlitine s križem in Jezusovim Presvetim Srcem",
+          "description": "Ta broška iz cinkove zlitine združuje križ in Jezusovo Presveto Srce v enem univerzalnem dodatku. Na voljo je v štirih barvnih različicah, kar kupcem ponuja kompaktno versko nakitno možnost za komplete katoliških daril ali za prikaz modnih dodatkov.",
+          "sku": "ALI-AAH-TMb-AOXiPwuEY8CHpM_U",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hc7e78af81583401a89607931b7abf1bdA.jpg",
+            "https://sc04.alicdn.com/kf/H25e75cabf3654475a1c6cd89ef522340w.jpg",
+            "https://sc04.alicdn.com/kf/H34ebdb31e6f84c67baacdccc3216ce94P.jpg",
+            "https://sc04.alicdn.com/kf/H3750fb9e36ff4b098a2dbe8e5ab7b1682.jpg",
+            "https://sc04.alicdn.com/kf/Hc8575141c0fc4b2587cb13800db3bf5eT.jpg",
+            "https://sc04.alicdn.com/kf/H9c9797b40e4742fe9d66d25edf8d95544.jpg"
+          ],
+          "category": "Broska",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Cinkova zlitina"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Oblika",
+              "value": "Križ z Jezusovim Presvetim Srcem"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Različica",
+              "value": "colorful-1, colorful-2, colorful-3, colorful-4"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Ciljni uporabnik",
+              "value": "Univerzalno"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.44",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.32",
+              "maxPrice": "0.44",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Iz katerega materiala je broška?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Broška je iz cinkove zlitine, v skladu s podatki o izdelku."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Koliko barvnih različic je na voljo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Na voljo so štiri barvne različice: colorful-1, colorful-2, colorful-3 in colorful-4."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ali je ta priponka razpelo ali križ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Podatki o izdelku opisujejo križ in Jezusovo Presveto Srce. Ne navajajo, da bi bil prisoten Kristusov korpus, zato je treba izdelek obravnavati kot križ, ne kot razpelo."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "39b912b53bdb4cfb13da7caab43cc0ec182ab48093ab99698499b44f2e25d3d9",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "39b912b53bdb4cfb13da7caab43cc0ec182ab48093ab99698499b44f2e25d3d9",
+            "contentHash": "39b912b53bdb4cfb13da7caab43cc0ec182ab48093ab99698499b44f2e25d3d9",
+            "attempts": 0,
+            "updatedAt": "2026-12-04T21:44:10.361Z",
+            "model": "deepseek-v4-flash"
+          },
+          "sl": {
+            "status": "ready",
+            "sourceHash": "39b912b53bdb4cfb13da7caab43cc0ec182ab48093ab99698499b44f2e25d3d9",
+            "contentHash": "2422bca44894fc5dc765bd26abe25ad297c51e3fc5d94d1f519d08515c95ba0a",
+            "attempts": 1,
+            "updatedAt": "2026-12-04T21:48:54.708Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602041042262",
+      "sourceId": "1602041042262",
+      "sourceFingerprint": "b17cfdb64a8f83b8507d7ead6484222f5cb7cf81438447f6d7cf9de2a6d5f549",
+      "locale": "sl",
+      "slug": "retro-blue-white-porcelain-oval-cross-charm-beaded-bracelet-stainless-steel-wholesale-fashion-jewelry-unisex",
+      "title": "Zapestnica s križem iz modro-belega porcelana in perlicami",
+      "eyebrow": "Zapestnica s perlicami z ovalnim obeskom v obliki križa iz modro-belega porcelana in deli iz nerjavečega jekla",
+      "summary": "Zapestnica s perlicami v retro slogu z ovalnim obeskom v obliki križa iz modro-belega porcelana, nanizana s perlicami in elementi iz nerjavečega jekla. Na voljo v dveh barvnih različicah: modri in rdeči. Primerna za maloprodajni asortiment ali razstavljanje pobožnih dodatkov. Unisex zasnova.",
+      "description": "Ta zapestnica s perlicami združuje ovalni obesek v obliki križa iz modro-belega porcelana s trakom iz perlic in deli iz nerjavečega jekla. Porcelanasti obesek nosi klasičen modro-beli vzorec, nerjaveče jeklo pa doda trpežen kovinski kontrast. Zapestnica je na voljo v dveh različicah: modri in rdeči. Zaradi unisex sloga in retro estetike je vsestranski dodatek za vsakodnevno nošenje ali sezonsko razstavljanje. Kot veleprodajni izdelek je primerna za kupce, ki iščejo nakit s križem s porcelanastim osrednjim delom.",
+      "catholicContext": "Križ je osrednji krščanski simbol; rožni venec je katoliška molitev, osredotočena na življenje Jezusa in Marije, vendar povezava te zapestnice z rožnim vencem ni potrjena z dejstvi o izdelku.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Rožnovenske zapestnice",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAFVTMb-AOXiPwuEY8CHsB9P",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H4eb75fa01c474a3a95109e85487b1dc6v.webp",
+      "imageAlt": "Zapestnica s križem iz modro-belega porcelana in perlicami",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4eb75fa01c474a3a95109e85487b1dc6v.webp",
+          "alt": "Zapestnica s križem iz modro-belega porcelana in perlicami"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H05a7c58c09214cd7b1424748da713209Q.webp",
+          "alt": "Zapestnica s križem iz modro-belega porcelana in perlicami"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H73496d9399f44536a667f015fa9a954an.webp",
+          "alt": "Zapestnica s križem iz modro-belega porcelana in perlicami"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6aceb12cd2474390b9e5d29225b5fdf9U.webp",
+          "alt": "Zapestnica s križem iz modro-belega porcelana in perlicami"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f375d905e5f40498bbed5ec88f7eac9F.webp",
+          "alt": "Zapestnica s križem iz modro-belega porcelana in perlicami"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H811e6d27a10243438156792671af2d69o.webp",
+          "alt": "Zapestnica s križem iz modro-belega porcelana in perlicami - oval-blue-and-white-porcelain-cross-bracelet-blue",
+          "label": "oval-blue-and-white-porcelain-cross-bracelet-blue",
+          "sku": "ALI-AAFVTMb-AOXiPwuEY8CHsB9P-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha562088e465d4479826a2a0eb39c455dT.webp",
+          "alt": "Zapestnica s križem iz modro-belega porcelana in perlicami - oval-blue-and-white-porcelain-cross-bracelet-red",
+          "label": "oval-blue-and-white-porcelain-cross-bracelet-red",
+          "sku": "ALI-AAFVTMb-AOXiPwuEY8CHsB9P-V--2"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "Ovalni obesek v obliki križa iz modro-belega porcelana",
+        "Deli iz nerjavečega jekla",
+        "Zapestnica iz perlic",
+        "Na voljo v modri ali rdeči različici",
+        "Unisex retro dizajn"
+      ],
+      "specifications": [
+        {
+          "name": "Material obeska",
+          "value": "Porcelan"
+        },
+        {
+          "name": "Oblika obeska",
+          "value": "Ovalni križ"
+        },
+        {
+          "name": "Kovinski del",
+          "value": "Nerjaveče jeklo"
+        },
+        {
+          "name": "Vrsta zapestnice",
+          "value": "S perlicami"
+        },
+        {
+          "name": "Barvne različice",
+          "value": "Modra, rdeča"
+        }
+      ],
+      "applications": [
+        "Zaloga v trgovinah z verskimi darili",
+        "Vsakodnevni unisex nakit",
+        "Razstavljanje na cerkvenih tržnicah ali dobrodelnih prireditvah",
+        "Zbirka pobožnih dodatkov"
+      ],
+      "faq": [
+        {
+          "question": "Iz katerega materiala je obesek v obliki križa?",
+          "answer": "Ovalni obesek v obliki križa je iz porcelana z modro-belim vzorcem. Zapestnica vsebuje tudi dele iz nerjavečega jekla."
+        },
+        {
+          "question": "Katere barvne možnosti so na voljo?",
+          "answer": "Zapestnica je na voljo v dveh različicah: modri in rdeči."
+        },
+        {
+          "question": "Ali je ta zapestnica primerna za moške in ženske?",
+          "answer": "Da, zapestnica je opisana kot unisex v slogu."
+        }
+      ],
+      "pricing": {
+        "price": "1.88",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.36",
+          "max": "1.88"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Zapestnica s križem iz modro-belega porcelana in perlicami",
+          "description": "Zapestnica s perlicami v retro slogu z ovalnim obeskom v obliki križa iz modro-belega porcelana, nanizana s perlicami in elementi iz nerjavečega jekla. Na voljo v dveh barvnih različicah: modri in rdeči. Primerna za maloprodajni asortiment ali razstavljanje pobožnih dodatkov. Unisex zasnova.",
+          "sku": "ALI-AAFVTMb-AOXiPwuEY8CHsB9P",
+          "image": [
+            "https://sc04.alicdn.com/kf/H4eb75fa01c474a3a95109e85487b1dc6v.jpg",
+            "https://sc04.alicdn.com/kf/H05a7c58c09214cd7b1424748da713209Q.jpg",
+            "https://sc04.alicdn.com/kf/H73496d9399f44536a667f015fa9a954an.jpg",
+            "https://sc04.alicdn.com/kf/H6aceb12cd2474390b9e5d29225b5fdf9U.jpg",
+            "https://sc04.alicdn.com/kf/H0f375d905e5f40498bbed5ec88f7eac9F.jpg"
+          ],
+          "category": "Rožnovenske zapestnice",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material obeska",
+              "value": "Porcelan"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Oblika obeska",
+              "value": "Ovalni križ"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Kovinski del",
+              "value": "Nerjaveče jeklo"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Vrsta zapestnice",
+              "value": "S perlicami"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Barvne različice",
+              "value": "Modra, rdeča"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.88",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.36",
+              "maxPrice": "1.88",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Iz katerega materiala je obesek v obliki križa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ovalni obesek v obliki križa je iz porcelana z modro-belim vzorcem. Zapestnica vsebuje tudi dele iz nerjavečega jekla."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Katere barvne možnosti so na voljo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zapestnica je na voljo v dveh različicah: modri in rdeči."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ali je ta zapestnica primerna za moške in ženske?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da, zapestnica je opisana kot unisex v slogu."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "0afb13de455daa9a788475e517d3c0f9f96ddde7e7fcbf9108c3f6131ff9fbe5",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "0afb13de455daa9a788475e517d3c0f9f96ddde7e7fcbf9108c3f6131ff9fbe5",
+            "contentHash": "0afb13de455daa9a788475e517d3c0f9f96ddde7e7fcbf9108c3f6131ff9fbe5",
+            "attempts": 0,
+            "updatedAt": "2026-12-04T21:43:59.054Z",
+            "model": "deepseek-v4-flash"
+          },
+          "sl": {
+            "status": "ready",
+            "sourceHash": "0afb13de455daa9a788475e517d3c0f9f96ddde7e7fcbf9108c3f6131ff9fbe5",
+            "contentHash": "403091da296dbc8a7f55be199c00f0afa955958d5549f712a4c354c03f944b48",
+            "attempts": 1,
+            "updatedAt": "2026-12-04T21:48:59.498Z",
             "model": "deepseek-v4-flash"
           }
         }
