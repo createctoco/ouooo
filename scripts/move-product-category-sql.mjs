@@ -29,6 +29,7 @@ function run(args, { inherit = false } = {}) {
     env: process.env,
     shell: false,
     stdio: inherit ? 'inherit' : 'pipe',
+    maxBuffer: 100 * 1024 * 1024,
   });
   if (result.status !== 0) {
     throw new Error(
