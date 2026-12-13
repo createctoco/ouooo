@@ -13,6 +13,7 @@ const accents = ['#8b6b4a', '#6f7c72', '#9a6b63', '#7a6d92', '#8a7b55', '#6d7887
 // merge into it. Because this runs during every catalog build, the fix survives
 // source-data syncs instead of being overwritten by the next sync.
 const CATEGORY_OVERRIDES = {
+  'wholesale-copper-alloy-virgin-mary-pendant-necklace-colorful-zircon-vintage-religious-jewelry': [{ id: '209', name: 'Fashion Necklace', slug: 'fashion-necklace' }],
   'knitted-coin-pouch-backpack-charm-e0b9pp': [{ id: '122', name: 'Jewelry Packaging', slug: 'jewelry-packaging' }],
   'wholesale-knitted-creative-pendant-coin-storage-pouch-party-gift-square-cartoon-backpack-charm': [
     { id: '122', name: 'Jewelry Packaging', slug: 'jewelry-packaging' },
