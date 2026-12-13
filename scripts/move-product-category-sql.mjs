@@ -154,7 +154,6 @@ for (const locale of locales) {
   products[index] = { ...products[index], categories: [category] };
   const indexPayload = indexPayloadOf(products);
   const statements = [
-    'BEGIN;',
     `UPDATE products SET content_json=${quote(
       JSON.stringify(products[index])
     )} WHERE product_id=${quote(productId)} AND locale=${quote(locale)};`,
@@ -171,7 +170,6 @@ for (const locale of locales) {
       )});`
     );
   }
-  statements.push('COMMIT;');
   writeFileSync(resolve(workDir, `move-${locale}.sql`), `${statements.join('\n')}\n`, 'utf8');
   executeFile(locale);
   updatedLocales += 1;
