@@ -131,9 +131,9 @@ const indexPayloadOf = (products) => {
 
 mkdirSync(workDir, { recursive: true });
 const matchingRows = query(
-  `SELECT product_id, locale, slug, title FROM products WHERE slug IN (${requestedSlugs
-    .map(quote)
-    .join(',')}) ORDER BY locale, product_id;`
+  `SELECT product_id, locale, slug, json_extract(content_json, '$.title') AS title
+   FROM products WHERE slug IN (${requestedSlugs.map(quote).join(',')})
+   ORDER BY locale, product_id;`
 );
 const matchedSlugs = new Set(matchingRows.map((row) => String(row.slug)));
 const missingSlugs = requestedSlugs.filter((slug) => !matchedSlugs.has(slug));
