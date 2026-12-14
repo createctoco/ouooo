@@ -1,12 +1,23 @@
 {
   "schemaVersion": 3,
   "locale": "en",
-  "generatedAt": "2026-12-13T05:26:02.351Z",
+  "generatedAt": "2026-12-14T04:43:36.199Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-09T00:25:17.047Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602049164298",
+      "1602049174176",
+      "1602052122956",
+      "1602052118870",
+      "1602052121812",
+      "1602052138722",
+      "1601246976727",
+      "1602052309100",
+      "1602052177807",
+      "1602052235594"
+    ],
     "deletedProductIds": [
       "AAHyTG7BAOVioqqEY6eonUzd",
       "AAHcTG7BAOVioqqEY6eepIEV",
@@ -14,9 +25,9 @@
     ]
   },
   "enrichmentSummary": {
-    "generated": 0,
+    "generated": 6,
     "reused": 1124,
-    "source_fallback": 0
+    "source_fallback": 4
   },
   "products": [
     {
@@ -208080,9 +208091,9 @@
       "catholicRelevance": "explicit",
       "categories": [
         {
-          "id": "15",
-          "name": "Catholic Rosaries",
-          "slug": "catholic-rosaries"
+          "id": "209",
+          "name": "Fashion Necklace",
+          "slug": "fashion-necklace"
         }
       ],
       "sku": "ALI-AAHyTG7BAOVioqqEY6eonUzd",
@@ -256671,6 +256682,2089 @@
             "contentHash": "3ac51667fd4e17fb83033bc4650e3bc44655e1f7c2e6e376f28f99f80234c07e",
             "attempts": 0,
             "updatedAt": "2026-12-09T00:25:41.794Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602049164298",
+      "sourceId": "1602049164298",
+      "sourceFingerprint": "e1b17d267336a50f24d7413101c55b05b56c5e1a2e64271756567677a0ec701b",
+      "locale": "en",
+      "slug": "wholesale-stainless-steel-st-christopher-cross-charm-keychain-travel-guardian-key-ring-souvenir-gift-keychain-accessories",
+      "title": "Stainless Steel St Christopher Cross Charm Keychain",
+      "eyebrow": "Stainless steel St Christopher cross charm keychain",
+      "summary": "A stainless steel keychain featuring a St Christopher cross charm on a travel guardian key ring. The metal construction gives the charm and ring a durable, consistent finish. Offered in three silver-tone variants, making it a practical choice for travel-themed retail or souvenir assortments.",
+      "description": "Stainless steel forms both the charm and the key ring of this St Christopher keychain, giving the piece a uniform silver-tone look. The cross charm carries St Christopher, the patron saint of travelers, so the keychain sits naturally in travel-oriented gift displays. Because the material is stated as stainless steel, buyers can compare it with plated or base-metal keychains when planning a durable souvenir line. The keychain comes in three variants, labeled Silver-1, Silver-2, and Silver-3, which lets a single order cover more than one display option. The included cross is a plain cross, not a crucifix.",
+      "catholicContext": "St Christopher is venerated as a patron saint of travelers, and a plain cross is a Christian symbol distinct from a crucifix.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "83",
+          "name": "Keychains",
+          "slug": "keychains"
+        }
+      ],
+      "sku": "ALI-AAEMTMb-AOXiPwuEY8CHNA4T",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/He1a9da5124004d89a52b3a11c5d83d9dP.webp",
+      "imageAlt": "Stainless Steel St Christopher Cross Charm Keychain",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He1a9da5124004d89a52b3a11c5d83d9dP.webp",
+          "alt": "Stainless Steel St Christopher Cross Charm Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H51dc1c31beee49efaae1b79800f2e26ef.webp",
+          "alt": "Stainless Steel St Christopher Cross Charm Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf0e0ae19d39c4efcbe560d50e0b9e5a9k.webp",
+          "alt": "Stainless Steel St Christopher Cross Charm Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H53a36448e52a48faa8f5bbc85ee0d539D.webp",
+          "alt": "Stainless Steel St Christopher Cross Charm Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd8480e775eb84c2681bdb4bf86b7ce01F.webp",
+          "alt": "Stainless Steel St Christopher Cross Charm Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H194401e0d1eb429381a1d5f43069231bM.webp",
+          "alt": "Stainless Steel St Christopher Cross Charm Keychain"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb773d74a165c40e5aa79a6e78d2128d7X.webp",
+          "alt": "Stainless Steel St Christopher Cross Charm Keychain - silver-3",
+          "label": "silver-3",
+          "sku": "ALI-AAEMTMb-AOXiPwuEY8CHNA4T-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H10e3ef0e6c3049f48f7e60e2ab62ab6es.webp",
+          "alt": "Stainless Steel St Christopher Cross Charm Keychain - silver-1",
+          "label": "silver-1",
+          "sku": "ALI-AAEMTMb-AOXiPwuEY8CHNA4T-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8957816990a44fcbb1ad7cdb913dcae82.webp",
+          "alt": "Stainless Steel St Christopher Cross Charm Keychain - silver-2",
+          "label": "silver-2",
+          "sku": "ALI-AAEMTMb-AOXiPwuEY8CHNA4T-V--2"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Stainless steel construction for the keychain",
+        "St Christopher cross charm design",
+        "Travel guardian key ring format",
+        "Three silver-tone variants: Silver-1, Silver-2, and Silver-3",
+        "Plain cross rather than a crucifix"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Stainless steel"
+        },
+        {
+          "name": "Design",
+          "value": "St Christopher cross charm keychain"
+        },
+        {
+          "name": "Variants",
+          "value": "Silver-1, Silver-2, Silver-3"
+        },
+        {
+          "name": "Category",
+          "value": "Keychains"
+        }
+      ],
+      "applications": [
+        "Travel-themed retail displays",
+        "Souvenir and gift assortments",
+        "Wholesale keychain ranges",
+        "Everyday key organization"
+      ],
+      "faq": [
+        {
+          "question": "What material is the St Christopher keychain made from?",
+          "answer": "The keychain is made of stainless steel, as stated in the product facts."
+        },
+        {
+          "question": "What variants are available for this keychain?",
+          "answer": "The keychain comes in three variants: Silver-1, Silver-2, and Silver-3."
+        },
+        {
+          "question": "Does the keychain feature a crucifix or a plain cross?",
+          "answer": "It features a plain cross charm with St Christopher; no corpus is indicated, so it is not a crucifix."
+        }
+      ],
+      "pricing": {
+        "price": "0.60",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.60",
+          "max": "0.76"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Stainless Steel St Christopher Cross Charm Keychain",
+          "description": "Stainless steel St Christopher cross charm keychain with a travel guardian key ring. Available in three silver-tone variants for retail and souvenir assortments.",
+          "sku": "ALI-AAEMTMb-AOXiPwuEY8CHNA4T",
+          "image": [
+            "https://sc04.alicdn.com/kf/He1a9da5124004d89a52b3a11c5d83d9dP.jpg",
+            "https://sc04.alicdn.com/kf/H51dc1c31beee49efaae1b79800f2e26ef.jpg",
+            "https://sc04.alicdn.com/kf/Hf0e0ae19d39c4efcbe560d50e0b9e5a9k.jpg",
+            "https://sc04.alicdn.com/kf/H53a36448e52a48faa8f5bbc85ee0d539D.jpg",
+            "https://sc04.alicdn.com/kf/Hd8480e775eb84c2681bdb4bf86b7ce01F.jpg",
+            "https://sc04.alicdn.com/kf/H194401e0d1eb429381a1d5f43069231bM.jpg"
+          ],
+          "category": "Keychains",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Stainless steel"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Design",
+              "value": "St Christopher cross charm keychain"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variants",
+              "value": "Silver-1, Silver-2, Silver-3"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Category",
+              "value": "Keychains"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.60",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.60",
+              "maxPrice": "0.76",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What material is the St Christopher keychain made from?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The keychain is made of stainless steel, as stated in the product facts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What variants are available for this keychain?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The keychain comes in three variants: Silver-1, Silver-2, and Silver-3."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the keychain feature a crucifix or a plain cross?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It features a plain cross charm with St Christopher; no corpus is indicated, so it is not a crucifix."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "8547a4d604bc2a04f33853aa88ee0bb19aaf5fa784fefffb8da4aa9ab5a9b827",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "8547a4d604bc2a04f33853aa88ee0bb19aaf5fa784fefffb8da4aa9ab5a9b827",
+            "contentHash": "8547a4d604bc2a04f33853aa88ee0bb19aaf5fa784fefffb8da4aa9ab5a9b827",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:42:49.383Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602049174176",
+      "sourceId": "1602049174176",
+      "sourceFingerprint": "e05a23fd0a0267013ae50f60b4d52c6607eba9972c6c8a136b5534f1fb6a4114",
+      "locale": "en",
+      "slug": "wholesale-stainless-steel-baseball-cross-keychain-men-religious-fashion-charm-keyring-gift-key-chain-accessories",
+      "title": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious",
+      "eyebrow": "Keychains",
+      "summary": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious Fashion Charm Keyring Gift Key Chain Accessories",
+      "description": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious Fashion Charm Keyring Gift Key Chain Accessories",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "83",
+          "name": "Keychains",
+          "slug": "keychains"
+        }
+      ],
+      "sku": "ALI-AAHETMb-AOXiPwuEY8CHNCC5",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H1225759900a54a96bb4eb76de1b1cc52H.webp",
+      "imageAlt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1225759900a54a96bb4eb76de1b1cc52H.webp",
+          "alt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8a34c526666b4dda9b0651d8521b55cac.webp",
+          "alt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcafe9875e77a40ffb2e8232d4fc94f02P.webp",
+          "alt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H438d42db99c9434d8f3509d08967ff07l.webp",
+          "alt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1f94e05359cd4741be12c1b1cd67b3bat.webp",
+          "alt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H564b1707b19647e4ac8e2e6e9e97791aU.webp",
+          "alt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious - black-cross",
+          "label": "black-cross",
+          "sku": "ALI-AAHETMb-AOXiPwuEY8CHNCC5-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf8b23dafd06e4875b3e8db6ada9abae36.webp",
+          "alt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious - orange-cross",
+          "label": "orange-cross",
+          "sku": "ALI-AAHETMb-AOXiPwuEY8CHNCC5-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H047fc0cd4ba444a59f7a9d8c78f45ec10.webp",
+          "alt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious - burgundy-cross",
+          "label": "burgundy-cross",
+          "sku": "ALI-AAHETMb-AOXiPwuEY8CHNCC5-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hada7ca6be00e4ebbbd0b1d185422ebc3J.webp",
+          "alt": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious - baseball-cross",
+          "label": "baseball-cross",
+          "sku": "ALI-AAHETMb-AOXiPwuEY8CHNCC5-V--1"
+        }
+      ],
+      "accent": "#7a6d92",
+      "features": [
+        "Variant: Baseball cross, Black cross, burgundy cross, Orange cross"
+      ],
+      "specifications": [
+        {
+          "name": "Variant",
+          "value": "Baseball cross, Black cross, burgundy cross, Orange cross"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "1.08",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.78",
+          "max": "1.08"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious",
+          "description": "Wholesale Stainless Steel Baseball Cross Keychain Men Religious Fashion Charm Keyring Gift Key Chain Accessories",
+          "sku": "ALI-AAHETMb-AOXiPwuEY8CHNCC5",
+          "image": [
+            "https://sc04.alicdn.com/kf/H1225759900a54a96bb4eb76de1b1cc52H.jpg",
+            "https://sc04.alicdn.com/kf/H8a34c526666b4dda9b0651d8521b55cac.jpg",
+            "https://sc04.alicdn.com/kf/Hcafe9875e77a40ffb2e8232d4fc94f02P.jpg",
+            "https://sc04.alicdn.com/kf/H438d42db99c9434d8f3509d08967ff07l.jpg",
+            "https://sc04.alicdn.com/kf/H1f94e05359cd4741be12c1b1cd67b3bat.jpg"
+          ],
+          "category": "Keychains",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variant",
+              "value": "Baseball cross, Black cross, burgundy cross, Orange cross"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.08",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.78",
+              "maxPrice": "1.08",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "5fa6fa866bd86e04b27fc4062a53c643b89dc56f4122bd606e3d99fa129196da",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "5fa6fa866bd86e04b27fc4062a53c643b89dc56f4122bd606e3d99fa129196da",
+            "contentHash": "5fa6fa866bd86e04b27fc4062a53c643b89dc56f4122bd606e3d99fa129196da",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:43:08.781Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602052122956",
+      "sourceId": "1602052122956",
+      "sourceFingerprint": "f5306db616e2ddc19f2345cb69c02638091a18de647fa251f411e57014c87021",
+      "locale": "en",
+      "slug": "wholesale-silicone-guadalupe-our-lady-keychain-cute-cartoon-religious-key-ring-bag-charm-gift-unisex",
+      "title": "Silicone Our Lady of Guadalupe Keychain",
+      "eyebrow": "Silicone Our Lady of Guadalupe keychain with cartoon-style Marian charm",
+      "summary": "A silicone keychain featuring a cartoon-style Our Lady of Guadalupe charm, made as a compact religious key ring or bag charm. It comes in two colorful variants and is listed as unisex, so buyers can choose between colorways when ordering.",
+      "description": "This keychain centers on a cute cartoon rendering of Our Lady of Guadalupe, molded in silicone and sized for keys or a bag. The cartoon treatment gives the Marian figure a lighter look than a conventional medal or figural charm.\n\nThe keychain is offered in two colorful variants and carries a unisex listing. Buyers comparing novelty religious keychains can use the silicone construction and the two-colorway choice as the main points of difference; no dimensions, hardware details, or packaging information are stated in the source facts.",
+      "catholicContext": "Our Lady of Guadalupe is a Marian title for the Virgin Mary, and this keychain's title names Guadalupe directly.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "83",
+          "name": "Keychains",
+          "slug": "keychains"
+        }
+      ],
+      "sku": "ALI-AAFITMb-AOXiPwuEY8CHGSNV",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H9825e23492b740689fcdd6e221e8ab12L.webp",
+      "imageAlt": "Silicone Our Lady of Guadalupe Keychain",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9825e23492b740689fcdd6e221e8ab12L.webp",
+          "alt": "Silicone Our Lady of Guadalupe Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H2673824b266647d5956901c806d2e917D.webp",
+          "alt": "Silicone Our Lady of Guadalupe Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf68fc7aebee246858353aa87b4fa4a54P.webp",
+          "alt": "Silicone Our Lady of Guadalupe Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hdd1fd268fb6b4cbe891bd8a2bbd68da3Y.webp",
+          "alt": "Silicone Our Lady of Guadalupe Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8bb89b5b954d4c6bba58752dbb044634H.webp",
+          "alt": "Silicone Our Lady of Guadalupe Keychain"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H356cf17c5d36473aa0b03124d6fc564bh.webp",
+          "alt": "Silicone Our Lady of Guadalupe Keychain - colorful-1",
+          "label": "colorful-1",
+          "sku": "ALI-AAFITMb-AOXiPwuEY8CHGSNV-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8a2399292ce149539b3bdf7846864f6ab.webp",
+          "alt": "Silicone Our Lady of Guadalupe Keychain - colorful-2",
+          "label": "colorful-2",
+          "sku": "ALI-AAFITMb-AOXiPwuEY8CHGSNV-V--2"
+        }
+      ],
+      "accent": "#8a7b55",
+      "features": [
+        "Silicone keychain with a cartoon-style Our Lady of Guadalupe charm",
+        "Two colorful variants available (colorful-1 and colorful-2)",
+        "Listed as unisex",
+        "Usable as a key ring or bag charm",
+        "Marian Guadalupe subject named in the product title"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Silicone"
+        },
+        {
+          "name": "Subject",
+          "value": "Our Lady of Guadalupe in cartoon style"
+        },
+        {
+          "name": "Variants",
+          "value": "colorful-1; colorful-2"
+        },
+        {
+          "name": "Listed audience",
+          "value": "Unisex"
+        },
+        {
+          "name": "Product type",
+          "value": "Keychain / bag charm"
+        }
+      ],
+      "applications": [
+        "Attaching to keys as a key ring",
+        "Clipping to a bag as a charm",
+        "Retail display of religious keychains",
+        "Small Marian-themed gift giving"
+      ],
+      "faq": [
+        {
+          "question": "What material is the Our Lady of Guadalupe keychain made of?",
+          "answer": "The keychain is made of silicone, with the Guadalupe figure rendered in a cartoon style."
+        },
+        {
+          "question": "How many color variants are offered?",
+          "answer": "Two colorful variants are listed: colorful-1 and colorful-2. Both use the same cartoon Guadalupe charm design as described in the product facts."
+        },
+        {
+          "question": "Can this keychain be used as a bag charm?",
+          "answer": "Yes. The item is listed as a keychain and bag charm, and it is described as unisex, so it can hang from keys or a bag."
+        }
+      ],
+      "pricing": {
+        "price": "0.80",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.58",
+          "max": "0.80"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Silicone Our Lady of Guadalupe Keychain",
+          "description": "Silicone Our Lady of Guadalupe keychain with a cute cartoon-style Marian charm, offered in two colorful variants as a unisex religious key ring or bag charm.",
+          "sku": "ALI-AAFITMb-AOXiPwuEY8CHGSNV",
+          "image": [
+            "https://sc04.alicdn.com/kf/H9825e23492b740689fcdd6e221e8ab12L.jpg",
+            "https://sc04.alicdn.com/kf/H2673824b266647d5956901c806d2e917D.jpg",
+            "https://sc04.alicdn.com/kf/Hf68fc7aebee246858353aa87b4fa4a54P.jpg",
+            "https://sc04.alicdn.com/kf/Hdd1fd268fb6b4cbe891bd8a2bbd68da3Y.jpg",
+            "https://sc04.alicdn.com/kf/H8bb89b5b954d4c6bba58752dbb044634H.jpg"
+          ],
+          "category": "Keychains",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Silicone"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Subject",
+              "value": "Our Lady of Guadalupe in cartoon style"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variants",
+              "value": "colorful-1; colorful-2"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Listed audience",
+              "value": "Unisex"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Product type",
+              "value": "Keychain / bag charm"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.80",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.58",
+              "maxPrice": "0.80",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What material is the Our Lady of Guadalupe keychain made of?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The keychain is made of silicone, with the Guadalupe figure rendered in a cartoon style."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many color variants are offered?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Two colorful variants are listed: colorful-1 and colorful-2. Both use the same cartoon Guadalupe charm design as described in the product facts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can this keychain be used as a bag charm?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The item is listed as a keychain and bag charm, and it is described as unisex, so it can hang from keys or a bag."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "5bc967068335c1803c27ff4a6bccc25e164095bc0999a4867f05ba073ddb04e6",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "5bc967068335c1803c27ff4a6bccc25e164095bc0999a4867f05ba073ddb04e6",
+            "contentHash": "5bc967068335c1803c27ff4a6bccc25e164095bc0999a4867f05ba073ddb04e6",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:42:49.240Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602052118870",
+      "sourceId": "1602052118870",
+      "sourceFingerprint": "f7f5517407871d42bc6f8247201e9844367e4db6d9cd836459a5ed8b14f74a4d",
+      "locale": "en",
+      "slug": "religious-glass-decorative-ornaments-jesus-mary-hand-painted-window-hanging-wholesale",
+      "title": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted",
+      "eyebrow": "Ornaments",
+      "summary": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted Window Hanging Wholesale",
+      "description": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted Window Hanging Wholesale",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ornaments",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAEyTMb-AOXiPwuEY8CHGRNP",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H6d3ecf1f576d490e987b13a7b27275722.webp",
+      "imageAlt": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6d3ecf1f576d490e987b13a7b27275722.webp",
+          "alt": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3e02e35c136b414088c1d72184205477l.webp",
+          "alt": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6fd75f850d114d9f867b48b8b4a585e36.webp",
+          "alt": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7a13ccb62bad43618961f5ed698b281eH.webp",
+          "alt": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc27d159260e54047824a71e7ddfb50640.webp",
+          "alt": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5013730655214d30942f6f478c88233d6.webp",
+          "alt": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "Material: Glass",
+        "Feature: Artistic",
+        "Shape: Rectangle",
+        "Product Type: Glass Mosaic",
+        "Technique: Handmade",
+        "Style: Religious, Angel",
+        "Application: Halloween, Christmas, New Year, Mother's Day, Chinese New Year, Father's Day, Thanksgiving, Back to School, Easter"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Glass"
+        },
+        {
+          "name": "Feature",
+          "value": "Artistic"
+        },
+        {
+          "name": "Shape",
+          "value": "Rectangle"
+        },
+        {
+          "name": "Product Type",
+          "value": "Glass Mosaic"
+        },
+        {
+          "name": "Technique",
+          "value": "Handmade"
+        },
+        {
+          "name": "Style",
+          "value": "Religious, Angel"
+        },
+        {
+          "name": "Application",
+          "value": "Halloween, Christmas, New Year, Mother's Day, Chinese New Year, Father's Day, Thanksgiving, Back to School, Easter"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "4.83",
+        "regularPrice": "4.83",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.49",
+          "max": "4.83"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted",
+          "description": "Religious Glass Decorative Ornaments Jesus Mary Hand Painted Window Hanging Wholesale",
+          "sku": "ALI-AAEyTMb-AOXiPwuEY8CHGRNP",
+          "image": [
+            "https://sc04.alicdn.com/kf/H6d3ecf1f576d490e987b13a7b27275722.jpg",
+            "https://sc04.alicdn.com/kf/H3e02e35c136b414088c1d72184205477l.jpg",
+            "https://sc04.alicdn.com/kf/H6fd75f850d114d9f867b48b8b4a585e36.jpg",
+            "https://sc04.alicdn.com/kf/H7a13ccb62bad43618961f5ed698b281eH.jpg",
+            "https://sc04.alicdn.com/kf/Hc27d159260e54047824a71e7ddfb50640.jpg",
+            "https://sc04.alicdn.com/kf/H5013730655214d30942f6f478c88233d6.jpg"
+          ],
+          "category": "Ornaments",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Glass"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Feature",
+              "value": "Artistic"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Shape",
+              "value": "Rectangle"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Product Type",
+              "value": "Glass Mosaic"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Technique",
+              "value": "Handmade"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religious, Angel"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Application",
+              "value": "Halloween, Christmas, New Year, Mother's Day, Chinese New Year, Father's Day, Thanksgiving, Back to School, Easter"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "4.83",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.49",
+              "maxPrice": "4.83",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "bfa4da86fd422079eed9339e9d3ac079caa57e81b33f7b42517a1f1bb7c74021",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "bfa4da86fd422079eed9339e9d3ac079caa57e81b33f7b42517a1f1bb7c74021",
+            "contentHash": "bfa4da86fd422079eed9339e9d3ac079caa57e81b33f7b42517a1f1bb7c74021",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:43:12.033Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602052121812",
+      "sourceId": "1602052121812",
+      "sourceFingerprint": "1beb4d07b08716cb91c4e246e095523717dd53aa64622347f0754fd8aa7ce2e2",
+      "locale": "en",
+      "slug": "wholesale-zinc-alloy-figure-brooch-pin-badge-backpack-clothing-accessory-fashion-jewelry-gift-unisex",
+      "title": "Zinc Alloy Figure Brooch Pin in Blue or Red",
+      "eyebrow": "Zinc alloy figure brooch pin",
+      "summary": "This brooch pin is cast in zinc alloy and shaped as a figure, giving it a solid metal body rather than a flat stamped outline. It comes in two variants, Blue-1 and Red-2, and works as a unisex decorative pin for bags, jackets, and other accessories.",
+      "description": "Zinc alloy gives this figure brooch pin a cast metal construction, so the shape holds detail and the pin has some substance on fabric. Buyers comparing pin options will find the metal body relevant for garments and bags that take regular handling.\n\nThe pin is available in two color variants, Blue-1 and Red-2, which allows a single order to cover two looks. As a unisex accessory, it suits backpack decoration, jacket lapels, and casual clothing without being tied to one wearer profile.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "210",
+          "name": "Brooch",
+          "slug": "brooch"
+        }
+      ],
+      "sku": "ALI-AAHLTMb-AOXiPwuEY8CHGS7N",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hd6f1a5b5ae604205a658d805d58ce179w.webp",
+      "imageAlt": "Zinc Alloy Figure Brooch Pin in Blue or Red",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd6f1a5b5ae604205a658d805d58ce179w.webp",
+          "alt": "Zinc Alloy Figure Brooch Pin in Blue or Red"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H73b58062015b433281014aab84d0f95dN.webp",
+          "alt": "Zinc Alloy Figure Brooch Pin in Blue or Red"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha36e0e8f650b4ef9be291e3d66e5df4bC.webp",
+          "alt": "Zinc Alloy Figure Brooch Pin in Blue or Red"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H09aad4914ea042f9985dc402d8c969bf9.webp",
+          "alt": "Zinc Alloy Figure Brooch Pin in Blue or Red"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0ee1cd346ab142758b33aa741663bd2a7.webp",
+          "alt": "Zinc Alloy Figure Brooch Pin in Blue or Red"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He7f2bfbf900a4fb7b658d678e095fe22S.webp",
+          "alt": "Zinc Alloy Figure Brooch Pin in Blue or Red"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6d3503b6b6214f88b4511a32d0b216e4X.webp",
+          "alt": "Zinc Alloy Figure Brooch Pin in Blue or Red - red-2",
+          "label": "red-2",
+          "sku": "ALI-AAHLTMb-AOXiPwuEY8CHGS7N-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcb9d31badc264c35bacada9263830f71j.webp",
+          "alt": "Zinc Alloy Figure Brooch Pin in Blue or Red - blue-1",
+          "label": "blue-1",
+          "sku": "ALI-AAHLTMb-AOXiPwuEY8CHGS7N-V--1"
+        }
+      ],
+      "accent": "#8b6b4a",
+      "features": [
+        "Cast in zinc alloy for a solid metal pin body",
+        "Figure-shaped brooch pin design",
+        "Two color variants: Blue-1 and Red-2",
+        "Unisex styling suitable for mixed assortments",
+        "Intended for backpacks, clothing, and accessory decoration"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Zinc alloy"
+        },
+        {
+          "name": "Product type",
+          "value": "Figure brooch pin"
+        },
+        {
+          "name": "Variants",
+          "value": "Blue-1; Red-2"
+        },
+        {
+          "name": "Target wearer",
+          "value": "Unisex"
+        }
+      ],
+      "applications": [
+        "Backpack and bag decoration",
+        "Jacket and clothing pins",
+        "Casual accessory styling",
+        "Unisex gift and assortment items"
+      ],
+      "faq": [
+        {
+          "question": "What material is the figure brooch pin made from?",
+          "answer": "The figure brooch pin is made from zinc alloy, a cast metal that forms the pin body."
+        },
+        {
+          "question": "Which color variants are available?",
+          "answer": "Two variants are offered: Blue-1 and Red-2."
+        },
+        {
+          "question": "Who is the brooch pin designed for?",
+          "answer": "The pin is listed as unisex, so it is not restricted to a single wearer group."
+        }
+      ],
+      "pricing": {
+        "price": "0.65",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.47",
+          "max": "0.65"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Zinc Alloy Figure Brooch Pin in Blue or Red",
+          "description": "Zinc alloy figure brooch pin offered in two color variants, Blue-1 and Red-2, for attaching to backpacks, clothing, and accessories as a unisex decorative pin.",
+          "sku": "ALI-AAHLTMb-AOXiPwuEY8CHGS7N",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hd6f1a5b5ae604205a658d805d58ce179w.jpg",
+            "https://sc04.alicdn.com/kf/H73b58062015b433281014aab84d0f95dN.jpg",
+            "https://sc04.alicdn.com/kf/Ha36e0e8f650b4ef9be291e3d66e5df4bC.jpg",
+            "https://sc04.alicdn.com/kf/H09aad4914ea042f9985dc402d8c969bf9.jpg",
+            "https://sc04.alicdn.com/kf/H0ee1cd346ab142758b33aa741663bd2a7.jpg",
+            "https://sc04.alicdn.com/kf/He7f2bfbf900a4fb7b658d678e095fe22S.jpg"
+          ],
+          "category": "Brooch",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Zinc alloy"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Product type",
+              "value": "Figure brooch pin"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variants",
+              "value": "Blue-1; Red-2"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Target wearer",
+              "value": "Unisex"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.65",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.47",
+              "maxPrice": "0.65",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What material is the figure brooch pin made from?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The figure brooch pin is made from zinc alloy, a cast metal that forms the pin body."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which color variants are available?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Two variants are offered: Blue-1 and Red-2."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who is the brooch pin designed for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The pin is listed as unisex, so it is not restricted to a single wearer group."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "3ea9ffda06a8b6a0369be371f92f78815b984845e440f6ab1da31cba2dea419e",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "3ea9ffda06a8b6a0369be371f92f78815b984845e440f6ab1da31cba2dea419e",
+            "contentHash": "3ea9ffda06a8b6a0369be371f92f78815b984845e440f6ab1da31cba2dea419e",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:43:11.182Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602052138722",
+      "sourceId": "1602052138722",
+      "sourceFingerprint": "d559a887e78a7b255507da43ccdf24b37ac88dacc29c0f8965d7ac0cdcfe0b61",
+      "locale": "en",
+      "slug": "wholesale-wooden-cross-figurine-wall-sconce-3d-printed-religious-home-decor-craft-ornament-gift",
+      "title": "Wooden Cross Figurine Wall Sconce",
+      "eyebrow": "Wooden cross figurine wall sconce with 3D-printed variants",
+      "summary": "This cross figurine doubles as a wall sconce for religious home decor displays. Buyers can choose the wood variant at 16 x 10 x 4 cm or brown 3D-printed versions at 15 cm and 25 cm, with a rechargeable 25 cm option in the same brown finish.",
+      "description": "The wooden cross figurine wall sconce combines a cross ornament with a sconce format, so it can be merchandised alongside religious home decor rather than treated as a standalone figurine. The range spans two construction approaches: a wood version and brown 3D-printed versions.\n\nSize options let buyers plan a display around scale. The wood variant measures 16 x 10 x 4 cm. The 3D-printed versions come at 15 cm and 25 cm, and the 25 cm version is also offered as a rechargeable variant. All 3D-printed options are listed in brown.",
+      "catholicContext": "A cross is a Christian devotional symbol; a crucifix specifically depicts Christ on the cross, so the plainer term cross is used here because the product facts do not describe a corpus.",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ornaments",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAG3TMb-AOXiPwuEY8CHGez7",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hd16d6e591ce44b87a5799a86c5a0638dK.webp",
+      "imageAlt": "Wooden Cross Figurine Wall Sconce",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd16d6e591ce44b87a5799a86c5a0638dK.webp",
+          "alt": "Wooden Cross Figurine Wall Sconce"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd1c3f15f4ab14ecb97a1a8e2d743e105y.webp",
+          "alt": "Wooden Cross Figurine Wall Sconce"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3bfff5384a5e4212833d56f598c386abr.webp",
+          "alt": "Wooden Cross Figurine Wall Sconce"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6819934feac94426ba00b336f151e8d6V.webp",
+          "alt": "Wooden Cross Figurine Wall Sconce"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7a4c4dbb51ec4754a51264319f3dbefcq.webp",
+          "alt": "Wooden Cross Figurine Wall Sconce"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd1c3f15f4ab14ecb97a1a8e2d743e105y.webp",
+          "alt": "Wooden Cross Figurine Wall Sconce - brown-3d-printing-15cm",
+          "label": "brown-3d-printing-15cm",
+          "sku": "ALI-AAG3TMb-AOXiPwuEY8CHGez7-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7a4c4dbb51ec4754a51264319f3dbefcq.webp",
+          "alt": "Wooden Cross Figurine Wall Sconce - brown-wood-16104cm",
+          "label": "brown-wood-16104cm",
+          "sku": "ALI-AAG3TMb-AOXiPwuEY8CHGez7-V--1"
+        }
+      ],
+      "accent": "#6f7c72",
+      "features": [
+        "Cross figurine designed as a wall sconce",
+        "Wood variant measuring 16 x 10 x 4 cm",
+        "Brown 3D-printed versions at 15 cm and 25 cm",
+        "25 cm 3D-printed version available as a rechargeable option",
+        "All 3D-printed variants listed in brown"
+      ],
+      "specifications": [
+        {
+          "name": "Product type",
+          "value": "Cross figurine wall sconce"
+        },
+        {
+          "name": "Variants",
+          "value": "Brown 3D printing 15 cm; Brown 3D printing 25 cm; Brown 3D printing 25 cm rechargeable version; Brown wood 16 x 10 x 4 cm"
+        },
+        {
+          "name": "Wood variant dimensions",
+          "value": "16 x 10 x 4 cm"
+        },
+        {
+          "name": "3D-printed variant heights",
+          "value": "15 cm and 25 cm"
+        },
+        {
+          "name": "3D-printed color",
+          "value": "Brown"
+        },
+        {
+          "name": "Rechargeable option",
+          "value": "Available on the 25 cm 3D-printed version"
+        }
+      ],
+      "applications": [
+        "Religious home decor displays",
+        "Wall-mounted ornament merchandising",
+        "Cross figurine gifting displays",
+        "Mixed-variant decor assortments"
+      ],
+      "faq": [
+        {
+          "question": "What variants of the cross figurine wall sconce are available?",
+          "answer": "There are four listed variants: a brown wood version at 16 x 10 x 4 cm, a brown 3D-printed version at 15 cm, a brown 3D-printed version at 25 cm, and a brown 3D-printed 25 cm rechargeable version."
+        },
+        {
+          "question": "Which version is rechargeable?",
+          "answer": "The rechargeable option is the 25 cm brown 3D-printed version. The other listed variants are not described as rechargeable."
+        },
+        {
+          "question": "How large is the wooden version?",
+          "answer": "The wood variant measures 16 x 10 x 4 cm. The 3D-printed versions are instead specified by height, at 15 cm and 25 cm."
+        }
+      ],
+      "pricing": {
+        "price": "1.80",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.80",
+          "max": "8.50"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Wooden Cross Figurine Wall Sconce",
+          "description": "Wooden cross figurine wall sconce in a wood variant of 16 x 10 x 4 cm and brown 3D-printed versions at 15 cm and 25 cm, including a 25 cm rechargeable option.",
+          "sku": "ALI-AAG3TMb-AOXiPwuEY8CHGez7",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hd16d6e591ce44b87a5799a86c5a0638dK.png",
+            "https://sc04.alicdn.com/kf/Hd1c3f15f4ab14ecb97a1a8e2d743e105y.jpg",
+            "https://sc04.alicdn.com/kf/H3bfff5384a5e4212833d56f598c386abr.jpg",
+            "https://sc04.alicdn.com/kf/H6819934feac94426ba00b336f151e8d6V.jpg",
+            "https://sc04.alicdn.com/kf/H7a4c4dbb51ec4754a51264319f3dbefcq.jpg"
+          ],
+          "category": "Ornaments",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Product type",
+              "value": "Cross figurine wall sconce"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variants",
+              "value": "Brown 3D printing 15 cm; Brown 3D printing 25 cm; Brown 3D printing 25 cm rechargeable version; Brown wood 16 x 10 x 4 cm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Wood variant dimensions",
+              "value": "16 x 10 x 4 cm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "3D-printed variant heights",
+              "value": "15 cm and 25 cm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "3D-printed color",
+              "value": "Brown"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Rechargeable option",
+              "value": "Available on the 25 cm 3D-printed version"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.80",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.80",
+              "maxPrice": "8.50",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What variants of the cross figurine wall sconce are available?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There are four listed variants: a brown wood version at 16 x 10 x 4 cm, a brown 3D-printed version at 15 cm, a brown 3D-printed version at 25 cm, and a brown 3D-printed 25 cm rechargeable version."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which version is rechargeable?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The rechargeable option is the 25 cm brown 3D-printed version. The other listed variants are not described as rechargeable."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How large is the wooden version?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The wood variant measures 16 x 10 x 4 cm. The 3D-printed versions are instead specified by height, at 15 cm and 25 cm."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "ba3d8fc8e6e1c48833538a179b44733e4be15913e81fdfd670f881b2caf71504",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "ba3d8fc8e6e1c48833538a179b44733e4be15913e81fdfd670f881b2caf71504",
+            "contentHash": "ba3d8fc8e6e1c48833538a179b44733e4be15913e81fdfd670f881b2caf71504",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:42:52.300Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601246976727",
+      "sourceId": "1601246976727",
+      "sourceFingerprint": "949ce3b5cc9f1106a29ad0e915824656cda59918e580e2269fc41b554234323a",
+      "locale": "en",
+      "slug": "catholic-cross-keychain-metal-relief-jesus-heavenly-father-pendant-ring-jewelry-gold-keychain-jewelry-wholesale",
+      "title": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father",
+      "eyebrow": "Keychains",
+      "summary": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father Pendant Ring Jewelry Gold Keychain Jewelry Wholesale",
+      "description": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father Pendant Ring Jewelry Gold Keychain Jewelry Wholesale",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "83",
+          "name": "Keychains",
+          "slug": "keychains"
+        }
+      ],
+      "sku": "ALI-AAHNTMb-AOXiPwuEY8FXZ5DO",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H886bce25416e4470adb529bfef542accK.webp",
+      "imageAlt": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H886bce25416e4470adb529bfef542accK.webp",
+          "alt": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H839f134210c2486c9582476b5df5cce1T.webp",
+          "alt": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8c458e52a78a43ceb9ae9f013a99e678n.webp",
+          "alt": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hba39dc0c706044b9a7cf24d36012965ck.webp",
+          "alt": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H835a5790e0054be69801d6ff615db3dbw.webp",
+          "alt": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Habee17f1f17240bba31d04b14aefff170.webp",
+          "alt": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/06/H76e884f391ca452daf91303c4500efd29.webp",
+          "alt": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father - silver-old-gold",
+          "label": "silver-old-gold",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FXZ5DO-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/06/H91da7af5f6bd413392063526710b23f4t.webp",
+          "alt": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father - gold-ancient-silver",
+          "label": "gold-ancient-silver",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FXZ5DO-V--1"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Variant: Gold + Ancient Silver, Silver + Old Gold",
+        "Weight: 0.026 kg"
+      ],
+      "specifications": [
+        {
+          "name": "Variant",
+          "value": "Gold + Ancient Silver, Silver + Old Gold"
+        },
+        {
+          "name": "Weight",
+          "value": "0.026 kg"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "0.55",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.48",
+          "max": "0.55"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father",
+          "description": "Catholic Cross Keychain Metal Relief Jesus Heavenly Father Pendant Ring Jewelry Gold Keychain Jewelry Wholesale",
+          "sku": "ALI-AAHNTMb-AOXiPwuEY8FXZ5DO",
+          "image": [
+            "https://sc04.alicdn.com/kf/H886bce25416e4470adb529bfef542accK.jpg",
+            "https://sc04.alicdn.com/kf/H839f134210c2486c9582476b5df5cce1T.jpg",
+            "https://sc04.alicdn.com/kf/H8c458e52a78a43ceb9ae9f013a99e678n.jpg",
+            "https://sc04.alicdn.com/kf/Hba39dc0c706044b9a7cf24d36012965ck.jpg",
+            "https://sc04.alicdn.com/kf/H835a5790e0054be69801d6ff615db3dbw.jpg",
+            "https://sc04.alicdn.com/kf/Habee17f1f17240bba31d04b14aefff170.jpg"
+          ],
+          "category": "Keychains",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variant",
+              "value": "Gold + Ancient Silver, Silver + Old Gold"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Weight",
+              "value": "0.026 kg"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.55",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.48",
+              "maxPrice": "0.55",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "ae6e3fcb0d8d82c6ed1d468a3bde96bf2366b9fe4adcf5daaa162de298985566",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "ae6e3fcb0d8d82c6ed1d468a3bde96bf2366b9fe4adcf5daaa162de298985566",
+            "contentHash": "ae6e3fcb0d8d82c6ed1d468a3bde96bf2366b9fe4adcf5daaa162de298985566",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:43:15.270Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602052309100",
+      "sourceId": "1602052309100",
+      "sourceFingerprint": "1efe54118a697cae8aceef951ea5b7ddbc08fe3415f00d6feac88786d1e0f33d",
+      "locale": "en",
+      "slug": "wholesale-wooden-cross-keychain-christmas-keychain-gift-craft-key-ring-charm-accessories",
+      "title": "Colorful Wooden Cross Keychain",
+      "eyebrow": "Wooden cross keychain",
+      "summary": "This wooden cross keychain is a key ring charm built around a plain cross, supplied in 21 listed color variants from colorful-1 through Colorful-21. The item sits in the Keychains category and carries gift and craft positioning in its original listing.",
+      "description": "Buyers choose from 21 color variants of this wooden cross keychain, labeled colorful-1 to Colorful-21 in the variant list. The selection makes it easy to build a mixed color run rather than order a single finish.\n\nThe keychain is classed as a Keychains item and shaped as a plain cross, not a crucifix. Its original listing places it in gift and craft assortments, where a small cross charm can sit alongside other key ring accessories.",
+      "catholicContext": "The product is a plain cross keychain; a crucifix depicts Christ on the cross, while a plain cross does not, and the supplied facts show no corpus.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "83",
+          "name": "Keychains",
+          "slug": "keychains"
+        }
+      ],
+      "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hf24ee38a612b48dcbe1d410d67ca26c0x.webp",
+      "imageAlt": "Colorful Wooden Cross Keychain",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf24ee38a612b48dcbe1d410d67ca26c0x.webp",
+          "alt": "Colorful Wooden Cross Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Haed3c69dcd7a404a8494639ba2d4a4c1s.webp",
+          "alt": "Colorful Wooden Cross Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H925d61d667f945509501f44c055e8daa3.webp",
+          "alt": "Colorful Wooden Cross Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H95a9c0289ee54a05ae0a48bed9fc04e66.webp",
+          "alt": "Colorful Wooden Cross Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hfa358f811c0e456ea8acc42ab5d3bdcb7.webp",
+          "alt": "Colorful Wooden Cross Keychain"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9348d4377ffb4f1abfd20b34f53263419.webp",
+          "alt": "Colorful Wooden Cross Keychain"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H18054a0ed03947fd95b65b751aec2297C.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-4",
+          "label": "colorful-4",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H11493c437da74b0bb40fe65d11d31d4a6.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-3",
+          "label": "colorful-3",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hccf44762ab564ceea3e733a7ac946cd9p.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-6",
+          "label": "colorful-6",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb5f6d069239d4dcea249a5d962b15e498.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-5",
+          "label": "colorful-5",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H79d2e99f20204fed8c3f2e6ff18ef1f23.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-2",
+          "label": "colorful-2",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9c6a880bd7b943fc82c511ae768237d1n.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-1",
+          "label": "colorful-1",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcc768d3236814af7be90a9943509c661E.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-12",
+          "label": "colorful-12",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--12"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hae1a03535183412085938016a83071cag.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-11",
+          "label": "colorful-11",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--11"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H171600f77cd946b99af5066a6a9badc4J.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-14",
+          "label": "colorful-14",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--14"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H98198caf5730479690fc9fafc25e51095.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-13",
+          "label": "colorful-13",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--13"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hefe1d42e366f4c9aa65df396524ff7f23.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-8",
+          "label": "colorful-8",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--8"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc054950ff02a4c65b0145f71f771aacbO.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-7",
+          "label": "colorful-7",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcf4514418a3c46ea86e877c5c945d2a9B.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-10",
+          "label": "colorful-10",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--10"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3675d781f4fd4e4db1e5c6767fa4b5ddT.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-9",
+          "label": "colorful-9",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--9"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H65ef1fb1867c4180bbf7d05dc9f65e31D.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-20",
+          "label": "colorful-20",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--20"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H2acc16927e164d278e349fe44531f9b81.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-19",
+          "label": "colorful-19",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--19"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H439f2af666f84888a89c468b852d9a18A.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-21",
+          "label": "colorful-21",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--21"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He4c28ba88c044a95a4211e91ae59c9daP.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-16",
+          "label": "colorful-16",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--16"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Haae2c8a762ab496da76d981b7db420ecx.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-15",
+          "label": "colorful-15",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--15"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He34efeea262c46f9a89b5cfe2c4aadbcr.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-18",
+          "label": "colorful-18",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--18"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H181ecca871d84ac98ddd7c401560564ag.webp",
+          "alt": "Colorful Wooden Cross Keychain - colorful-17",
+          "label": "colorful-17",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1-V--17"
+        }
+      ],
+      "accent": "#7a6d92",
+      "features": [
+        "Plain cross shape rather than a crucifix with corpus",
+        "21 color variants listed, colorful-1 through Colorful-21",
+        "Classified under the Keychains category",
+        "Positioned in the original listing for gift and craft use",
+        "Key ring charm format"
+      ],
+      "specifications": [
+        {
+          "name": "Product type",
+          "value": "Wooden cross keychain"
+        },
+        {
+          "name": "Category",
+          "value": "Keychains"
+        },
+        {
+          "name": "Variant count",
+          "value": "21"
+        },
+        {
+          "name": "Variant labels",
+          "value": "colorful-1 to Colorful-21"
+        },
+        {
+          "name": "Cross style",
+          "value": "Plain cross, no corpus shown in supplied facts"
+        }
+      ],
+      "applications": [
+        "Gift assortments",
+        "Craft and key ring accessory groupings",
+        "Mixed-color keychain selections",
+        "Small cross charm retail displays"
+      ],
+      "faq": [
+        {
+          "question": "Is this keychain a cross or a crucifix?",
+          "answer": "The product facts describe a wooden cross keychain, and no corpus of Christ is indicated, so it is treated here as a plain cross rather than a crucifix."
+        },
+        {
+          "question": "How many color variants are listed?",
+          "answer": "There are 21 variants, labeled colorful-1 through Colorful-21."
+        },
+        {
+          "question": "What material is the keychain made of?",
+          "answer": "The product title identifies it as wooden; the supplied facts give no further material detail."
+        }
+      ],
+      "pricing": {
+        "price": "0.24",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.17",
+          "max": "0.24"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Colorful Wooden Cross Keychain",
+          "description": "Colorful wooden cross keychain in 21 color variants, listed under Keychains. A compact cross-shaped key ring charm suited to gift and craft assortments.",
+          "sku": "ALI-AAEaTMb-AOXiPwuEY8CHZAp1",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hf24ee38a612b48dcbe1d410d67ca26c0x.png",
+            "https://sc04.alicdn.com/kf/Haed3c69dcd7a404a8494639ba2d4a4c1s.jpg",
+            "https://sc04.alicdn.com/kf/H925d61d667f945509501f44c055e8daa3.png",
+            "https://sc04.alicdn.com/kf/H95a9c0289ee54a05ae0a48bed9fc04e66.jpg",
+            "https://sc04.alicdn.com/kf/Hfa358f811c0e456ea8acc42ab5d3bdcb7.png",
+            "https://sc04.alicdn.com/kf/H9348d4377ffb4f1abfd20b34f53263419.png"
+          ],
+          "category": "Keychains",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Product type",
+              "value": "Wooden cross keychain"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Category",
+              "value": "Keychains"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variant count",
+              "value": "21"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variant labels",
+              "value": "colorful-1 to Colorful-21"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Cross style",
+              "value": "Plain cross, no corpus shown in supplied facts"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.24",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.17",
+              "maxPrice": "0.24",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is this keychain a cross or a crucifix?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The product facts describe a wooden cross keychain, and no corpus of Christ is indicated, so it is treated here as a plain cross rather than a crucifix."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many color variants are listed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There are 21 variants, labeled colorful-1 through Colorful-21."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What material is the keychain made of?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The product title identifies it as wooden; the supplied facts give no further material detail."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "cff90d70fd7201c347f55251566fbea58ce552d5bbbc7b0f06187e879372b6c8",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "cff90d70fd7201c347f55251566fbea58ce552d5bbbc7b0f06187e879372b6c8",
+            "contentHash": "cff90d70fd7201c347f55251566fbea58ce552d5bbbc7b0f06187e879372b6c8",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:43:30.985Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602052177807",
+      "sourceId": "1602052177807",
+      "sourceFingerprint": "b3d6e60f0ced9e751d594c03ddd47bb70c29f4f08412cdb2420b807bf8c2bc2f",
+      "locale": "en",
+      "slug": "wholesale-wood-wall-hook-the-last-supper-2d-flat-decoration-entryway-hat-bag-hanger-home-decor-craft-gift",
+      "title": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration",
+      "eyebrow": "Ornaments",
+      "summary": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration Entryway Hat Bag Hanger Home Decor Craft Gift",
+      "description": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration Entryway Hat Bag Hanger Home Decor Craft Gift",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ornaments",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAGoTMb-AOXiPwuEY8CHZnWW",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hab6428ea11814403ba9ef4db40a1d153L.webp",
+      "imageAlt": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hab6428ea11814403ba9ef4db40a1d153L.webp",
+          "alt": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H22856ad0c3a04ff2a01d1b0d5f6585d3Y.webp",
+          "alt": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H920c9fa62dbc4617a63ddb9f70bf79213.webp",
+          "alt": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9efc5c341de24c36b0d6cf6b5399b1bcz.webp",
+          "alt": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "Material: Wood",
+        "Feature: Multifunction",
+        "Product Type: Hanger",
+        "Technique: Painted",
+        "Theme: Home Decoration",
+        "Application: Home Decoration, Valentine's Day, Mother's Day, Earth Day, Business Gift, Art & Collectible, Halloween, Holiday Decoration & Gift, Chinese New Year, Thanksgiving, Christmas, Wedding Decoration & Gift, Father's Day, Back to School, New Year, Souvenir, April Fool's Day, Easter, Graduation",
+        "Place of Origin: CN;ZHE"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Wood"
+        },
+        {
+          "name": "Feature",
+          "value": "Multifunction"
+        },
+        {
+          "name": "Product Type",
+          "value": "Hanger"
+        },
+        {
+          "name": "Technique",
+          "value": "Painted"
+        },
+        {
+          "name": "Theme",
+          "value": "Home Decoration"
+        },
+        {
+          "name": "Application",
+          "value": "Home Decoration, Valentine's Day, Mother's Day, Earth Day, Business Gift, Art & Collectible, Halloween, Holiday Decoration & Gift, Chinese New Year, Thanksgiving, Christmas, Wedding Decoration & Gift, Father's Day, Back to School, New Year, Souvenir, April Fool's Day, Easter, Graduation"
+        },
+        {
+          "name": "Place of Origin",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "2.58",
+        "regularPrice": "2.58",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "1.86",
+          "max": "2.58"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration",
+          "description": "Wholesale Wood Wall Hook The Last Supper 2D Flat Decoration Entryway Hat Bag Hanger Home Decor Craft Gift",
+          "sku": "ALI-AAGoTMb-AOXiPwuEY8CHZnWW",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hab6428ea11814403ba9ef4db40a1d153L.jpg",
+            "https://sc04.alicdn.com/kf/H22856ad0c3a04ff2a01d1b0d5f6585d3Y.jpg",
+            "https://sc04.alicdn.com/kf/H920c9fa62dbc4617a63ddb9f70bf79213.jpg",
+            "https://sc04.alicdn.com/kf/H9efc5c341de24c36b0d6cf6b5399b1bcz.jpg"
+          ],
+          "category": "Ornaments",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Wood"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Feature",
+              "value": "Multifunction"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Product Type",
+              "value": "Hanger"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Technique",
+              "value": "Painted"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Theme",
+              "value": "Home Decoration"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Application",
+              "value": "Home Decoration, Valentine's Day, Mother's Day, Earth Day, Business Gift, Art & Collectible, Halloween, Holiday Decoration & Gift, Chinese New Year, Thanksgiving, Christmas, Wedding Decoration & Gift, Father's Day, Back to School, New Year, Souvenir, April Fool's Day, Easter, Graduation"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Place of Origin",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "2.58",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "1.86",
+              "maxPrice": "2.58",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "21308a49e27a57711e00e0f541591939dd1c7829abaecbdfeae8795b590d7412",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "21308a49e27a57711e00e0f541591939dd1c7829abaecbdfeae8795b590d7412",
+            "contentHash": "21308a49e27a57711e00e0f541591939dd1c7829abaecbdfeae8795b590d7412",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:43:35.255Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602052235594",
+      "sourceId": "1602052235594",
+      "sourceFingerprint": "e10775f396f23b7609043d6859171fd7db255c334af13c051e162832cb7d6c35",
+      "locale": "en",
+      "slug": "wholesale-catholic-religious-pvc-soft-rubber-sticker-souvenir-pen-creative-writing-gift-promotional-pen",
+      "title": "Catholic Religious PVC Sticker Souvenir Pen",
+      "eyebrow": "Catholic religious PVC soft rubber sticker souvenir pen",
+      "summary": "For buyers assembling inexpensive religious gift or souvenir lines, this plastic pen carries a die-cut soft PVC rubber sticker with Catholic artwork. The pen is portable and positioned for church and religious gift use. It works as a small giveaway or add-on item rather than a premium writing instrument.",
+      "description": "A souvenir pen for Catholic religious gift assortments, this item pairs a plastic pen body with a die-cut soft PVC rubber sticker applied as the decorative element. The sticker is the printed feature; artwork specifics are set by the supplied design. The pen is described as portable, so it suits counter displays, event giveaways, and small gift pairings. It is listed for church and religious gift applications and comes from Zhejiang, China. Confirm sticker artwork, pen color, and packaging directly with us before ordering.",
+      "catholicContext": "The Catholic Catechism places medals and similar popular-piety items in the devotional life that surrounds, but does not replace, the Church's liturgy.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ornaments",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAFcTMb-AOXiPwuEY8CHZ2tT",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Habf173fa10fb4b3d8c71b97a4ec8ead10.webp",
+      "imageAlt": "Catholic Religious PVC Sticker Souvenir Pen",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Habf173fa10fb4b3d8c71b97a4ec8ead10.webp",
+          "alt": "Catholic Religious PVC Sticker Souvenir Pen"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8869e0b1fc92482c9757ec5584476b25o.webp",
+          "alt": "Catholic Religious PVC Sticker Souvenir Pen"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H88e8dfec13ec47a9beb4e0583251166dF.webp",
+          "alt": "Catholic Religious PVC Sticker Souvenir Pen"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha5cfa420228341dfb35b04dcf182c778S.webp",
+          "alt": "Catholic Religious PVC Sticker Souvenir Pen"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7f26745dd3fd4cc8865b43b4e1b90ab0R.webp",
+          "alt": "Catholic Religious PVC Sticker Souvenir Pen"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "Plastic pen body with a die-cut soft PVC rubber sticker",
+        "Sticker applied as the decorative feature, with artwork set by design",
+        "Portable format for giveaways and small gift assortments",
+        "Positioned for church and religious gift applications",
+        "Sourced from Zhejiang, China"
+      ],
+      "specifications": [
+        {
+          "name": "Product Type",
+          "value": "Pen"
+        },
+        {
+          "name": "Material",
+          "value": "Plastic"
+        },
+        {
+          "name": "Sticker Material",
+          "value": "Soft PVC rubber"
+        },
+        {
+          "name": "Printing",
+          "value": "Die cutting printing"
+        },
+        {
+          "name": "Feature",
+          "value": "Portable"
+        },
+        {
+          "name": "Application",
+          "value": "Church and Religious Gifts"
+        },
+        {
+          "name": "Place of Origin",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Church and religious gift assortments",
+        "Souvenir giveaways",
+        "Small event or retreat favors",
+        "Counter and display add-on items"
+      ],
+      "faq": [
+        {
+          "question": "What is the sticker on this pen made of?",
+          "answer": "The sticker is soft PVC rubber, applied to a plastic pen body and produced with die-cutting printing."
+        },
+        {
+          "question": "Can I choose the sticker artwork and pen color?",
+          "answer": "Artwork and pen color are not fixed in the product facts. Contact us to confirm the available designs and colorways before ordering."
+        },
+        {
+          "question": "Is this pen intended as a writing gift or a souvenir?",
+          "answer": "Both uses fit the supplied facts: it is a plastic pen with a Catholic religious sticker, listed under church and religious gifts and suitable as a souvenir or giveaway item."
+        }
+      ],
+      "pricing": {
+        "price": "0.81",
+        "regularPrice": "0.81",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.59",
+          "max": "0.81"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Catholic Religious PVC Sticker Souvenir Pen",
+          "description": "Catholic religious souvenir pen with a soft PVC rubber die-cut sticker, plastic body, and portable design, suited to church and religious gift assortments.",
+          "sku": "ALI-AAFcTMb-AOXiPwuEY8CHZ2tT",
+          "image": [
+            "https://sc04.alicdn.com/kf/Habf173fa10fb4b3d8c71b97a4ec8ead10.jpg",
+            "https://sc04.alicdn.com/kf/H8869e0b1fc92482c9757ec5584476b25o.jpg",
+            "https://sc04.alicdn.com/kf/H88e8dfec13ec47a9beb4e0583251166dF.jpg",
+            "https://sc04.alicdn.com/kf/Ha5cfa420228341dfb35b04dcf182c778S.jpg",
+            "https://sc04.alicdn.com/kf/H7f26745dd3fd4cc8865b43b4e1b90ab0R.jpg"
+          ],
+          "category": "Ornaments",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Product Type",
+              "value": "Pen"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Plastic"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Sticker Material",
+              "value": "Soft PVC rubber"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Printing",
+              "value": "Die cutting printing"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Feature",
+              "value": "Portable"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Application",
+              "value": "Church and Religious Gifts"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Place of Origin",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.81",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.59",
+              "maxPrice": "0.81",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the sticker on this pen made of?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The sticker is soft PVC rubber, applied to a plastic pen body and produced with die-cutting printing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I choose the sticker artwork and pen color?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Artwork and pen color are not fixed in the product facts. Contact us to confirm the available designs and colorways before ordering."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this pen intended as a writing gift or a souvenir?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Both uses fit the supplied facts: it is a plastic pen with a Catholic religious sticker, listed under church and religious gifts and suitable as a souvenir or giveaway item."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "d453e03779810a5b4b8e58d3b57c8144d7253c660bfb332105c332aee8ab62fc",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "d453e03779810a5b4b8e58d3b57c8144d7253c660bfb332105c332aee8ab62fc",
+            "contentHash": "d453e03779810a5b4b8e58d3b57c8144d7253c660bfb332105c332aee8ab62fc",
+            "attempts": 0,
+            "updatedAt": "2026-12-14T04:43:15.181Z",
             "model": "deepseek-v4-flash"
           }
         }
