@@ -91,11 +91,14 @@ for (const row of rows) {
       replacementByUrl.get(String(image.url)) || replacementByBasename.get(basenameOf(image.url)) || image.url;
     return { ...image, url };
   });
+  const structuredData = structuredClone(product.structuredData || {});
+  if (structuredData.product) structuredData.product.image = [...imageUrls];
   const updatedProduct = {
     ...product,
     imageUrl: gallery[0].url,
     gallery,
     variantImages,
+    structuredData,
   };
   const file = resolve(workDir, `repair-${locale}.sql`);
   writeFileSync(

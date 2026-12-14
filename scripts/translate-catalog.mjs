@@ -204,10 +204,14 @@ async function translateProduct(product, categoryGlossary, previousProduct) {
   if (previousProduct && previousState?.status === 'ready' && previousState.sourceHash === sourceHash) {
     const productSchema = previousProduct.structuredData?.product;
     const sourceOffers = product.structuredData?.product?.offers;
+    const sourceImages =
+      product.structuredData?.product?.image || (product.gallery || []).map((image) => image.url);
     const structuredData = productSchema
       ? {
           ...previousProduct.structuredData,
-          product: sourceOffers ? { ...productSchema, offers: sourceOffers } : { ...productSchema, offers: undefined },
+          product: sourceOffers
+            ? { ...productSchema, image: sourceImages, offers: sourceOffers }
+            : { ...productSchema, image: sourceImages, offers: undefined },
         }
       : previousProduct.structuredData;
     const gallery = (product.gallery || []).map((image, index) => ({

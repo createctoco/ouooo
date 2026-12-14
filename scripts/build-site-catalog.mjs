@@ -252,6 +252,10 @@ function mapProduct(product, index, existingSlugs) {
   const sourceHash = sourceContentHash(product);
   const updatedAt = product.ai.generated_at || new Date().toISOString();
   const pricing = extractPricing(product);
+  const productStructuredData = structuredData(product, faq, pricing);
+  if (imageOverride && productStructuredData.product) {
+    productStructuredData.product.image = [...imageOverride];
+  }
   return sanitizeSourceBrand({
     productId,
     sourceId: productId,
@@ -276,7 +280,7 @@ function mapProduct(product, index, existingSlugs) {
     applications: product.ai.applications || [],
     faq,
     pricing,
-    structuredData: structuredData(product, faq, pricing),
+    structuredData: productStructuredData,
     localization: {
       sourceLocale: 'en',
       sourceHash,
