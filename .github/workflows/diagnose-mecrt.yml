@@ -2,6 +2,11 @@ name: Diagnose Mecrt catalog
 
 on:
   workflow_dispatch:
+    inputs:
+      identifier:
+        description: 'Optional Mecrt source_id to inspect a single product'
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -13,6 +18,7 @@ jobs:
     env:
       MECRT_CATALOG_URL: ${{ secrets.MECRT_CATALOG_URL }}
       MECRT_CATALOG_BRIDGE_SECRET: ${{ secrets.MECRT_CATALOG_BRIDGE_SECRET }}
+      MECRT_PRODUCT_IDENTIFIER: ${{ inputs.identifier }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
