@@ -34,7 +34,7 @@ const DELETED_PRODUCT_IDS = new Set([
   'AAHuTG7BAOVioqqEY6eehhWx',
 ]);
 const IMAGE_OVERRIDES = {
-  'christian-jewelry-necklaces-rosarios-religious-jewelry-faith-gifts-fashion-simple-vintage-cross-pendant-necklace': ["https://sc04.alicdn.com/kf/H79c12be8830646a0858a415c3af90b89T.jpg","https://sc04.alicdn.com/kf/H1689f7d7d7934b58bd46f65d79f7dfe8S.jpg","https://sc04.alicdn.com/kf/Hce057e043a97408f9fb883ba0807f0aag.jpg","https://sc04.alicdn.com/kf/H0830826a7a3944ab96f23feaea89a351u.jpg"],
+  'christian-jewelry-necklaces-rosarios-religious-jewelry-faith-gifts-fashion-simple-vintage-cross-pendant-necklace': ["https://mecrt.com/wp-content/uploads/2026/06/Hfe4d63f6f8c944019c27a961237bc56fV.webp","https://mecrt.com/wp-content/uploads/2026/06/H8b62d496dc024cde8dfa44fe1b67325cN.webp","https://mecrt.com/wp-content/uploads/2026/06/He22148691aa24c99a0092dc82bd9488fL.webp","https://mecrt.com/wp-content/uploads/2026/06/H1abbab37e560444f9eedce0e54977bb6X.webp","https://mecrt.com/wp-content/uploads/2026/06/Hd54dfdb29ff340338533be177817c2adj.webp","https://mecrt.com/wp-content/uploads/2026/06/H7d280caae3064a15abe63e50455cf4fcy.webp"],
 };
 const unsuitableClaim =
   /\b(bless(?:ed|ing)?|consecrat(?:e|ed|ion)|miracul(?:ous|ously)|spiritual protection|church approv(?:al|ed))\b/i;
