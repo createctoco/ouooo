@@ -210,9 +210,21 @@ async function translateProduct(product, categoryGlossary, previousProduct) {
           product: sourceOffers ? { ...productSchema, offers: sourceOffers } : { ...productSchema, offers: undefined },
         }
       : previousProduct.structuredData;
+    const gallery = (product.gallery || []).map((image, index) => ({
+      ...image,
+      alt: previousProduct.gallery?.[index]?.alt || image.alt,
+    }));
+    const variantImages = (product.variantImages || []).map((image, index) => ({
+      ...image,
+      alt: previousProduct.variantImages?.[index]?.alt || image.alt,
+      label: previousProduct.variantImages?.[index]?.label || image.label,
+    }));
     return {
       product: {
         ...previousProduct,
+        imageUrl: product.imageUrl,
+        gallery,
+        variantImages,
         pricing: product.pricing,
         structuredData,
       },

@@ -33,6 +33,9 @@ const DELETED_PRODUCT_IDS = new Set([
   'AAHcTG7BAOVioqqEY6eepIEV',
   'AAHuTG7BAOVioqqEY6eehhWx',
 ]);
+const IMAGE_OVERRIDES = {
+  'christian-jewelry-necklaces-rosarios-religious-jewelry-faith-gifts-fashion-simple-vintage-cross-pendant-necklace': ["https://sc04.alicdn.com/kf/H79c12be8830646a0858a415c3af90b89T.jpg","https://sc04.alicdn.com/kf/H1689f7d7d7934b58bd46f65d79f7dfe8S.jpg","https://sc04.alicdn.com/kf/Hce057e043a97408f9fb883ba0807f0aag.jpg","https://sc04.alicdn.com/kf/H0830826a7a3944ab96f23feaea89a351u.jpg"],
+};
 const unsuitableClaim =
   /\b(bless(?:ed|ing)?|consecrat(?:e|ed|ion)|miracul(?:ous|ously)|spiritual protection|church approv(?:al|ed))\b/i;
 const replaceSourceBrand = (value = '') => {
@@ -231,8 +234,6 @@ function extractPricing(product) {
 }
 
 function mapProduct(product, index, existingSlugs) {
-  const gallery = imageList(product);
-  const variantImages = variantImageList(product);
   const faq = buyerFaq(product.ai.faq);
   const suffix = String(product.source_id).slice(-6).toLowerCase();
   const productId = String(product.source_id);
@@ -242,6 +243,11 @@ function mapProduct(product, index, existingSlugs) {
     (product.sku ? existingSlugs.get('sku:' + product.sku) : undefined) ||
     product.slug ||
     `${slugify(product.ai.title)}-${suffix}`;
+  const imageOverride = IMAGE_OVERRIDES[slug];
+  const gallery = imageOverride
+    ? imageOverride.map((url) => ({ url, alt: product.ai.title }))
+    : imageList(product);
+  const variantImages = imageOverride ? [] : variantImageList(product);
   const categoryOverride = CATEGORY_OVERRIDES[slug];
   const sourceHash = sourceContentHash(product);
   const updatedAt = product.ai.generated_at || new Date().toISOString();
