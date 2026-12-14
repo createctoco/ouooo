@@ -1,0 +1,27 @@
+name: Product link and image health
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Scan product pages and images
+        run: node scripts/scan-product-health.mjs
+      - name: Upload health report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: product-health-report
+          path: product-health-report.json
+          if-no-files-found: error
+          retention-days: 7
