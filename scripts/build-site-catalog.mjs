@@ -26,6 +26,9 @@ const CATEGORY_OVERRIDES = {
 // every catalog build so a source re-add cannot resurrect them, and folded
 // into sync.deletedProductIds so D1 imports delete their rows.
 const DELETED_PRODUCT_IDS = new Set([
+  '1601598046993',
+  '1601930194431',
+  '1601961528327',
   'AAHyTG7BAOVioqqEY6eonUzd',
   'AAHcTG7BAOVioqqEY6eepIEV',
   'AAHuTG7BAOVioqqEY6eehhWx',
