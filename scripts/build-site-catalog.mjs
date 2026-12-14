@@ -34,7 +34,17 @@ const DELETED_PRODUCT_IDS = new Set([
   'AAHuTG7BAOVioqqEY6eehhWx',
 ]);
 const IMAGE_OVERRIDES = {
+  'OUOOO-catholic-crucifix-11-57cm-metal-enamel-cross-jesus-christ-bitterness-religion-prayer-decoration-big-colorful-pendant-gift': ["https://mecrt.com/wp-content/uploads/2026/06/H8f6643507fc648dbbb47fd2529fa2d29v.webp","https://mecrt.com/wp-content/uploads/2026/06/H5bb1850b95164a9d8c582b9e5f0e9f6dx.webp","https://mecrt.com/wp-content/uploads/2026/06/H99c20fb1def445baa654475569d241a9A.webp","https://mecrt.com/wp-content/uploads/2026/06/H331dad45b39f4af6a3afb4800f00e34eu.webp","https://mecrt.com/wp-content/uploads/2026/06/Hac1a6e83499a4ed58f5d55fd6cff0cfcb.webp","https://mecrt.com/wp-content/uploads/2026/06/H96943d1954694cdbbe876d6e4e492b52E.webp"],
+  'cross-ring-fashion-trend-cut-half-hollow-titanium-steel-ring-mens-and-womens-stainless-steel-ring-jewelry-wholesale': ["https://mecrt.com/wp-content/uploads/2026/06/H1c908a7b968a46cc9e31f1573b481199F.webp","https://mecrt.com/wp-content/uploads/2026/06/H6707d4df0f7242b9a929212e2eff1572t.webp","https://mecrt.com/wp-content/uploads/2026/06/Hc1837e712d0542389660428becafeafej.webp","https://mecrt.com/wp-content/uploads/2026/06/Hc8e4b90ba7844590b2a1d41a32c53dd8U.webp","https://mecrt.com/wp-content/uploads/2026/06/H50b4518d818148839f684ccc8b39745ez.webp"],
+  'jesus-cross-pendant-wall-hanging-living-room-home-decor-ornament': ["https://mecrt.com/wp-content/uploads/2026/06/Hd541f1ef95b548d8926c90f57b5e606at.webp","https://mecrt.com/wp-content/uploads/2026/06/H5600d57d37a14b9fad5f3409ae45ad81F.webp","https://mecrt.com/wp-content/uploads/2026/06/Hc7ebfa394c694a3c8a6bed21677a0e3bz.webp","https://mecrt.com/wp-content/uploads/2026/06/Hc50b65e6357c46829d947b92abfe5700Y.webp","https://mecrt.com/wp-content/uploads/2026/06/H4d7ec7bdc59b49ef8b275e3f3b5e7f610.webp"],
+  'catholic-rosary-bracelet-colorful-woven-rosary-knot-bracelet-wholesale-11-knot-rope-bracelet-with-crucifix-charm': ["https://mecrt.com/wp-content/uploads/2026/09/H53934df0edc247ab9d3993c9c9fb6eceY.webp","https://mecrt.com/wp-content/uploads/2026/09/H6ec854976c1448d89f546e477ba15812m.webp","https://mecrt.com/wp-content/uploads/2026/09/Hf4f8056b85e84b0784aa3b48545f37a71.webp","https://mecrt.com/wp-content/uploads/2026/09/H60397679dadb44b386d424ce1ec8edb04.webp","https://mecrt.com/wp-content/uploads/2026/09/H214963ee150148aea041c7c92361dc70q.webp","https://mecrt.com/wp-content/uploads/2026/09/H20ea621eb68e442a90032b4b928606c9V.webp"],
   'christian-jewelry-necklaces-rosarios-religious-jewelry-faith-gifts-fashion-simple-vintage-cross-pendant-necklace': ["https://mecrt.com/wp-content/uploads/2026/06/Hfe4d63f6f8c944019c27a961237bc56fV.webp","https://mecrt.com/wp-content/uploads/2026/06/H8b62d496dc024cde8dfa44fe1b67325cN.webp","https://mecrt.com/wp-content/uploads/2026/06/He22148691aa24c99a0092dc82bd9488fL.webp","https://mecrt.com/wp-content/uploads/2026/06/H1abbab37e560444f9eedce0e54977bb6X.webp","https://mecrt.com/wp-content/uploads/2026/06/Hd54dfdb29ff340338533be177817c2adj.webp","https://mecrt.com/wp-content/uploads/2026/06/H7d280caae3064a15abe63e50455cf4fcy.webp"],
+};
+const VARIANT_IMAGE_OVERRIDES = {
+  'OUOOO-catholic-crucifix-11-57cm-metal-enamel-cross-jesus-christ-bitterness-religion-prayer-decoration-big-colorful-pendant-gift': ["https://mecrt.com/wp-content/uploads/2026/06/H45c7ce2fb96b428a89a251845aabaa46P.webp","https://mecrt.com/wp-content/uploads/2026/06/H083e33046cd54165a8458a0870410e40c.webp","https://mecrt.com/wp-content/uploads/2026/06/H64c4380ac8724782b8ded917594e4dc6R.webp","https://mecrt.com/wp-content/uploads/2026/06/Ha651873618eb44b2a6be82aec94f7f3fF.webp","https://mecrt.com/wp-content/uploads/2026/06/H2386aeffc59249ec8282b65066639a94H.webp"],
+  'cross-ring-fashion-trend-cut-half-hollow-titanium-steel-ring-mens-and-womens-stainless-steel-ring-jewelry-wholesale': ["https://mecrt.com/wp-content/uploads/2026/06/H1708f4adea394c3bb1ebd6f6e16f2042n.webp","https://mecrt.com/wp-content/uploads/2026/06/H50b4518d818148839f684ccc8b39745ez.webp"],
+  'jesus-cross-pendant-wall-hanging-living-room-home-decor-ornament': ["https://mecrt.com/wp-content/uploads/2026/06/H48257c736e96410888de39a562cea62ae.webp","https://mecrt.com/wp-content/uploads/2026/06/H85a445ae98f24d2f9bd9d659487c31bdo.webp"],
+  'catholic-rosary-bracelet-colorful-woven-rosary-knot-bracelet-wholesale-11-knot-rope-bracelet-with-crucifix-charm': ["https://mecrt.com/wp-content/uploads/2026/09/H8d59c54a13bf4ec88a80e757d778f5deu.webp","https://mecrt.com/wp-content/uploads/2026/09/Hfa655b66eb4c4d459cc3235366faf91a4.webp","https://mecrt.com/wp-content/uploads/2026/09/H25ed2160c2b548e2831bae7bf14b2742e.webp","https://mecrt.com/wp-content/uploads/2026/09/Hba745ce0beea4c38917ccf90a75bd3a3f.webp","https://mecrt.com/wp-content/uploads/2026/09/H09571a86f3b045d2b7481811f1724d18J.webp","https://mecrt.com/wp-content/uploads/2026/09/H0f6fe663d35e4409a3f14b234281d42cA.webp"],
 };
 const unsuitableClaim =
   /\b(bless(?:ed|ing)?|consecrat(?:e|ed|ion)|miracul(?:ous|ously)|spiritual protection|church approv(?:al|ed))\b/i;
@@ -247,7 +257,21 @@ function mapProduct(product, index, existingSlugs) {
   const gallery = imageOverride
     ? imageOverride.map((url) => ({ url, alt: product.ai.title }))
     : imageList(product);
-  const variantImages = imageOverride ? [] : variantImageList(product);
+  const variantOverride = VARIANT_IMAGE_OVERRIDES[slug];
+  const sourceVariantImages = variantImageList(product);
+  const variantImages = variantOverride
+    ? variantOverride.map((url, index) => {
+        const previous = sourceVariantImages[index] || {};
+        const label = previous.label || `Variant ${index + 1}`;
+        return {
+          ...previous,
+          url,
+          alt: previous.alt || `${product.ai.title} - ${label}`,
+          label,
+          sku: previous.sku || '',
+        };
+      })
+    : sourceVariantImages;
   const categoryOverride = CATEGORY_OVERRIDES[slug];
   const sourceHash = sourceContentHash(product);
   const updatedAt = product.ai.generated_at || new Date().toISOString();

@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const npx = process.platform === 'win32' ? 'npx.cmd' : 'npx';
+const productId = String(process.env.OUOOO_PRODUCT_ID || '').trim();
 const productSlug = String(process.env.OUOOO_PRODUCT_SLUG || '').trim();
 const imageUrls = [
   ...new Set(
@@ -14,11 +15,19 @@ const imageUrls = [
       .filter(Boolean)
   ),
 ];
+const variantImageUrls = [
+  ...new Set(
+    String(process.env.OUOOO_PRODUCT_VARIANT_IMAGE_URLS || '')
+      .split(/[\n,]+/)
+      .map((value) => value.trim())
+      .filter(Boolean)
+  ),
+];
 const workDir = resolve(root, '.d1/image-repair');
 const quote = (value) => `'${String(value ?? '').replaceAll("'", "''")}'`;
 
-if (!productSlug || !imageUrls.length) {
-  throw new Error('OUOOO_PRODUCT_SLUG and OUOOO_PRODUCT_IMAGE_URLS are required.');
+if ((!productId && !productSlug) || !imageUrls.length) {
+  throw new Error('Provide OUOOO_PRODUCT_ID or OUOOO_PRODUCT_SLUG, plus OUOOO_PRODUCT_IMAGE_URLS.');
 }
 
 function run(args, { inherit = false } = {}) {
@@ -54,18 +63,9 @@ function query(sql) {
   return JSON.parse(output.slice(start, end + 1))?.[0]?.results || [];
 }
 
-function basenameOf(url) {
-  try {
-    return decodeURIComponent(new URL(url).pathname.split('/').pop() || '');
-  } catch {
-    return '';
-  }
-}
-
-const rows = query(
-  `SELECT locale, product_id, content_json FROM products WHERE slug=${quote(productSlug)} ORDER BY locale;`
-);
-if (!rows.length) throw new Error(`No product found for slug: ${productSlug}`);
+const selector = productId ? `product_id=${quote(productId)}` : `slug=${quote(productSlug)}`;
+const rows = query(`SELECT locale, product_id, content_json FROM products WHERE ${selector} ORDER BY locale;`);
+if (!rows.length) throw new Error(`No product found for ${selector}`);
 
 mkdirSync(workDir, { recursive: true });
 const productIds = new Set();
@@ -80,17 +80,20 @@ for (const row of rows) {
     url,
     alt: oldGallery[index]?.alt || product.imageAlt || product.title || '',
   }));
-  const replacementByBasename = new Map(
-    oldGallery.map((image, index) => [basenameOf(image.url), imageUrls[index]]).filter(([key]) => key)
-  );
-  const replacementByUrl = new Map(
-    oldGallery.map((image, index) => [String(image.url), imageUrls[index]]).filter(([key]) => key)
-  );
-  const variantImages = (product.variantImages || []).map((image) => {
-    const url =
-      replacementByUrl.get(String(image.url)) || replacementByBasename.get(basenameOf(image.url)) || image.url;
-    return { ...image, url };
-  });
+  const oldVariants = Array.isArray(product.variantImages) ? product.variantImages : [];
+  const variantImages = variantImageUrls.length
+    ? variantImageUrls.map((url, index) => {
+        const previous = oldVariants[index] || {};
+        const label = previous.label || `Variant ${index + 1}`;
+        return {
+          ...previous,
+          url,
+          alt: previous.alt || `${product.title || product.imageAlt || ''} - ${label}`.trim(),
+          label,
+          sku: previous.sku || '',
+        };
+      })
+    : oldVariants;
   const structuredData = structuredClone(product.structuredData || {});
   if (structuredData.product) structuredData.product.image = [...imageUrls];
   const updatedProduct = {
@@ -114,12 +117,19 @@ for (const row of rows) {
 
 const verification = query(
   `SELECT locale, json_extract(content_json, '$.imageUrl') AS image_url,
-          json_array_length(content_json, '$.gallery') AS gallery_count
-   FROM products WHERE slug=${quote(productSlug)} ORDER BY locale;`
+          json_array_length(content_json, '$.gallery') AS gallery_count,
+          json_array_length(content_json, '$.variantImages') AS variant_count
+   FROM products WHERE ${selector} ORDER BY locale;`
 );
 for (const row of verification) {
-  if (String(row.image_url) !== imageUrls[0] || Number(row.gallery_count) !== imageUrls.length) {
-    throw new Error(`Verification failed for ${row.locale}: image=${row.image_url}, gallery=${row.gallery_count}`);
+  if (
+    String(row.image_url) !== imageUrls[0] ||
+    Number(row.gallery_count) !== imageUrls.length ||
+    (variantImageUrls.length && Number(row.variant_count) !== variantImageUrls.length)
+  ) {
+    throw new Error(
+      `Verification failed for ${row.locale}: image=${row.image_url}, gallery=${row.gallery_count}, variants=${row.variant_count}`
+    );
   }
 }
 process.stdout.write(
