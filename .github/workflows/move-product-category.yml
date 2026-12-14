@@ -4,8 +4,12 @@ on:
   workflow_dispatch:
     inputs:
       product_id:
-        description: 'OUOOO product ID'
-        required: true
+        description: 'OUOOO product ID (optional if product_slug is provided)'
+        required: false
+        type: string
+      product_slug:
+        description: 'OUOOO product slug (optional if product_id is provided)'
+        required: false
         type: string
       target_category_slug:
         description: 'Target category slug'
@@ -27,6 +31,7 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       OUOOO_PRODUCT_ID: ${{ inputs.product_id }}
+      OUOOO_PRODUCT_SLUG: ${{ inputs.product_slug }}
       OUOOO_TARGET_CATEGORY_SLUG: ${{ inputs.target_category_slug }}
       OUOOO_TARGET_CATEGORY_ID: ${{ inputs.target_category_id }}
     steps:

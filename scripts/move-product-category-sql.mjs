@@ -5,14 +5,17 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const npx = process.platform === 'win32' ? 'npx.cmd' : 'npx';
-const productId = String(process.env.OUOOO_PRODUCT_ID || '').trim();
+let productId = String(process.env.OUOOO_PRODUCT_ID || '').trim();
+const productSlug = String(process.env.OUOOO_PRODUCT_SLUG || '').trim();
 const targetSlug = String(process.env.OUOOO_TARGET_CATEGORY_SLUG || '').trim();
 const targetId = String(process.env.OUOOO_TARGET_CATEGORY_ID || '').trim();
 const workDir = resolve(root, '.d1/category-move');
 const quote = (value) => `'${String(value ?? '').replaceAll("'", "''")}'`;
 
-if (!productId || !targetSlug || !targetId) {
-  throw new Error('OUOOO_PRODUCT_ID, OUOOO_TARGET_CATEGORY_SLUG and OUOOO_TARGET_CATEGORY_ID are required.');
+if ((!productId && !productSlug) || !targetSlug || !targetId) {
+  throw new Error(
+    'Provide OUOOO_PRODUCT_ID or OUOOO_PRODUCT_SLUG, plus OUOOO_TARGET_CATEGORY_SLUG and OUOOO_TARGET_CATEGORY_ID.'
+  );
 }
 
 function run(args, { inherit = false } = {}) {
@@ -127,6 +130,14 @@ const indexPayloadOf = (products) => {
 };
 
 mkdirSync(workDir, { recursive: true });
+if (!productId) {
+  const matches = query(
+    `SELECT product_id FROM products WHERE slug=${quote(productSlug)} ORDER BY locale='en' DESC LIMIT 1;`
+  );
+  productId = String(matches[0]?.product_id || '').trim();
+  if (!productId) throw new Error(`No product found for slug: ${productSlug}`);
+  process.stdout.write(`Resolved ${productSlug} to product ID ${productId}.\n`);
+}
 const categoryNames = new Map(
   query(
     `SELECT locale, MIN(category_name) AS name FROM product_categories WHERE category_slug=${quote(
