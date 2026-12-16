@@ -1,25 +1,18 @@
 {
   "schema_version": "1.0",
-  "synchronized_at": "2026-12-15T11:03:17.803Z",
-  "sync_cursor": "2026-12-14T04:42:28.876Z",
+  "synchronized_at": "2026-12-16T06:51:07.099Z",
+  "sync_cursor": "2026-12-16T06:50:27.657Z",
   "sync_mode": "incremental",
   "modified_after": null,
-  "changed_products": 6,
-  "deleted_products": 4,
-  "changed_source_ids": [
-    "1602053523882",
-    "1602053617197",
-    "1601276968687",
-    "1602053576672",
-    "1602053590678",
-    "1602052214751"
-  ],
-  "deleted_source_ids": ["1601598046993", "1601930194431", "1601961528327", "1602052121812"],
-  "source_total": 1136,
-  "total": 1136,
+  "changed_products": 1,
+  "deleted_products": 0,
+  "changed_source_ids": ["1602054965533"],
+  "deleted_source_ids": [],
+  "source_total": 1137,
+  "total": 1137,
   "queue": {
     "batchSize": 10,
-    "processedThisRun": 6,
+    "processedThisRun": 1,
     "remaining": 0
   },
   "products": [
@@ -359376,6 +359369,219 @@
           "image": {
             "url": "https://mecrt.com/wp-content/uploads/2026/12/H07ec3f73864c4a49886198b71877b4df8.webp",
             "source_url": "https://sc04.alicdn.com/kf/H07ec3f73864c4a49886198b71877b4df8.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "wp_id": 19752,
+      "source_id": "1602054965533",
+      "source_plain_id": "1602054965533",
+      "sku": "ALI-AAGKTMb-AOXiPwuEY8CHTIME",
+      "slug": "wholesale-stainless-steel-cross-pendant-rhinestone-inlay-vintage-gold-color-diy-necklace-charm-jewelry-accessories",
+      "title": "Wholesale Stainless Steel Cross Pendant Rhinestone Inlay Vintage Gold Color DIY Necklace Charm Jewelry Accessories",
+      "status": "publish",
+      "product_type": "variable",
+      "url": "https://mecrt.com/product/wholesale-stainless-steel-cross-pendant-rhinestone-inlay-vintage-gold-color-diy-necklace-charm-jewelry-accessories/",
+      "modified_at": "2026-12-15T18:16:43+00:00",
+      "source_modified_at": "2026-12-16 00:52:04",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Accessories",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Variant",
+          "slug": "pa_variant",
+          "values": ["Gold hollow frame diamond cross pendant", "Gold retro full diamond cross pendant"],
+          "variation": true,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "",
+        "price": "1.66",
+        "tiers": [
+          {
+            "start_quantity": "100",
+            "price": "1.66",
+            "source_sku_id": "110153593813"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "1.38",
+            "source_sku_id": "110153593813"
+          },
+          {
+            "start_quantity": "12000",
+            "price": "1.20",
+            "source_sku_id": "110153593813"
+          },
+          {
+            "start_quantity": "100",
+            "price": "1.66",
+            "source_sku_id": "110153593812"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "1.38",
+            "source_sku_id": "110153593812"
+          },
+          {
+            "start_quantity": "12000",
+            "price": "1.20",
+            "source_sku_id": "110153593812"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19757,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hbb850320ce9d49edb449dd398a484641o.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hbb850320ce9d49edb449dd398a484641o.jpg",
+          "alt": "",
+          "width": 1394,
+          "height": 1394
+        },
+        {
+          "id": 19758,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1703543e18754fd4a91d96bbcd927e13t.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H1703543e18754fd4a91d96bbcd927e13t.jpg",
+          "alt": "",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "id": 19759,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9180bea533b7477fbdbb4a6b750bd3eb8.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H9180bea533b7477fbdbb4a6b750bd3eb8.jpg",
+          "alt": "",
+          "width": 1448,
+          "height": 1448
+        },
+        {
+          "id": 19760,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H06379acfb6e44101b26fae9cf60e6458j.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H06379acfb6e44101b26fae9cf60e6458j.jpg",
+          "alt": "",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "id": 19761,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hfe5e850f85b64101870ca2cb0e8096adG.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hfe5e850f85b64101870ca2cb0e8096adG.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19762,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5ed9919222f44c589ce8c255eb39e776f.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H5ed9919222f44c589ce8c255eb39e776f.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Wholesale-Stainless-Steel-Cross-Pendant-Rhinestone_1602054965533.html",
+        "group_id": "941222969",
+        "category_id": "201642003",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/Hbb850320ce9d49edb449dd398a484641o.jpg",
+          "https://sc04.alicdn.com/kf/H1703543e18754fd4a91d96bbcd927e13t.jpg",
+          "https://sc04.alicdn.com/kf/H9180bea533b7477fbdbb4a6b750bd3eb8.jpg",
+          "https://sc04.alicdn.com/kf/H06379acfb6e44101b26fae9cf60e6458j.jpg",
+          "https://sc04.alicdn.com/kf/Hfe5e850f85b64101870ca2cb0e8096adG.jpg",
+          "https://sc04.alicdn.com/kf/H5ed9919222f44c589ce8c255eb39e776f.jpg"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/H034f1366f3244daa9c73229244551afbV.jpg",
+          "https://sc04.alicdn.com/kf/H619fd413bd894afabef6e9f2d2e76548D.jpg",
+          "https://sc04.alicdn.com/kf/Hf5ce3672f2574c20a819365bf78efc15q.jpg",
+          "https://sc04.alicdn.com/kf/Hf6dfa72f7abf49138450d1cb4b7e52ecX.jpg",
+          "https://sc04.alicdn.com/kf/Hfee6dd85633a40ed9b8a816f1b6d6329g.jpg",
+          "https://sc04.alicdn.com/kf/H98399fb2a77a4cc8b9084bd2578037d6U.jpg"
+        ]
+      },
+      "variations": [
+        {
+          "wp_id": 19755,
+          "sku": "ALI-AAGKTMb-AOXiPwuEY8CHTIME-V--2",
+          "source_sku_id": "110153593813",
+          "source_variant_value_id": "-2",
+          "attributes": {
+            "pa_variant": "gold-hollow-frame-diamond-cross-pendant"
+          },
+          "regular_price": "1.66",
+          "price": "1.66",
+          "price_tiers": [
+            {
+              "start_quantity": "100",
+              "price": "1.66",
+              "source_sku_id": "110153593813"
+            },
+            {
+              "start_quantity": "1200",
+              "price": "1.38",
+              "source_sku_id": "110153593813"
+            },
+            {
+              "start_quantity": "12000",
+              "price": "1.20",
+              "source_sku_id": "110153593813"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/H619fd413bd894afabef6e9f2d2e76548D.webp",
+            "source_url": "https://sc04.alicdn.com/kf/H619fd413bd894afabef6e9f2d2e76548D.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "wp_id": 19756,
+          "sku": "ALI-AAGKTMb-AOXiPwuEY8CHTIME-V--1",
+          "source_sku_id": "110153593812",
+          "source_variant_value_id": "-1",
+          "attributes": {
+            "pa_variant": "gold-retro-full-diamond-cross-pendant"
+          },
+          "regular_price": "1.66",
+          "price": "1.66",
+          "price_tiers": [
+            {
+              "start_quantity": "100",
+              "price": "1.66",
+              "source_sku_id": "110153593812"
+            },
+            {
+              "start_quantity": "1200",
+              "price": "1.38",
+              "source_sku_id": "110153593812"
+            },
+            {
+              "start_quantity": "12000",
+              "price": "1.20",
+              "source_sku_id": "110153593812"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/H034f1366f3244daa9c73229244551afbV.webp",
+            "source_url": "https://sc04.alicdn.com/kf/H034f1366f3244daa9c73229244551afbV.jpg",
             "alt": ""
           }
         }
