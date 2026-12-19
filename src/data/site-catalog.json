@@ -1,12 +1,17 @@
 {
   "schemaVersion": 3,
   "locale": "en",
-  "generatedAt": "2026-12-18T18:29:48.111Z",
+  "generatedAt": "2026-12-19T17:58:39.639Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-16T06:50:27.657Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602059329919",
+      "1602059392456",
+      "1602059398489",
+      "1602059473054"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -17,7 +22,7 @@
     ]
   },
   "enrichmentSummary": {
-    "generated": 0,
+    "generated": 4,
     "reused": 1137,
     "source_fallback": 0
   },
@@ -259178,6 +259183,936 @@
             "contentHash": "71b71997c39c94925e4319d274719608d99dc01f9e9a52a02b65459cfc358458",
             "attempts": 0,
             "updatedAt": "2026-12-16T06:50:37.712Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059392456",
+      "sourceId": "1602059392456",
+      "sourceFingerprint": "119b82f3af61831b71f0dbfc9128768cd1ad71007ad1470e6b8ac81c41d48f84",
+      "locale": "en",
+      "slug": "wholesale-gold-color-rhinestone-cross-pendant-necklace-clavicle-chain-fashion-jewelry-gift-box-packaging-women-accessories",
+      "title": "Gold-Tone Rhinestone Cross Pendant Necklace",
+      "eyebrow": "Gold-tone alloy cross pendant necklace with rhinestones on a beaded clavicle chain, presented in a gift box",
+      "summary": "An alloy cross pendant set with crystal rhinestones on an 18-inch beaded chain. The gold-tone finish gives the pendant a bright, jewelry-like look for religious fashion accessory assortments. Each necklace is supplied with gift box packaging, ready for retail display or gift presentation.",
+      "description": "The cross pendant is cast in gold-tone alloy and set with crystal rhinestones for a light-catching finish. It hangs from an 18-inch beaded chain in a clavicle style that sits close to the neckline.\n\nBecause the necklace combines a recognizable religious motif with fashion jewelry styling, it suits boutiques and gift shops serving customers who want an accessible cross accessory. The included gift box allows retailers to display the necklace as a ready-to-give item, and the consistent construction simplifies assortment planning across religious jewelry sections.",
+      "catholicContext": "A cross pendant is a form of religious jewelry; the Catholic Catechism lists medals and the Rosary among popular devotions that surround sacramental life.",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Catholic Rosaries",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAGsTMb-AOXiPwuEY8CEiB_R",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H3b0a00ef4c4d477395340de23f366dce4.webp",
+      "imageAlt": "Gold-Tone Rhinestone Cross Pendant Necklace",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3b0a00ef4c4d477395340de23f366dce4.webp",
+          "alt": "Gold-Tone Rhinestone Cross Pendant Necklace"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H168dbbffe7ff4b8f84800985cacd8eaea.webp",
+          "alt": "Gold-Tone Rhinestone Cross Pendant Necklace"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1e4f0898716645308bff358019b7959fN.webp",
+          "alt": "Gold-Tone Rhinestone Cross Pendant Necklace"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcc090c9e0b0741538e011b40124f66aeH.webp",
+          "alt": "Gold-Tone Rhinestone Cross Pendant Necklace"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H07c99de31ab6435b910ee491d097d734K.webp",
+          "alt": "Gold-Tone Rhinestone Cross Pendant Necklace"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "Cross pendant made from gold-tone alloy",
+        "Accented with crystal rhinestones",
+        "18-inch beaded clavicle chain",
+        "Pendant necklace style with religious motif",
+        "Supplied with gift box packaging",
+        "Designed as women's fashion jewelry"
+      ],
+      "specifications": [
+        {
+          "name": "Main Material",
+          "value": "Alloy"
+        },
+        {
+          "name": "Main Stone",
+          "value": "Crystal, Rhinestone"
+        },
+        {
+          "name": "Necklace Type",
+          "value": "Pendant Necklace"
+        },
+        {
+          "name": "Chain Type",
+          "value": "Beads"
+        },
+        {
+          "name": "Length",
+          "value": "18 inches"
+        },
+        {
+          "name": "Style",
+          "value": "Religious"
+        },
+        {
+          "name": "Brand",
+          "value": "OUOOO"
+        },
+        {
+          "name": "Place of Origin",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Religious jewelry gift assortments",
+        "Boutique cross necklace displays",
+        "Fashion jewelry retail",
+        "Gift box presentation"
+      ],
+      "faq": [
+        {
+          "question": "What is the necklace made of?",
+          "answer": "The necklace has a gold-tone alloy pendant set with crystal rhinestones and a beaded chain."
+        },
+        {
+          "question": "How long is the chain?",
+          "answer": "The chain measures 18 inches, placing it in a clavicle or collarbone style."
+        },
+        {
+          "question": "Does it come in a gift box?",
+          "answer": "Yes, the necklace is supplied with gift box packaging, which supports retail display or gift presentation."
+        }
+      ],
+      "pricing": {
+        "price": "0.71",
+        "regularPrice": "0.71",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.51",
+          "max": "0.71"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Gold-Tone Rhinestone Cross Pendant Necklace",
+          "description": "Gold-tone alloy cross pendant necklace with clear crystal rhinestones on an 18-inch beaded clavicle chain. Wholesale fashion jewelry with gift box packaging.",
+          "sku": "ALI-AAGsTMb-AOXiPwuEY8CEiB_R",
+          "image": [
+            "https://sc04.alicdn.com/kf/H3b0a00ef4c4d477395340de23f366dce4.jpg",
+            "https://sc04.alicdn.com/kf/H168dbbffe7ff4b8f84800985cacd8eaea.jpg",
+            "https://sc04.alicdn.com/kf/H1e4f0898716645308bff358019b7959fN.jpg",
+            "https://sc04.alicdn.com/kf/Hcc090c9e0b0741538e011b40124f66aeH.jpg",
+            "https://sc04.alicdn.com/kf/H07c99de31ab6435b910ee491d097d734K.jpg"
+          ],
+          "category": "Catholic Rosaries",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Main Material",
+              "value": "Alloy"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Main Stone",
+              "value": "Crystal, Rhinestone"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Necklace Type",
+              "value": "Pendant Necklace"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Chain Type",
+              "value": "Beads"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Length",
+              "value": "18 inches"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religious"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Brand",
+              "value": "OUOOO"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Place of Origin",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.71",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.51",
+              "maxPrice": "0.71",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the necklace made of?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The necklace has a gold-tone alloy pendant set with crystal rhinestones and a beaded chain."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long is the chain?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The chain measures 18 inches, placing it in a clavicle or collarbone style."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it come in a gift box?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, the necklace is supplied with gift box packaging, which supports retail display or gift presentation."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+            "contentHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:35.251Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059329919",
+      "sourceId": "1602059329919",
+      "sourceFingerprint": "5af6dfd5c953363cc7bf7ad63316b60fe7c9ce29a1ebaceae5ac30a833a17dc2",
+      "locale": "en",
+      "slug": "wholesale-colorful-enamel-cross-beaded-rosary-necklace-handmade-woven-vintage-fashion-jewelry-accessories",
+      "title": "Enamel Cross Beaded Rosary Necklace",
+      "eyebrow": "Enamel Cross Beaded Rosary Necklace",
+      "summary": "A 22-inch beaded rosary necklace in zinc alloy with a colorful enamel cross. The handmade woven construction gives each piece a distinct, vintage-inspired look. Suitable for wholesale Catholic jewelry assortments and devotional retail.",
+      "description": "This beaded rosary necklace measures 22 inches and is made from zinc alloy with a colorful enamel cross. The beads are woven by hand, producing a flexible strand with a vintage fashion character. There are no stones set into the piece.\n\nThe necklace is designed for religious jewelry displays and devotional gift assortments. Its enamel cross and beaded chain make it easy to merchandise alongside other rosary styles. Each piece is handmade, so slight variations in the weave are normal.",
+      "catholicContext": "The Rosary is a Catholic prayer centered on contemplation of events in the lives of Jesus Christ and the Virgin Mary.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Catholic Rosaries",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAFQTMb-AOXiPwuEY8CEiytm",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H008b77bb508f45beb38a3031962dca04e.webp",
+      "imageAlt": "Enamel Cross Beaded Rosary Necklace",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H008b77bb508f45beb38a3031962dca04e.webp",
+          "alt": "Enamel Cross Beaded Rosary Necklace"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7efc56eeede845b6b6fed0e4d672f552q.webp",
+          "alt": "Enamel Cross Beaded Rosary Necklace"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb475e8e289144af9b7754fd403d1023aV.webp",
+          "alt": "Enamel Cross Beaded Rosary Necklace"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H453af3b468d042cc91632cdfe815fdc8T.webp",
+          "alt": "Enamel Cross Beaded Rosary Necklace"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd138c16f342d4fa286cea559840b8640C.webp",
+          "alt": "Enamel Cross Beaded Rosary Necklace"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "22-inch beaded necklace length",
+        "Zinc alloy metal construction",
+        "Colorful enamel cross accent",
+        "Handmade woven bead chain",
+        "No stones set into the design"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Zinc alloy"
+        },
+        {
+          "name": "Main stone",
+          "value": "None"
+        },
+        {
+          "name": "Necklace type",
+          "value": "Beaded necklace"
+        },
+        {
+          "name": "Chain type",
+          "value": "Beads"
+        },
+        {
+          "name": "Length",
+          "value": "22 inches"
+        },
+        {
+          "name": "Style",
+          "value": "Religious"
+        },
+        {
+          "name": "Place of origin",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "Brand",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [
+        "Catholic gift shop rosary assortments",
+        "Devotional jewelry retail displays",
+        "Religious jewelry wholesale orders",
+        "Vintage fashion accessory merchandising"
+      ],
+      "faq": [
+        {
+          "question": "What is the necklace length?",
+          "answer": "The necklace is 22 inches long."
+        },
+        {
+          "question": "What materials are used?",
+          "answer": "The necklace is made from zinc alloy with a colorful enamel cross. No stones are set into the piece."
+        },
+        {
+          "question": "Is the beadwork handmade?",
+          "answer": "Yes, the bead chain is handmade woven, so slight variations in the weave can occur between pieces."
+        }
+      ],
+      "pricing": {
+        "price": "5.24",
+        "regularPrice": "5.24",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.79",
+          "max": "5.24"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Enamel Cross Beaded Rosary Necklace",
+          "description": "Zinc alloy beaded rosary necklace with a colorful enamel cross, 22 inches long. Handmade woven construction. Wholesale Catholic jewelry from OUOOO.",
+          "sku": "ALI-AAFQTMb-AOXiPwuEY8CEiytm",
+          "image": [
+            "https://sc04.alicdn.com/kf/H008b77bb508f45beb38a3031962dca04e.png",
+            "https://sc04.alicdn.com/kf/H7efc56eeede845b6b6fed0e4d672f552q.jpg",
+            "https://sc04.alicdn.com/kf/Hb475e8e289144af9b7754fd403d1023aV.jpg",
+            "https://sc04.alicdn.com/kf/H453af3b468d042cc91632cdfe815fdc8T.jpg",
+            "https://sc04.alicdn.com/kf/Hd138c16f342d4fa286cea559840b8640C.jpg"
+          ],
+          "category": "Catholic Rosaries",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Zinc alloy"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Main stone",
+              "value": "None"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Necklace type",
+              "value": "Beaded necklace"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Chain type",
+              "value": "Beads"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Length",
+              "value": "22 inches"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religious"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Place of origin",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Brand",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "5.24",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.79",
+              "maxPrice": "5.24",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the necklace length?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The necklace is 22 inches long."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What materials are used?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The necklace is made from zinc alloy with a colorful enamel cross. No stones are set into the piece."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the beadwork handmade?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, the bead chain is handmade woven, so slight variations in the weave can occur between pieces."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+            "contentHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:38.972Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059398489",
+      "sourceId": "1602059398489",
+      "sourceFingerprint": "fb925602537ad522a6bdc8cec7176dfd918f7afd38857fcac4aa7f1803241d0f",
+      "locale": "en",
+      "slug": "wholesale-zinc-alloy-three-way-bent-tube-connector-charm-bracelet-pendant-diy-jewelry-making-accessories",
+      "title": "Zinc Alloy Three-Way Bent Tube Connector Charms",
+      "eyebrow": "zinc alloy three-way bent tube connector charm for DIY jewelry",
+      "summary": "A zinc alloy three-way bent tube connector for DIY jewelry making. The connector joins strands or charms at a bent tube junction and is offered in two gold and three silver variants, giving wholesale buyers five options for bracelet and pendant projects.",
+      "description": "This three-way bent tube connector is a zinc alloy jewelry-making component supplied in a single compact variant. It functions as a junction charm where up to three elements can meet, making it useful when assembling multi-strand bracelets or pendant groupings.\n\nThe connector is available in five variants: Gold-1, Gold-2, Silver-1, Silver-2, and Silver-3. Because the differences among these variants are not specified, buyers can compare finish options by variant code rather than by assumed plating, size, or shape.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accessories",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H48014b4fac9b45118d328fe1f10452dek.webp",
+      "imageAlt": "Zinc Alloy Three-Way Bent Tube Connector Charms",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H48014b4fac9b45118d328fe1f10452dek.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hdd8ac5e02f1845b29cffb6109cb1cd75x.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H13524560383541ae94287cc130fa5d6bP.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd69c91aa81424000b2efe7558839b81eW.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H47fb86f040c4417e9fa9d3988bfbfea23.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H67aeb0ee49ff4d8d9514530511ae4592A.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4d2f8608d93a4b5982b043719b78423eJ.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms - silver-3",
+          "label": "silver-3",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3f00260c34904bfbb8fafb5419cc82d77.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms - silver-2",
+          "label": "silver-2",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1a3f27771cc84ff4b87bccfcf4cde115c.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms - silver-1",
+          "label": "silver-1",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1631aa00490648d898158df0b64bb200Z.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms - gold-2",
+          "label": "gold-2",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5831b57d1ed24982a64735f0cdbdc5deT.webp",
+          "alt": "Zinc Alloy Three-Way Bent Tube Connector Charms - gold-1",
+          "label": "gold-1",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--1"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "Zinc alloy construction",
+        "Three-way bent tube connector format",
+        "Junction-style component for DIY jewelry assembly",
+        "Five variants available: Gold-1, Gold-2, Silver-1, Silver-2, and Silver-3",
+        "Suitable for wholesale jewelry-making supply"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Zinc alloy"
+        },
+        {
+          "name": "Component type",
+          "value": "Three-way bent tube connector charm"
+        },
+        {
+          "name": "Intended use",
+          "value": "DIY jewelry making"
+        },
+        {
+          "name": "Available variants",
+          "value": "Gold-1, Gold-2, Silver-1, Silver-2, Silver-3"
+        }
+      ],
+      "applications": [
+        "Bracelet making",
+        "Pendant assembly",
+        "DIY jewelry-making projects",
+        "Multi-element charm connections"
+      ],
+      "faq": [
+        {
+          "question": "What is this connector made of?",
+          "answer": "This three-way bent tube connector charm is made of zinc alloy."
+        },
+        {
+          "question": "Which variants are available?",
+          "answer": "The connector is offered in five variants: Gold-1, Gold-2, Silver-1, Silver-2, and Silver-3."
+        },
+        {
+          "question": "What jewelry-making use is this connector intended for?",
+          "answer": "It is designed as a DIY jewelry-making accessory for connecting elements in bracelet and pendant projects."
+        }
+      ],
+      "pricing": {
+        "price": "0.05",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.02",
+          "max": "0.05"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Zinc Alloy Three-Way Bent Tube Connector Charms",
+          "description": "Zinc alloy three-way bent tube connector charms for DIY bracelet and pendant jewelry making, offered in five gold and silver variants for wholesale buyers.",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA",
+          "image": [
+            "https://sc04.alicdn.com/kf/H48014b4fac9b45118d328fe1f10452dek.jpg",
+            "https://sc04.alicdn.com/kf/Hdd8ac5e02f1845b29cffb6109cb1cd75x.jpg",
+            "https://sc04.alicdn.com/kf/H13524560383541ae94287cc130fa5d6bP.jpg",
+            "https://sc04.alicdn.com/kf/Hd69c91aa81424000b2efe7558839b81eW.jpg",
+            "https://sc04.alicdn.com/kf/H47fb86f040c4417e9fa9d3988bfbfea23.jpg",
+            "https://sc04.alicdn.com/kf/H67aeb0ee49ff4d8d9514530511ae4592A.jpg"
+          ],
+          "category": "Accessories",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Zinc alloy"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Component type",
+              "value": "Three-way bent tube connector charm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Intended use",
+              "value": "DIY jewelry making"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Available variants",
+              "value": "Gold-1, Gold-2, Silver-1, Silver-2, Silver-3"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.05",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.02",
+              "maxPrice": "0.05",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is this connector made of?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "This three-way bent tube connector charm is made of zinc alloy."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which variants are available?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The connector is offered in five variants: Gold-1, Gold-2, Silver-1, Silver-2, and Silver-3."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What jewelry-making use is this connector intended for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is designed as a DIY jewelry-making accessory for connecting elements in bracelet and pendant projects."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+            "contentHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:38.678Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059473054",
+      "sourceId": "1602059473054",
+      "sourceFingerprint": "22739eb4ebd9e05275d787210f0406c83f04970bcd571b7b32ff01f29abaa112",
+      "locale": "en",
+      "slug": "wholesale-silicone-catholic-religious-keychain-charm-christian-gift-key-ring-bag-keychain-holiday-souvenir-accessories",
+      "title": "Silicone Catholic Religious Keychain Charms, 4 Colorways",
+      "eyebrow": "Silicone Catholic religious keychain charm",
+      "summary": "Silicone Catholic religious keychains in four colorful variants, each built to clip onto key rings or bag zippers. A compact charm format suited to souvenir displays, gift assortments, and mixed-color retail packs for Christian shops and event stalls.",
+      "description": "These silicone Catholic religious keychains give buyers a small, colorful charm format that works well in impulse displays and mixed-color gift assortments. Each piece attaches to a key ring or bag zipper, so the charm can travel on keys, backpacks, or tote handles.\n\nFour variants are offered: colorful-1, colorful-2, colorful-3, and colorful-4. Buyers can order a single colorway for a focused theme or mix all four to build a varied presentation. The silicone construction keeps the charm lightweight for dangling use.\n\nCharm designs suit Christian gift shelves, souvenir counters, and church event supply tables. Confirm the design for each variant number before ordering.",
+      "catholicContext": "Catholic popular piety includes devotional articles such as medals and charms that accompany everyday faith, though an unblessed retail article is not a sacramental and carries no promised spiritual effect.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "83",
+          "name": "Keychains",
+          "slug": "keychains"
+        }
+      ],
+      "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H925d416cdf484abda881dd6ac9b9f2a7B.webp",
+      "imageAlt": "Silicone Catholic Religious Keychain Charms, 4 Colorways",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H925d416cdf484abda881dd6ac9b9f2a7B.webp",
+          "alt": "Silicone Catholic Religious Keychain Charms, 4 Colorways"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H60d3e38b60584ef59559b9add91add20d.webp",
+          "alt": "Silicone Catholic Religious Keychain Charms, 4 Colorways"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd3103b3e408b43a0a7b8ff7e7993a4e1E.webp",
+          "alt": "Silicone Catholic Religious Keychain Charms, 4 Colorways"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a48d50d835f4b198965e5c0f27a7ef1B.webp",
+          "alt": "Silicone Catholic Religious Keychain Charms, 4 Colorways"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc2f7a807c2404dafb4b85805f69b6708A.webp",
+          "alt": "Silicone Catholic Religious Keychain Charms, 4 Colorways"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd8912cc86cba432e8ba2aa716d943af6C.webp",
+          "alt": "Silicone Catholic Religious Keychain Charms, 4 Colorways - colorful-1",
+          "label": "colorful-1",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8f93a6b135774bb48651bf97bada0bb02.webp",
+          "alt": "Silicone Catholic Religious Keychain Charms, 4 Colorways - colorful-4",
+          "label": "colorful-4",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H434b41c2f764423fa8f959e8a73d9b712.webp",
+          "alt": "Silicone Catholic Religious Keychain Charms, 4 Colorways - colorful-3",
+          "label": "colorful-3",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H16006d5aba794afeaeb5e80b8107a1d6y.webp",
+          "alt": "Silicone Catholic Religious Keychain Charms, 4 Colorways - colorful-2",
+          "label": "colorful-2",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--2"
+        }
+      ],
+      "accent": "#8b6b4a",
+      "features": [
+        "Silicone charm construction",
+        "Fits key rings and bag zippers",
+        "Four colorful variants: colorful-1, colorful-2, colorful-3, and colorful-4",
+        "Catholic religious charm motif as stated in the product listing",
+        "Compact dangling format for key and bag use",
+        "Lightweight enough for everyday carry"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Silicone"
+        },
+        {
+          "name": "Product type",
+          "value": "Keychain charm"
+        },
+        {
+          "name": "Attachment",
+          "value": "Key ring or bag zipper"
+        },
+        {
+          "name": "Variants",
+          "value": "colorful-1, colorful-2, colorful-3, colorful-4"
+        },
+        {
+          "name": "Category",
+          "value": "Keychains"
+        }
+      ],
+      "applications": [
+        "Key ring charm",
+        "Bag or backpack zipper charm",
+        "Christian gift counter assortment",
+        "Holiday souvenir display"
+      ],
+      "faq": [
+        {
+          "question": "What are the four variants?",
+          "answer": "The variants are colorful-1, colorful-2, colorful-3, and colorful-4; confirm the design assigned to each variant number before ordering."
+        },
+        {
+          "question": "What material is the charm made from?",
+          "answer": "The product listing specifies silicone for the charm."
+        },
+        {
+          "question": "Where can the charm be attached?",
+          "answer": "The charm is designed to attach to a key ring or a bag zipper."
+        }
+      ],
+      "pricing": {
+        "price": "0.81",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.59",
+          "max": "0.81"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Silicone Catholic Religious Keychain Charms, 4 Colorways",
+          "description": "Wholesale silicone Catholic religious charms for key rings and bag zippers, offered in four colorful variants as small Christian gift and souvenir accessories.",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH",
+          "image": [
+            "https://sc04.alicdn.com/kf/H925d416cdf484abda881dd6ac9b9f2a7B.jpg",
+            "https://sc04.alicdn.com/kf/H60d3e38b60584ef59559b9add91add20d.jpg",
+            "https://sc04.alicdn.com/kf/Hd3103b3e408b43a0a7b8ff7e7993a4e1E.jpg",
+            "https://sc04.alicdn.com/kf/H5a48d50d835f4b198965e5c0f27a7ef1B.jpg",
+            "https://sc04.alicdn.com/kf/Hc2f7a807c2404dafb4b85805f69b6708A.jpg"
+          ],
+          "category": "Keychains",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Silicone"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Product type",
+              "value": "Keychain charm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Attachment",
+              "value": "Key ring or bag zipper"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variants",
+              "value": "colorful-1, colorful-2, colorful-3, colorful-4"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Category",
+              "value": "Keychains"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.81",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.59",
+              "maxPrice": "0.81",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What are the four variants?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The variants are colorful-1, colorful-2, colorful-3, and colorful-4; confirm the design assigned to each variant number before ordering."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What material is the charm made from?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The product listing specifies silicone for the charm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where can the charm be attached?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The charm is designed to attach to a key ring or a bag zipper."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+            "contentHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:35.429Z",
             "model": "deepseek-v4-flash"
           }
         }
