@@ -7,6 +7,10 @@ on:
         description: 'Optional Mecrt source_id to inspect a single product'
         required: false
         type: string
+      find_slug:
+        description: 'Optional Mecrt slug, source_id, or wp_id to locate in the full bridge list'
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -19,6 +23,7 @@ jobs:
       MECRT_CATALOG_URL: ${{ secrets.MECRT_CATALOG_URL }}
       MECRT_CATALOG_BRIDGE_SECRET: ${{ secrets.MECRT_CATALOG_BRIDGE_SECRET }}
       MECRT_PRODUCT_IDENTIFIER: ${{ inputs.identifier }}
+      MECRT_FIND_SLUG: ${{ inputs.find_slug }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5

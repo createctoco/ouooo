@@ -7,6 +7,7 @@ const baseUrl = (process.env.MECRT_CATALOG_URL || '').replace(/\/$/, '');
 const secret = process.env.MECRT_CATALOG_BRIDGE_SECRET || '';
 const route = '/wp-json/mecrt-catalog/v1/products';
 const requestedIdentifier = String(process.env.MECRT_PRODUCT_IDENTIFIER || '').trim();
+const requestedSlug = String(process.env.MECRT_FIND_SLUG || '').trim();
 
 if (!baseUrl || secret.length < 32) {
   console.error('MECRT_CATALOG_URL and a 32+ character MECRT_CATALOG_BRIDGE_SECRET are required.');
@@ -105,6 +106,39 @@ function summarise(label, result) {
   if (!d.success || result.status !== 200 || bag.message) {
     console.log(`  message: ${String(d.message || bag.message || '').slice(0, 300)}`);
   }
+}
+
+if (requestedSlug) {
+  let page = 1;
+  let totalPages = 1;
+  let total = 0;
+  const matches = [];
+  do {
+    const result = await call(page, 100, '');
+    const d = result.data;
+    const bag = d?.data && typeof d.data === 'object' ? d.data : d;
+    if (page === 1) {
+      total = Number(bag?.total || 0);
+      totalPages = Math.max(1, Number(bag?.total_pages || 1));
+    }
+    for (const product of bag?.products || []) {
+      if (
+        String(product.slug || '') === requestedSlug ||
+        String(product.source_id || '') === requestedSlug ||
+        String(product.wp_id || '') === requestedSlug
+      ) {
+        matches.push(product);
+      }
+    }
+    page += 1;
+  } while (page <= totalPages);
+  console.log(`Bridge search ${requestedSlug}: total=${total}, matches=${matches.length}`);
+  for (const product of matches) {
+    console.log(
+      `  match: wp_id=${product.wp_id} source_id=${product.source_id} sku=${product.sku} slug=${product.slug}`
+    );
+  }
+  process.exit(matches.length ? 0 : 1);
 }
 
 if (requestedIdentifier) {
