@@ -2,13 +2,18 @@
   "schemaVersion": 3,
   "locale": "zh-hans",
   "sourceLocale": "en",
-  "sourceCatalogHash": "c60121152309a9bd506f28987859f4ddb527bfe2911de08bb6c35eaa50ddabc5",
-  "generatedAt": "2026-12-18T18:35:35.420Z",
+  "sourceCatalogHash": "bacc0d37cbdf5624a872865270a2dca934a7c54eee957b898725c3efbedaa41a",
+  "generatedAt": "2026-12-19T18:04:43.567Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-16T06:50:27.657Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602059329919",
+      "1602059392456",
+      "1602059398489",
+      "1602059473054"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +38,17 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1135,
+    "ready": 1139,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1135,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 4,
+    "generatedProductIds": [
+      "1602059392456",
+      "1602059329919",
+      "1602059398489",
+      "1602059473054"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 2,
     "dropped": 0,
@@ -267420,6 +267430,968 @@
             "contentHash": "5fb01da37f5536d36ad6c170efdee094ecbdc07095b20218e0f041b59f779bde",
             "attempts": 1,
             "updatedAt": "2026-12-16T06:56:11.395Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059392456",
+      "sourceId": "1602059392456",
+      "sourceFingerprint": "119b82f3af61831b71f0dbfc9128768cd1ad71007ad1470e6b8ac81c41d48f84",
+      "locale": "zh-hans",
+      "slug": "wholesale-gold-color-rhinestone-cross-pendant-necklace-clavicle-chain-fashion-jewelry-gift-box-packaging-women-accessories",
+      "title": "金色调水钻十字架吊坠项链",
+      "eyebrow": "金色调合金水钻十字架吊坠项链，配串珠锁骨链，礼盒包装",
+      "summary": "一款镶嵌水晶水钻的合金十字架吊坠，搭配18英寸串珠链。金色调表面令吊坠呈现明亮的珠宝般外观，适合宗教时尚配饰系列。每条项链均配礼盒包装，可直接用于零售陈列或礼品赠送。",
+      "description": "这款十字架吊坠采用金色调合金铸造，并镶嵌水晶水钻，呈现捕光闪耀的表面效果。吊坠悬挂于18英寸串珠链上，为贴近领口的锁骨款式。\n\n由于该项链将辨识度高的宗教图案与时尚首饰造型相结合，适合面向希望选购易得十字架配饰顾客的精品店和礼品店。随附礼盒使零售商可将项链作为即赠礼品进行陈列，一致的做工也便于在宗教首饰区域规划产品系列。",
+      "catholicContext": "十字架吊坠是宗教首饰的一种形式；《天主教教理》将圣牌和玫瑰经列为围绕圣事生活的热门敬礼。",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "15",
+          "name": "天主教玫瑰经念珠",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAGsTMb-AOXiPwuEY8CEiB_R",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H3b0a00ef4c4d477395340de23f366dce4.webp",
+      "imageAlt": "金色调水钻十字架吊坠项链",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3b0a00ef4c4d477395340de23f366dce4.webp",
+          "alt": "金色调水钻十字架吊坠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H168dbbffe7ff4b8f84800985cacd8eaea.webp",
+          "alt": "金色调水钻十字架吊坠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1e4f0898716645308bff358019b7959fN.webp",
+          "alt": "金色调水钻十字架吊坠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcc090c9e0b0741538e011b40124f66aeH.webp",
+          "alt": "金色调水钻十字架吊坠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H07c99de31ab6435b910ee491d097d734K.webp",
+          "alt": "金色调水钻十字架吊坠项链"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "金色调合金制成的十字架吊坠",
+        "点缀水晶水钻",
+        "18英寸串珠锁骨链",
+        "具有宗教图案的吊坠项链款式",
+        "配礼盒包装",
+        "设计为女士时尚首饰"
+      ],
+      "specifications": [
+        {
+          "name": "主要材质",
+          "value": "合金"
+        },
+        {
+          "name": "主石",
+          "value": "水晶、水钻"
+        },
+        {
+          "name": "项链类型",
+          "value": "吊坠项链"
+        },
+        {
+          "name": "链型",
+          "value": "串珠"
+        },
+        {
+          "name": "长度",
+          "value": "18英寸"
+        },
+        {
+          "name": "风格",
+          "value": "宗教"
+        },
+        {
+          "name": "品牌",
+          "value": "OUOOO"
+        },
+        {
+          "name": "原产地",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "宗教首饰礼品系列",
+        "精品店十字架项链陈列",
+        "时尚首饰零售",
+        "礼盒呈现"
+      ],
+      "faq": [
+        {
+          "question": "这条项链是什么材质制成的？",
+          "answer": "项链配有金色调合金吊坠，镶嵌水晶水钻，并搭配串珠链。"
+        },
+        {
+          "question": "链子有多长？",
+          "answer": "链长为18英寸，呈锁骨款式。"
+        },
+        {
+          "question": "是否配礼盒？",
+          "answer": "是的，项链配礼盒包装，可用于零售陈列或礼品赠送。"
+        }
+      ],
+      "pricing": {
+        "price": "0.71",
+        "regularPrice": "0.71",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.51",
+          "max": "0.71"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "金色调水钻十字架吊坠项链",
+          "description": "一款镶嵌水晶水钻的合金十字架吊坠，搭配18英寸串珠链。金色调表面令吊坠呈现明亮的珠宝般外观，适合宗教时尚配饰系列。每条项链均配礼盒包装，可直接用于零售陈列或礼品赠送。",
+          "sku": "ALI-AAGsTMb-AOXiPwuEY8CEiB_R",
+          "image": [
+            "https://sc04.alicdn.com/kf/H3b0a00ef4c4d477395340de23f366dce4.jpg",
+            "https://sc04.alicdn.com/kf/H168dbbffe7ff4b8f84800985cacd8eaea.jpg",
+            "https://sc04.alicdn.com/kf/H1e4f0898716645308bff358019b7959fN.jpg",
+            "https://sc04.alicdn.com/kf/Hcc090c9e0b0741538e011b40124f66aeH.jpg",
+            "https://sc04.alicdn.com/kf/H07c99de31ab6435b910ee491d097d734K.jpg"
+          ],
+          "category": "天主教玫瑰经念珠",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "主要材质",
+              "value": "合金"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "主石",
+              "value": "水晶、水钻"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "项链类型",
+              "value": "吊坠项链"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "链型",
+              "value": "串珠"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "长度",
+              "value": "18英寸"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "风格",
+              "value": "宗教"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "品牌",
+              "value": "OUOOO"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "原产地",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.71",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.51",
+              "maxPrice": "0.71",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "这条项链是什么材质制成的？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "项链配有金色调合金吊坠，镶嵌水晶水钻，并搭配串珠链。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "链子有多长？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "链长为18英寸，呈锁骨款式。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "是否配礼盒？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "是的，项链配礼盒包装，可用于零售陈列或礼品赠送。"
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+            "contentHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:35.251Z",
+            "model": "deepseek-v4-flash"
+          },
+          "zh-hans": {
+            "status": "ready",
+            "sourceHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+            "contentHash": "4869baff8761700f891fa721590443f96263ff233d9c180d5beed29183fd202f",
+            "attempts": 1,
+            "updatedAt": "2026-12-19T18:04:36.733Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059329919",
+      "sourceId": "1602059329919",
+      "sourceFingerprint": "5af6dfd5c953363cc7bf7ad63316b60fe7c9ce29a1ebaceae5ac30a833a17dc2",
+      "locale": "zh-hans",
+      "slug": "wholesale-colorful-enamel-cross-beaded-rosary-necklace-handmade-woven-vintage-fashion-jewelry-accessories",
+      "title": "珐琅十字架串珠玫瑰经念珠项链",
+      "eyebrow": "珐琅十字架串珠玫瑰经念珠项链",
+      "summary": "一款 22 英寸串珠玫瑰经念珠项链，采用锌合金材质并配以彩色珐琅十字架。手工编织结构赋予每件作品独特的复古风格外观。适合批发天主教首饰系列及宗教零售。",
+      "description": "这款串珠玫瑰经念珠项链长 22 英寸，采用锌合金制成，配有彩色珐琅十字架。珠串为手工编织，形成具有复古时尚特色的柔韧链身。该产品未镶嵌宝石。\n\n这款项链专为宗教首饰陈列和祈祷礼品系列而设计。其珐琅十字架和串珠链便于与其他玫瑰经念珠款式一起陈列销售。每件产品均为手工制作，因此编织上可能存在细微差异，属正常现象。",
+      "catholicContext": "玫瑰经是天主教的一种祈祷，核心在于默想耶稣基督和圣母玛利亚生平中的事件。",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "天主教玫瑰经念珠",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAFQTMb-AOXiPwuEY8CEiytm",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H008b77bb508f45beb38a3031962dca04e.webp",
+      "imageAlt": "珐琅十字架串珠玫瑰经念珠项链",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H008b77bb508f45beb38a3031962dca04e.webp",
+          "alt": "珐琅十字架串珠玫瑰经念珠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7efc56eeede845b6b6fed0e4d672f552q.webp",
+          "alt": "珐琅十字架串珠玫瑰经念珠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb475e8e289144af9b7754fd403d1023aV.webp",
+          "alt": "珐琅十字架串珠玫瑰经念珠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H453af3b468d042cc91632cdfe815fdc8T.webp",
+          "alt": "珐琅十字架串珠玫瑰经念珠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd138c16f342d4fa286cea559840b8640C.webp",
+          "alt": "珐琅十字架串珠玫瑰经念珠项链"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "22 英寸串珠项链长度",
+        "锌合金金属材质结构",
+        "彩色珐琅十字架点缀",
+        "手工编织珠链",
+        "设计中未镶嵌宝石"
+      ],
+      "specifications": [
+        {
+          "name": "材质",
+          "value": "锌合金"
+        },
+        {
+          "name": "主石",
+          "value": "无"
+        },
+        {
+          "name": "项链类型",
+          "value": "串珠项链"
+        },
+        {
+          "name": "链型",
+          "value": "珠串"
+        },
+        {
+          "name": "长度",
+          "value": "22 英寸"
+        },
+        {
+          "name": "风格",
+          "value": "宗教"
+        },
+        {
+          "name": "原产地",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "品牌",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [
+        "天主教礼品店的玫瑰经念珠系列",
+        "宗教首饰零售陈列",
+        "宗教首饰批发订单",
+        "复古时尚配饰销售陈列"
+      ],
+      "faq": [
+        {
+          "question": "项链长度是多少？",
+          "answer": "项链长 22 英寸。"
+        },
+        {
+          "question": "使用了哪些材质？",
+          "answer": "项链采用锌合金制成，配有彩色珐琅十字架。该产品未镶嵌宝石。"
+        },
+        {
+          "question": "珠串是手工制作的吗？",
+          "answer": "是的，珠链为手工编织，因此不同产品之间的编织可能存在细微差异。"
+        }
+      ],
+      "pricing": {
+        "price": "5.24",
+        "regularPrice": "5.24",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.79",
+          "max": "5.24"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "珐琅十字架串珠玫瑰经念珠项链",
+          "description": "一款 22 英寸串珠玫瑰经念珠项链，采用锌合金材质并配以彩色珐琅十字架。手工编织结构赋予每件作品独特的复古风格外观。适合批发天主教首饰系列及宗教零售。",
+          "sku": "ALI-AAFQTMb-AOXiPwuEY8CEiytm",
+          "image": [
+            "https://sc04.alicdn.com/kf/H008b77bb508f45beb38a3031962dca04e.png",
+            "https://sc04.alicdn.com/kf/H7efc56eeede845b6b6fed0e4d672f552q.jpg",
+            "https://sc04.alicdn.com/kf/Hb475e8e289144af9b7754fd403d1023aV.jpg",
+            "https://sc04.alicdn.com/kf/H453af3b468d042cc91632cdfe815fdc8T.jpg",
+            "https://sc04.alicdn.com/kf/Hd138c16f342d4fa286cea559840b8640C.jpg"
+          ],
+          "category": "天主教玫瑰经念珠",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "材质",
+              "value": "锌合金"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "主石",
+              "value": "无"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "项链类型",
+              "value": "串珠项链"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "链型",
+              "value": "珠串"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "长度",
+              "value": "22 英寸"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "风格",
+              "value": "宗教"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "原产地",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "品牌",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "5.24",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.79",
+              "maxPrice": "5.24",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "项链长度是多少？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "项链长 22 英寸。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "使用了哪些材质？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "项链采用锌合金制成，配有彩色珐琅十字架。该产品未镶嵌宝石。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "珠串是手工制作的吗？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "是的，珠链为手工编织，因此不同产品之间的编织可能存在细微差异。"
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+            "contentHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:38.972Z",
+            "model": "deepseek-v4-flash"
+          },
+          "zh-hans": {
+            "status": "ready",
+            "sourceHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+            "contentHash": "1d9957385c413bee55fa67408fc4505ec402d0625b0604df2971a64ebeefb7b4",
+            "attempts": 1,
+            "updatedAt": "2026-12-19T18:04:38.810Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059398489",
+      "sourceId": "1602059398489",
+      "sourceFingerprint": "fb925602537ad522a6bdc8cec7176dfd918f7afd38857fcac4aa7f1803241d0f",
+      "locale": "zh-hans",
+      "slug": "wholesale-zinc-alloy-three-way-bent-tube-connector-charm-bracelet-pendant-diy-jewelry-making-accessories",
+      "title": "锌合金三通弯管连接器吊饰",
+      "eyebrow": "DIY首饰用锌合金三通弯管连接器吊饰",
+      "summary": "一款用于DIY首饰制作的锌合金三通弯管连接器。该连接器可在弯管交汇处连接多条线材或吊饰，提供两种金色和三种银色款式，为批发买家的手链和吊坠项目提供五种选择。",
+      "description": "这款三通弯管连接器是一款紧凑型锌合金首饰制作配件。它作为交汇吊饰使用，最多可让三个部件在此相接，适合组装多股手链或吊坠组合。\n\n该连接器提供五种款式：Gold-1、Gold-2、Silver-1、Silver-2 和 Silver-3。由于未说明这些款式之间的具体差异，买家可按款式代码比较表面效果选项，而非按假定的镀层、尺寸或形状判断。",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "45",
+          "name": "首饰配件",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H48014b4fac9b45118d328fe1f10452dek.webp",
+      "imageAlt": "锌合金三通弯管连接器吊饰",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H48014b4fac9b45118d328fe1f10452dek.webp",
+          "alt": "锌合金三通弯管连接器吊饰"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hdd8ac5e02f1845b29cffb6109cb1cd75x.webp",
+          "alt": "锌合金三通弯管连接器吊饰"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H13524560383541ae94287cc130fa5d6bP.webp",
+          "alt": "锌合金三通弯管连接器吊饰"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd69c91aa81424000b2efe7558839b81eW.webp",
+          "alt": "锌合金三通弯管连接器吊饰"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H47fb86f040c4417e9fa9d3988bfbfea23.webp",
+          "alt": "锌合金三通弯管连接器吊饰"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H67aeb0ee49ff4d8d9514530511ae4592A.webp",
+          "alt": "锌合金三通弯管连接器吊饰"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4d2f8608d93a4b5982b043719b78423eJ.webp",
+          "alt": "锌合金三通弯管连接器吊饰 - silver-3",
+          "label": "silver-3",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3f00260c34904bfbb8fafb5419cc82d77.webp",
+          "alt": "锌合金三通弯管连接器吊饰 - silver-2",
+          "label": "silver-2",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1a3f27771cc84ff4b87bccfcf4cde115c.webp",
+          "alt": "锌合金三通弯管连接器吊饰 - silver-1",
+          "label": "silver-1",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1631aa00490648d898158df0b64bb200Z.webp",
+          "alt": "锌合金三通弯管连接器吊饰 - gold-2",
+          "label": "gold-2",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5831b57d1ed24982a64735f0cdbdc5deT.webp",
+          "alt": "锌合金三通弯管连接器吊饰 - gold-1",
+          "label": "gold-1",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--1"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "锌合金材质",
+        "三通弯管连接器形态",
+        "用于DIY首饰组装的交汇式配件",
+        "提供五种款式：Gold-1、Gold-2、Silver-1、Silver-2 和 Silver-3",
+        "适合批发首饰制作供应"
+      ],
+      "specifications": [
+        {
+          "name": "材质",
+          "value": "锌合金"
+        },
+        {
+          "name": "配件类型",
+          "value": "三通弯管连接器吊饰"
+        },
+        {
+          "name": "用途",
+          "value": "DIY首饰制作"
+        },
+        {
+          "name": "可选款式",
+          "value": "Gold-1、Gold-2、Silver-1、Silver-2、Silver-3"
+        }
+      ],
+      "applications": [
+        "手链制作",
+        "吊坠组装",
+        "DIY首饰制作项目",
+        "多部件吊饰连接"
+      ],
+      "faq": [
+        {
+          "question": "这款连接器是什么材质？",
+          "answer": "这款三通弯管连接器吊饰由锌合金制成。"
+        },
+        {
+          "question": "有哪些可选款式？",
+          "answer": "该连接器提供五种款式：Gold-1、Gold-2、Silver-1、Silver-2 和 Silver-3。"
+        },
+        {
+          "question": "这款连接器适用于什么首饰制作用途？",
+          "answer": "它是一款DIY首饰制作配件，用于在手链和吊坠项目中连接部件。"
+        }
+      ],
+      "pricing": {
+        "price": "0.05",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.02",
+          "max": "0.05"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "锌合金三通弯管连接器吊饰",
+          "description": "一款用于DIY首饰制作的锌合金三通弯管连接器。该连接器可在弯管交汇处连接多条线材或吊饰，提供两种金色和三种银色款式，为批发买家的手链和吊坠项目提供五种选择。",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA",
+          "image": [
+            "https://sc04.alicdn.com/kf/H48014b4fac9b45118d328fe1f10452dek.jpg",
+            "https://sc04.alicdn.com/kf/Hdd8ac5e02f1845b29cffb6109cb1cd75x.jpg",
+            "https://sc04.alicdn.com/kf/H13524560383541ae94287cc130fa5d6bP.jpg",
+            "https://sc04.alicdn.com/kf/Hd69c91aa81424000b2efe7558839b81eW.jpg",
+            "https://sc04.alicdn.com/kf/H47fb86f040c4417e9fa9d3988bfbfea23.jpg",
+            "https://sc04.alicdn.com/kf/H67aeb0ee49ff4d8d9514530511ae4592A.jpg"
+          ],
+          "category": "首饰配件",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "材质",
+              "value": "锌合金"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "配件类型",
+              "value": "三通弯管连接器吊饰"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "用途",
+              "value": "DIY首饰制作"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "可选款式",
+              "value": "Gold-1、Gold-2、Silver-1、Silver-2、Silver-3"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.05",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.02",
+              "maxPrice": "0.05",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "这款连接器是什么材质？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "这款三通弯管连接器吊饰由锌合金制成。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "有哪些可选款式？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "该连接器提供五种款式：Gold-1、Gold-2、Silver-1、Silver-2 和 Silver-3。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "这款连接器适用于什么首饰制作用途？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "它是一款DIY首饰制作配件，用于在手链和吊坠项目中连接部件。"
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+            "contentHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:38.678Z",
+            "model": "deepseek-v4-flash"
+          },
+          "zh-hans": {
+            "status": "ready",
+            "sourceHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+            "contentHash": "a7897d1a4ea7c914da5d1cf5a6baeb97e3a0fff5202b33b11c2f2b4db71a44ec",
+            "attempts": 1,
+            "updatedAt": "2026-12-19T18:04:40.915Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059473054",
+      "sourceId": "1602059473054",
+      "sourceFingerprint": "22739eb4ebd9e05275d787210f0406c83f04970bcd571b7b32ff01f29abaa112",
+      "locale": "zh-hans",
+      "slug": "wholesale-silicone-catholic-religious-keychain-charm-christian-gift-key-ring-bag-keychain-holiday-souvenir-accessories",
+      "title": "硅胶天主教宗教钥匙扣挂饰，4种配色",
+      "eyebrow": "硅胶天主教宗教钥匙扣挂饰",
+      "summary": "四款彩色硅胶天主教宗教钥匙扣，每款均可扣在钥匙环或包袋拉链上。紧凑的挂饰造型适合纪念品陈列、礼品组合以及面向基督教商店和活动摊位的混色零售包装。",
+      "description": "这些硅胶天主教宗教钥匙扣为买家提供了一种小巧、色彩丰富的挂饰形式，非常适合冲动购买陈列和混色礼品组合。每件作品都可挂在钥匙环或包袋拉链上，因此挂饰可随钥匙、背包或手提袋提手携带。\n\n我们提供四种款式：colorful-1、colorful-2、colorful-3 和 colorful-4。买家可订购单一配色以聚焦特定主题，或混搭全部四种以打造丰富的展示效果。硅胶材质使挂饰保持轻盈，适合垂挂使用。\n\n挂饰设计适用于基督教礼品货架、纪念品柜台和教会活动用品摊位。订购前请确认每个款式编号对应的设计。",
+      "catholicContext": "天主教民间虔敬包括圣牌和挂饰等伴随日常信仰的敬礼用品，但未经祝圣的零售产品并非圣事物，也不带有任何承诺的灵性效果。",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "83",
+          "name": "钥匙扣",
+          "slug": "keychains"
+        }
+      ],
+      "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H925d416cdf484abda881dd6ac9b9f2a7B.webp",
+      "imageAlt": "硅胶天主教宗教钥匙扣挂饰，4种配色",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H925d416cdf484abda881dd6ac9b9f2a7B.webp",
+          "alt": "硅胶天主教宗教钥匙扣挂饰，4种配色"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H60d3e38b60584ef59559b9add91add20d.webp",
+          "alt": "硅胶天主教宗教钥匙扣挂饰，4种配色"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd3103b3e408b43a0a7b8ff7e7993a4e1E.webp",
+          "alt": "硅胶天主教宗教钥匙扣挂饰，4种配色"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a48d50d835f4b198965e5c0f27a7ef1B.webp",
+          "alt": "硅胶天主教宗教钥匙扣挂饰，4种配色"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc2f7a807c2404dafb4b85805f69b6708A.webp",
+          "alt": "硅胶天主教宗教钥匙扣挂饰，4种配色"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd8912cc86cba432e8ba2aa716d943af6C.webp",
+          "alt": "硅胶天主教宗教钥匙扣挂饰，4种配色 - colorful-1",
+          "label": "colorful-1",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8f93a6b135774bb48651bf97bada0bb02.webp",
+          "alt": "硅胶天主教宗教钥匙扣挂饰，4种配色 - colorful-4",
+          "label": "colorful-4",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H434b41c2f764423fa8f959e8a73d9b712.webp",
+          "alt": "硅胶天主教宗教钥匙扣挂饰，4种配色 - colorful-3",
+          "label": "colorful-3",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H16006d5aba794afeaeb5e80b8107a1d6y.webp",
+          "alt": "硅胶天主教宗教钥匙扣挂饰，4种配色 - colorful-2",
+          "label": "colorful-2",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--2"
+        }
+      ],
+      "accent": "#8b6b4a",
+      "features": [
+        "硅胶挂饰结构",
+        "适配钥匙环和包袋拉链",
+        "四种彩色款式：colorful-1、colorful-2、colorful-3 和 colorful-4",
+        "产品列表中所述的天主教宗教挂饰图案",
+        "紧凑垂挂造型，适用于钥匙和包袋",
+        "轻巧，适合日常携带"
+      ],
+      "specifications": [
+        {
+          "name": "材质",
+          "value": "硅胶"
+        },
+        {
+          "name": "产品类型",
+          "value": "钥匙扣挂饰"
+        },
+        {
+          "name": "挂载方式",
+          "value": "钥匙环或包袋拉链"
+        },
+        {
+          "name": "款式",
+          "value": "colorful-1、colorful-2、colorful-3、colorful-4"
+        },
+        {
+          "name": "类别",
+          "value": "钥匙扣"
+        }
+      ],
+      "applications": [
+        "钥匙环挂饰",
+        "包袋或背包拉链挂饰",
+        "基督教礼品柜台组合",
+        "节日纪念品陈列"
+      ],
+      "faq": [
+        {
+          "question": "四种款式分别是什么？",
+          "answer": "款式为 colorful-1、colorful-2、colorful-3 和 colorful-4；订购前请确认每个款式编号对应的设计。"
+        },
+        {
+          "question": "挂饰由什么材质制成？",
+          "answer": "产品列表标明挂饰材质为硅胶。"
+        },
+        {
+          "question": "挂饰可以挂在哪里？",
+          "answer": "该挂饰设计用于挂在钥匙环或包袋拉链上。"
+        }
+      ],
+      "pricing": {
+        "price": "0.81",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.59",
+          "max": "0.81"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "硅胶天主教宗教钥匙扣挂饰，4种配色",
+          "description": "四款彩色硅胶天主教宗教钥匙扣，每款均可扣在钥匙环或包袋拉链上。紧凑的挂饰造型适合纪念品陈列、礼品组合以及面向基督教商店和活动摊位的混色零售包装。",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH",
+          "image": [
+            "https://sc04.alicdn.com/kf/H925d416cdf484abda881dd6ac9b9f2a7B.jpg",
+            "https://sc04.alicdn.com/kf/H60d3e38b60584ef59559b9add91add20d.jpg",
+            "https://sc04.alicdn.com/kf/Hd3103b3e408b43a0a7b8ff7e7993a4e1E.jpg",
+            "https://sc04.alicdn.com/kf/H5a48d50d835f4b198965e5c0f27a7ef1B.jpg",
+            "https://sc04.alicdn.com/kf/Hc2f7a807c2404dafb4b85805f69b6708A.jpg"
+          ],
+          "category": "钥匙扣",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "材质",
+              "value": "硅胶"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "产品类型",
+              "value": "钥匙扣挂饰"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "挂载方式",
+              "value": "钥匙环或包袋拉链"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "款式",
+              "value": "colorful-1、colorful-2、colorful-3、colorful-4"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "类别",
+              "value": "钥匙扣"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.81",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.59",
+              "maxPrice": "0.81",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "四种款式分别是什么？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "款式为 colorful-1、colorful-2、colorful-3 和 colorful-4；订购前请确认每个款式编号对应的设计。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "挂饰由什么材质制成？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "产品列表标明挂饰材质为硅胶。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "挂饰可以挂在哪里？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "该挂饰设计用于挂在钥匙环或包袋拉链上。"
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+            "contentHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:35.429Z",
+            "model": "deepseek-v4-flash"
+          },
+          "zh-hans": {
+            "status": "ready",
+            "sourceHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+            "contentHash": "019852a9691f48f024f8dbd1f6e27df5261ed21ad30c0c54a7ddc15e5f13d436",
+            "attempts": 1,
+            "updatedAt": "2026-12-19T18:04:43.565Z",
             "model": "deepseek-v4-flash"
           }
         }

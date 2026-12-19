@@ -2,13 +2,18 @@
   "schemaVersion": 3,
   "locale": "ro",
   "sourceLocale": "en",
-  "sourceCatalogHash": "c60121152309a9bd506f28987859f4ddb527bfe2911de08bb6c35eaa50ddabc5",
-  "generatedAt": "2026-12-18T18:34:28.482Z",
+  "sourceCatalogHash": "bacc0d37cbdf5624a872865270a2dca934a7c54eee957b898725c3efbedaa41a",
+  "generatedAt": "2026-12-19T18:03:40.870Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-16T06:50:27.657Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602059329919",
+      "1602059392456",
+      "1602059398489",
+      "1602059473054"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +38,17 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1128,
+    "ready": 1132,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1128,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 4,
+    "generatedProductIds": [
+      "1602059392456",
+      "1602059329919",
+      "1602059398489",
+      "1602059473054"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 9,
     "dropped": 0,
@@ -264408,6 +264418,968 @@
             "contentHash": "f91e0dce38862b614e22e944beaf185d990c52ead5534800281e5f79e3fc749f",
             "attempts": 1,
             "updatedAt": "2026-12-16T06:55:21.963Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059392456",
+      "sourceId": "1602059392456",
+      "sourceFingerprint": "119b82f3af61831b71f0dbfc9128768cd1ad71007ad1470e6b8ac81c41d48f84",
+      "locale": "ro",
+      "slug": "wholesale-gold-color-rhinestone-cross-pendant-necklace-clavicle-chain-fashion-jewelry-gift-box-packaging-women-accessories",
+      "title": "Colier cu pandantiv cruce cu strasuri aurii",
+      "eyebrow": "Colier cu pandantiv cruce din aliaj auriu, cu strasuri, pe lanț cu mărgele, livrat într-o cutie cadou",
+      "summary": "Un pandantiv cruce din aliaj, decorat cu strasuri cristal, pe un lanț cu mărgele de 18 inci. Finisajul auriu oferă pandantivului un aspect strălucitor, asemănător bijuteriilor, potrivit pentru sortimente de accesorii religioase la modă. Fiecare colier este livrat cu ambalaj tip cutie cadou, gata pentru expunere în retail sau pentru oferire ca cadou.",
+      "description": "Pandantivul cruce este turnat din aliaj auriu și decorat cu strasuri cristal pentru un finisaj care prinde lumina. Este atașat unui lanț cu mărgele de 18 inci, în stil claviculă, care se așază aproape de linia decolteului.\n\nDeoarece colierul combină un motiv religios ușor de recunoscut cu stilul bijuteriilor la modă, se potrivește buticurilor și magazinelor de cadouri care servesc clienți ce caută un accesoriu cu cruce accesibil. Cutia cadou inclusă permite comercianților cu amănuntul să expună colierul ca articol gata de oferit, iar construcția consecventă simplifică planificarea sortimentelor în secțiile de bijuterii religioase.",
+      "catholicContext": "Un pandantiv cruce este o formă de bijuterie religioasă; Catehismul Catolic enumeră medaliile și Rozariul printre devoțiunile populare care înconjoară viața sacramentală.",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Rozarii catolice",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAGsTMb-AOXiPwuEY8CEiB_R",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H3b0a00ef4c4d477395340de23f366dce4.webp",
+      "imageAlt": "Colier cu pandantiv cruce cu strasuri aurii",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3b0a00ef4c4d477395340de23f366dce4.webp",
+          "alt": "Colier cu pandantiv cruce cu strasuri aurii"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H168dbbffe7ff4b8f84800985cacd8eaea.webp",
+          "alt": "Colier cu pandantiv cruce cu strasuri aurii"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1e4f0898716645308bff358019b7959fN.webp",
+          "alt": "Colier cu pandantiv cruce cu strasuri aurii"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcc090c9e0b0741538e011b40124f66aeH.webp",
+          "alt": "Colier cu pandantiv cruce cu strasuri aurii"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H07c99de31ab6435b910ee491d097d734K.webp",
+          "alt": "Colier cu pandantiv cruce cu strasuri aurii"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "Pandantiv cruce din aliaj auriu",
+        "Accentuat cu strasuri cristal",
+        "Lanț cu mărgele de 18 inci, în stil claviculă",
+        "Colier cu pandantiv în stil religios",
+        "Livrat cu ambalaj tip cutie cadou",
+        "Conceput ca bijuterie la modă pentru femei"
+      ],
+      "specifications": [
+        {
+          "name": "Material principal",
+          "value": "Aliaj"
+        },
+        {
+          "name": "Piatră principală",
+          "value": "Cristal, stras"
+        },
+        {
+          "name": "Tip colier",
+          "value": "Colier cu pandantiv"
+        },
+        {
+          "name": "Tip lanț",
+          "value": "Mărgele"
+        },
+        {
+          "name": "Lungime",
+          "value": "18 inci"
+        },
+        {
+          "name": "Stil",
+          "value": "Religios"
+        },
+        {
+          "name": "Marcă",
+          "value": "OUOOO"
+        },
+        {
+          "name": "Loc de origine",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Sortimente de cadouri cu bijuterii religioase",
+        "Vitrine de butic cu coliere cu cruce",
+        "Comerț cu amănuntul de bijuterii la modă",
+        "Prezentare în cutie cadou"
+      ],
+      "faq": [
+        {
+          "question": "Din ce este făcut colierul?",
+          "answer": "Colierul are un pandantiv din aliaj auriu decorat cu strasuri cristal și un lanț cu mărgele."
+        },
+        {
+          "question": "Cât de lung este lanțul?",
+          "answer": "Lanțul măsoară 18 inci, ceea ce îi conferă un stil claviculă."
+        },
+        {
+          "question": "Vine într-o cutie cadou?",
+          "answer": "Da, colierul este livrat cu ambalaj tip cutie cadou, care susține expunerea în retail sau oferirea ca cadou."
+        }
+      ],
+      "pricing": {
+        "price": "0.71",
+        "regularPrice": "0.71",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.51",
+          "max": "0.71"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Colier cu pandantiv cruce cu strasuri aurii",
+          "description": "Un pandantiv cruce din aliaj, decorat cu strasuri cristal, pe un lanț cu mărgele de 18 inci. Finisajul auriu oferă pandantivului un aspect strălucitor, asemănător bijuteriilor, potrivit pentru sortimente de accesorii religioase la modă. Fiecare colier este livrat cu ambalaj tip cutie cadou, gata pentru expunere în retail sau pentru oferire ca cadou.",
+          "sku": "ALI-AAGsTMb-AOXiPwuEY8CEiB_R",
+          "image": [
+            "https://sc04.alicdn.com/kf/H3b0a00ef4c4d477395340de23f366dce4.jpg",
+            "https://sc04.alicdn.com/kf/H168dbbffe7ff4b8f84800985cacd8eaea.jpg",
+            "https://sc04.alicdn.com/kf/H1e4f0898716645308bff358019b7959fN.jpg",
+            "https://sc04.alicdn.com/kf/Hcc090c9e0b0741538e011b40124f66aeH.jpg",
+            "https://sc04.alicdn.com/kf/H07c99de31ab6435b910ee491d097d734K.jpg"
+          ],
+          "category": "Rozarii catolice",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material principal",
+              "value": "Aliaj"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Piatră principală",
+              "value": "Cristal, stras"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tip colier",
+              "value": "Colier cu pandantiv"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tip lanț",
+              "value": "Mărgele"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lungime",
+              "value": "18 inci"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Stil",
+              "value": "Religios"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Marcă",
+              "value": "OUOOO"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Loc de origine",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.71",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.51",
+              "maxPrice": "0.71",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Din ce este făcut colierul?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Colierul are un pandantiv din aliaj auriu decorat cu strasuri cristal și un lanț cu mărgele."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Cât de lung este lanțul?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Lanțul măsoară 18 inci, ceea ce îi conferă un stil claviculă."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Vine într-o cutie cadou?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da, colierul este livrat cu ambalaj tip cutie cadou, care susține expunerea în retail sau oferirea ca cadou."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+            "contentHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:35.251Z",
+            "model": "deepseek-v4-flash"
+          },
+          "ro": {
+            "status": "ready",
+            "sourceHash": "e2991e713e20cd7d77f1ca30d9f8b776203314d81af42c6984d6b46d8d06cbe2",
+            "contentHash": "e1c75c3049f99da715df021f8baeb3e365d105d5b94a5b33ff7a4c65a6ccba5e",
+            "attempts": 1,
+            "updatedAt": "2026-12-19T18:03:29.163Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059329919",
+      "sourceId": "1602059329919",
+      "sourceFingerprint": "5af6dfd5c953363cc7bf7ad63316b60fe7c9ce29a1ebaceae5ac30a833a17dc2",
+      "locale": "ro",
+      "slug": "wholesale-colorful-enamel-cross-beaded-rosary-necklace-handmade-woven-vintage-fashion-jewelry-accessories",
+      "title": "Colier cu rozariu din mărgele cu cruce emailată",
+      "eyebrow": "Colier cu rozariu din mărgele cu cruce emailată",
+      "summary": "Un colier cu rozariu din mărgele de 22 de inchi, din aliaj de zinc, cu o cruce emailată colorată. Construcția țesută manual oferă fiecărei piese un aspect distinct, inspirat vintage. Potrivit pentru sortimente angro de bijuterii catolice și comerț cu amănuntul devoțional.",
+      "description": "Acest colier cu rozariu din mărgele măsoară 22 de inchi și este realizat din aliaj de zinc, cu o cruce emailată colorată. Mărgelele sunt țesute manual, rezultând un șir flexibil cu caracter de modă vintage. Piesa nu are pietre montate.\n\nColierul este conceput pentru vitrine de bijuterii religioase și sortimente de cadouri devoționale. Crucea emailată și lanțul din mărgele îl fac ușor de expus alături de alte stiluri de rozariu. Fiecare piesă este realizată manual, astfel încât ușoare variații ale țesăturii sunt normale.",
+      "catholicContext": "Rozariul este o rugăciune catolică centrată pe contemplarea evenimentelor din viața lui Isus Hristos și a Fecioarei Maria.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Rozarii catolice",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAFQTMb-AOXiPwuEY8CEiytm",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H008b77bb508f45beb38a3031962dca04e.webp",
+      "imageAlt": "Colier cu rozariu din mărgele cu cruce emailată",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H008b77bb508f45beb38a3031962dca04e.webp",
+          "alt": "Colier cu rozariu din mărgele cu cruce emailată"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7efc56eeede845b6b6fed0e4d672f552q.webp",
+          "alt": "Colier cu rozariu din mărgele cu cruce emailată"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb475e8e289144af9b7754fd403d1023aV.webp",
+          "alt": "Colier cu rozariu din mărgele cu cruce emailată"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H453af3b468d042cc91632cdfe815fdc8T.webp",
+          "alt": "Colier cu rozariu din mărgele cu cruce emailată"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd138c16f342d4fa286cea559840b8640C.webp",
+          "alt": "Colier cu rozariu din mărgele cu cruce emailată"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "Lungime colier din mărgele de 22 de inchi",
+        "Construcție din metal aliaj de zinc",
+        "Accent cu cruce emailată colorată",
+        "Lanț din mărgele țesut manual",
+        "Fără pietre montate în design"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aliaj de zinc"
+        },
+        {
+          "name": "Piatra principală",
+          "value": "Niciuna"
+        },
+        {
+          "name": "Tip de colier",
+          "value": "Colier din mărgele"
+        },
+        {
+          "name": "Tip de lanț",
+          "value": "Mărgele"
+        },
+        {
+          "name": "Lungime",
+          "value": "22 de inchi"
+        },
+        {
+          "name": "Stil",
+          "value": "Religios"
+        },
+        {
+          "name": "Locul de origine",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "Brand",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [
+        "Sortimente de rozarii pentru magazine de cadouri catolice",
+        "Vitrine de comerț cu amănuntul pentru bijuterii devoționale",
+        "Comenzi angro de bijuterii religioase",
+        "Merchandising pentru accesorii de modă vintage"
+      ],
+      "faq": [
+        {
+          "question": "Care este lungimea colierului?",
+          "answer": "Colierul are o lungime de 22 de inchi."
+        },
+        {
+          "question": "Ce materiale sunt folosite?",
+          "answer": "Colierul este realizat din aliaj de zinc, cu o cruce emailată colorată. Piesa nu are pietre montate."
+        },
+        {
+          "question": "Lucrul cu mărgele este realizat manual?",
+          "answer": "Da, lanțul din mărgele este țesut manual, astfel încât pot apărea ușoare variații ale țesăturii de la o piesă la alta."
+        }
+      ],
+      "pricing": {
+        "price": "5.24",
+        "regularPrice": "5.24",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.79",
+          "max": "5.24"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Colier cu rozariu din mărgele cu cruce emailată",
+          "description": "Un colier cu rozariu din mărgele de 22 de inchi, din aliaj de zinc, cu o cruce emailată colorată. Construcția țesută manual oferă fiecărei piese un aspect distinct, inspirat vintage. Potrivit pentru sortimente angro de bijuterii catolice și comerț cu amănuntul devoțional.",
+          "sku": "ALI-AAFQTMb-AOXiPwuEY8CEiytm",
+          "image": [
+            "https://sc04.alicdn.com/kf/H008b77bb508f45beb38a3031962dca04e.png",
+            "https://sc04.alicdn.com/kf/H7efc56eeede845b6b6fed0e4d672f552q.jpg",
+            "https://sc04.alicdn.com/kf/Hb475e8e289144af9b7754fd403d1023aV.jpg",
+            "https://sc04.alicdn.com/kf/H453af3b468d042cc91632cdfe815fdc8T.jpg",
+            "https://sc04.alicdn.com/kf/Hd138c16f342d4fa286cea559840b8640C.jpg"
+          ],
+          "category": "Rozarii catolice",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Aliaj de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Piatra principală",
+              "value": "Niciuna"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tip de colier",
+              "value": "Colier din mărgele"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tip de lanț",
+              "value": "Mărgele"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lungime",
+              "value": "22 de inchi"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Stil",
+              "value": "Religios"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Locul de origine",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Brand",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "5.24",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.79",
+              "maxPrice": "5.24",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Care este lungimea colierului?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Colierul are o lungime de 22 de inchi."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ce materiale sunt folosite?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Colierul este realizat din aliaj de zinc, cu o cruce emailată colorată. Piesa nu are pietre montate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Lucrul cu mărgele este realizat manual?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da, lanțul din mărgele este țesut manual, astfel încât pot apărea ușoare variații ale țesăturii de la o piesă la alta."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+            "contentHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:38.972Z",
+            "model": "deepseek-v4-flash"
+          },
+          "ro": {
+            "status": "ready",
+            "sourceHash": "000e538b0f7ad024329aef05a2d1a95ade1663286b181705f35c68bd33619b20",
+            "contentHash": "0403b040ff93823c35e2b702dc94b9362cbf0e072595d8be69029dc5915d936e",
+            "attempts": 1,
+            "updatedAt": "2026-12-19T18:03:32.670Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059398489",
+      "sourceId": "1602059398489",
+      "sourceFingerprint": "fb925602537ad522a6bdc8cec7176dfd918f7afd38857fcac4aa7f1803241d0f",
+      "locale": "ro",
+      "slug": "wholesale-zinc-alloy-three-way-bent-tube-connector-charm-bracelet-pendant-diy-jewelry-making-accessories",
+      "title": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții",
+      "eyebrow": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții pentru bijuterii DIY",
+      "summary": "Un conector din aliaj de zinc cu tub îndoit în trei direcții pentru confecționarea bijuteriilor DIY. Conectorul unește șnururi sau farmece la o joncțiune de tub îndoit și este oferit în două variante aurii și trei argintii, oferind cumpărătorilor en-gros cinci opțiuni pentru proiecte de brățări și pandantive.",
+      "description": "Acest conector cu tub îndoit în trei direcții este o componentă pentru confecționarea bijuteriilor din aliaj de zinc, furnizată într-o singură variantă compactă. Funcționează ca farmec de joncțiune unde pot întâlni până la trei elemente, fiind util la asamblarea brățărilor cu mai multe șnururi sau a grupurilor de pandantive.\n\nConectorul este disponibil în cinci variante: Gold-1, Gold-2, Silver-1, Silver-2 și Silver-3. Deoarece diferențele dintre aceste variante nu sunt specificate, cumpărătorii pot compara opțiunile de finisaj după codul variantei, nu după o placare, dimensiune sau formă presupusă.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accesorii",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H48014b4fac9b45118d328fe1f10452dek.webp",
+      "imageAlt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H48014b4fac9b45118d328fe1f10452dek.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hdd8ac5e02f1845b29cffb6109cb1cd75x.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H13524560383541ae94287cc130fa5d6bP.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd69c91aa81424000b2efe7558839b81eW.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H47fb86f040c4417e9fa9d3988bfbfea23.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H67aeb0ee49ff4d8d9514530511ae4592A.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4d2f8608d93a4b5982b043719b78423eJ.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții - silver-3",
+          "label": "silver-3",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3f00260c34904bfbb8fafb5419cc82d77.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții - silver-2",
+          "label": "silver-2",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1a3f27771cc84ff4b87bccfcf4cde115c.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții - silver-1",
+          "label": "silver-1",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1631aa00490648d898158df0b64bb200Z.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții - gold-2",
+          "label": "gold-2",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5831b57d1ed24982a64735f0cdbdc5deT.webp",
+          "alt": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții - gold-1",
+          "label": "gold-1",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA-V--1"
+        }
+      ],
+      "accent": "#6d7887",
+      "features": [
+        "Construcție din aliaj de zinc",
+        "Format de conector cu tub îndoit în trei direcții",
+        "Componentă de tip joncțiune pentru asamblarea bijuteriilor DIY",
+        "Cinci variante disponibile: Gold-1, Gold-2, Silver-1, Silver-2 și Silver-3",
+        "Potrivit pentru furnizarea en-gros de materiale pentru confecționarea bijuteriilor"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aliaj de zinc"
+        },
+        {
+          "name": "Tip de componentă",
+          "value": "Conector farmece cu tub îndoit în trei direcții"
+        },
+        {
+          "name": "Utilizare prevăzută",
+          "value": "Confecționarea bijuteriilor DIY"
+        },
+        {
+          "name": "Variante disponibile",
+          "value": "Gold-1, Gold-2, Silver-1, Silver-2, Silver-3"
+        }
+      ],
+      "applications": [
+        "Confecționarea brățărilor",
+        "Asamblarea pandantivelor",
+        "Proiecte de confecționare a bijuteriilor DIY",
+        "Conexiuni între mai multe elemente farmece"
+      ],
+      "faq": [
+        {
+          "question": "Din ce este făcut acest conector?",
+          "answer": "Acest conector farmece cu tub îndoit în trei direcții este făcut din aliaj de zinc."
+        },
+        {
+          "question": "Ce variante sunt disponibile?",
+          "answer": "Conectorul este oferit în cinci variante: Gold-1, Gold-2, Silver-1, Silver-2 și Silver-3."
+        },
+        {
+          "question": "Pentru ce utilizare în confecționarea bijuteriilor este destinat acest conector?",
+          "answer": "Este conceput ca accesoriu pentru confecționarea bijuteriilor DIY, pentru conectarea elementelor în proiecte de brățări și pandantive."
+        }
+      ],
+      "pricing": {
+        "price": "0.05",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.02",
+          "max": "0.05"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Conector farmece din aliaj de zinc cu tub îndoit în trei direcții",
+          "description": "Un conector din aliaj de zinc cu tub îndoit în trei direcții pentru confecționarea bijuteriilor DIY. Conectorul unește șnururi sau farmece la o joncțiune de tub îndoit și este oferit în două variante aurii și trei argintii, oferind cumpărătorilor en-gros cinci opțiuni pentru proiecte de brățări și pandantive.",
+          "sku": "ALI-AAEjTMb-AOXiPwuEY8CEiCdA",
+          "image": [
+            "https://sc04.alicdn.com/kf/H48014b4fac9b45118d328fe1f10452dek.jpg",
+            "https://sc04.alicdn.com/kf/Hdd8ac5e02f1845b29cffb6109cb1cd75x.jpg",
+            "https://sc04.alicdn.com/kf/H13524560383541ae94287cc130fa5d6bP.jpg",
+            "https://sc04.alicdn.com/kf/Hd69c91aa81424000b2efe7558839b81eW.jpg",
+            "https://sc04.alicdn.com/kf/H47fb86f040c4417e9fa9d3988bfbfea23.jpg",
+            "https://sc04.alicdn.com/kf/H67aeb0ee49ff4d8d9514530511ae4592A.jpg"
+          ],
+          "category": "Accesorii",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Aliaj de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tip de componentă",
+              "value": "Conector farmece cu tub îndoit în trei direcții"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Utilizare prevăzută",
+              "value": "Confecționarea bijuteriilor DIY"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variante disponibile",
+              "value": "Gold-1, Gold-2, Silver-1, Silver-2, Silver-3"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.05",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.02",
+              "maxPrice": "0.05",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Din ce este făcut acest conector?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Acest conector farmece cu tub îndoit în trei direcții este făcut din aliaj de zinc."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ce variante sunt disponibile?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Conectorul este oferit în cinci variante: Gold-1, Gold-2, Silver-1, Silver-2 și Silver-3."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Pentru ce utilizare în confecționarea bijuteriilor este destinat acest conector?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Este conceput ca accesoriu pentru confecționarea bijuteriilor DIY, pentru conectarea elementelor în proiecte de brățări și pandantive."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+            "contentHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:38.678Z",
+            "model": "deepseek-v4-flash"
+          },
+          "ro": {
+            "status": "ready",
+            "sourceHash": "571fcc9b467c025e494647eb9c2787b4784235d131f441b2aad01640acaec8d0",
+            "contentHash": "87d019533245e9c20126b7b77c8f29d39b88533ea30cb38a2515d2f19ac4fc1a",
+            "attempts": 1,
+            "updatedAt": "2026-12-19T18:03:36.295Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602059473054",
+      "sourceId": "1602059473054",
+      "sourceFingerprint": "22739eb4ebd9e05275d787210f0406c83f04970bcd571b7b32ff01f29abaa112",
+      "locale": "ro",
+      "slug": "wholesale-silicone-catholic-religious-keychain-charm-christian-gift-key-ring-bag-keychain-holiday-souvenir-accessories",
+      "title": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate",
+      "eyebrow": "Cercel tip breloc din silicon cu tematică religioasă catolică",
+      "summary": "Cercei tip breloc din silicon cu tematică religioasă catolică, în patru variante colorate, fiecare conceput pentru a se atașa de inele de chei sau fermoare de genți. Un format compact de cercel potrivit pentru standuri de suveniruri, seturi cadou și pachete retail cu culori mixte pentru magazine creștine și tarabe de evenimente.",
+      "description": "Acești cercei tip breloc din silicon cu tematică religioasă catolică oferă cumpărătorilor un format mic și colorat de cercel care funcționează bine în standuri de impuls și seturi cadou cu culori mixte. Fiecare piesă se atașează de un inel de chei sau de fermoarul unei genți, astfel încât cerceiul poate fi purtat pe chei, rucsacuri sau mânere de tote bag.\n\nSunt oferite patru variante: colorful-1, colorful-2, colorful-3 și colorful-4. Cumpărătorii pot comanda o singură variantă de culoare pentru o temă concentrată sau pot combina toate cele patru pentru a crea o prezentare variată. Construcția din silicon menține cerceiul ușor pentru utilizare ca pandantiv.\n\nModelele de cercel sunt potrivite pentru rafturi de cadouri creștine, standuri de suveniruri și mese de aprovizionare pentru evenimente bisericești. Confirmați designul pentru fiecare număr de variantă înainte de comandă.",
+      "catholicContext": "Pietatea populară catolică include articole de devoțiune precum medalii și cercei care însoțesc credința de zi cu zi, deși un articol retail neconsacrat nu este un sacramental și nu are niciun efect spiritual promis.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "83",
+          "name": "Brelocuri",
+          "slug": "keychains"
+        }
+      ],
+      "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H925d416cdf484abda881dd6ac9b9f2a7B.webp",
+      "imageAlt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H925d416cdf484abda881dd6ac9b9f2a7B.webp",
+          "alt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H60d3e38b60584ef59559b9add91add20d.webp",
+          "alt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd3103b3e408b43a0a7b8ff7e7993a4e1E.webp",
+          "alt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a48d50d835f4b198965e5c0f27a7ef1B.webp",
+          "alt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hc2f7a807c2404dafb4b85805f69b6708A.webp",
+          "alt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd8912cc86cba432e8ba2aa716d943af6C.webp",
+          "alt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate - colorful-1",
+          "label": "colorful-1",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8f93a6b135774bb48651bf97bada0bb02.webp",
+          "alt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate - colorful-4",
+          "label": "colorful-4",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H434b41c2f764423fa8f959e8a73d9b712.webp",
+          "alt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate - colorful-3",
+          "label": "colorful-3",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H16006d5aba794afeaeb5e80b8107a1d6y.webp",
+          "alt": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate - colorful-2",
+          "label": "colorful-2",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH-V--2"
+        }
+      ],
+      "accent": "#8b6b4a",
+      "features": [
+        "Construcție din silicon",
+        "Se potrivește pe inele de chei și fermoare de genți",
+        "Patru variante colorate: colorful-1, colorful-2, colorful-3 și colorful-4",
+        "Motiv de cercel religios catolic, conform descrierii produsului",
+        "Format compact de pandantiv pentru chei și genți",
+        "Suficient de ușor pentru purtare zilnică"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Silicon"
+        },
+        {
+          "name": "Tip de produs",
+          "value": "Cercel tip breloc"
+        },
+        {
+          "name": "Mod de atașare",
+          "value": "Inel de chei sau fermoar de geantă"
+        },
+        {
+          "name": "Variante",
+          "value": "colorful-1, colorful-2, colorful-3, colorful-4"
+        },
+        {
+          "name": "Categorie",
+          "value": "Brelocuri"
+        }
+      ],
+      "applications": [
+        "Cercel pentru inel de chei",
+        "Cercel pentru fermoarul genții sau rucsacului",
+        "Asortiment pentru stand de cadouri creștine",
+        "Stand de suveniruri de sărbători"
+      ],
+      "faq": [
+        {
+          "question": "Care sunt cele patru variante?",
+          "answer": "Variantele sunt colorful-1, colorful-2, colorful-3 și colorful-4; confirmați designul atribuit fiecărui număr de variantă înainte de comandă."
+        },
+        {
+          "question": "Din ce material este făcut cerceiul?",
+          "answer": "Descrierea produsului specifică siliconul pentru cercel."
+        },
+        {
+          "question": "Unde poate fi atașat cerceiul?",
+          "answer": "Cerceiul este conceput pentru a se atașa de un inel de chei sau de fermoarul unei genți."
+        }
+      ],
+      "pricing": {
+        "price": "0.81",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.59",
+          "max": "0.81"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Cercei tip breloc din silicon cu tematică religioasă catolică, 4 variante colorate",
+          "description": "Cercei tip breloc din silicon cu tematică religioasă catolică, în patru variante colorate, fiecare conceput pentru a se atașa de inele de chei sau fermoare de genți. Un format compact de cercel potrivit pentru standuri de suveniruri, seturi cadou și pachete retail cu culori mixte pentru magazine creștine și tarabe de evenimente.",
+          "sku": "ALI-AAGeTMb-AOXiPwuEY8CEidqH",
+          "image": [
+            "https://sc04.alicdn.com/kf/H925d416cdf484abda881dd6ac9b9f2a7B.jpg",
+            "https://sc04.alicdn.com/kf/H60d3e38b60584ef59559b9add91add20d.jpg",
+            "https://sc04.alicdn.com/kf/Hd3103b3e408b43a0a7b8ff7e7993a4e1E.jpg",
+            "https://sc04.alicdn.com/kf/H5a48d50d835f4b198965e5c0f27a7ef1B.jpg",
+            "https://sc04.alicdn.com/kf/Hc2f7a807c2404dafb4b85805f69b6708A.jpg"
+          ],
+          "category": "Brelocuri",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Silicon"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tip de produs",
+              "value": "Cercel tip breloc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Mod de atașare",
+              "value": "Inel de chei sau fermoar de geantă"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variante",
+              "value": "colorful-1, colorful-2, colorful-3, colorful-4"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Categorie",
+              "value": "Brelocuri"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.81",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.59",
+              "maxPrice": "0.81",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Care sunt cele patru variante?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Variantele sunt colorful-1, colorful-2, colorful-3 și colorful-4; confirmați designul atribuit fiecărui număr de variantă înainte de comandă."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Din ce material este făcut cerceiul?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Descrierea produsului specifică siliconul pentru cercel."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Unde poate fi atașat cerceiul?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cerceiul este conceput pentru a se atașa de un inel de chei sau de fermoarul unei genți."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+            "contentHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+            "attempts": 0,
+            "updatedAt": "2026-12-19T17:58:35.429Z",
+            "model": "deepseek-v4-flash"
+          },
+          "ro": {
+            "status": "ready",
+            "sourceHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
+            "contentHash": "2ceb410a79830b0dc78d0003011c4ef4cb04c98ba907bf041a29114bb0822158",
+            "attempts": 1,
+            "updatedAt": "2026-12-19T18:03:40.868Z",
             "model": "deepseek-v4-flash"
           }
         }
