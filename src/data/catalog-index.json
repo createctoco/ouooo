@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "synchronized_at": "2026-12-20T18:01:21.796Z",
-  "sync_cursor": "2026-12-19T17:58:23.389Z",
+  "synchronized_at": "2026-12-21T21:54:03.969Z",
+  "sync_cursor": "2026-12-21T21:53:29.479Z",
   "sync_mode": "incremental",
   "modified_after": null,
-  "changed_products": 0,
+  "changed_products": 2,
   "deleted_products": 0,
-  "changed_source_ids": [],
+  "changed_source_ids": ["1602061262171", "1601768518509"],
   "deleted_source_ids": [],
-  "source_total": 1141,
-  "total": 1141,
+  "source_total": 1143,
+  "total": 1143,
   "queue": {
     "batchSize": 10,
-    "processedThisRun": 0,
+    "processedThisRun": 2,
     "remaining": 0
   },
   "products": [
@@ -360592,6 +360592,445 @@
           "image": {
             "url": "https://mecrt.com/wp-content/uploads/2026/12/H16006d5aba794afeaeb5e80b8107a1d6y.webp",
             "source_url": "https://sc04.alicdn.com/kf/H16006d5aba794afeaeb5e80b8107a1d6y.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "wp_id": 19811,
+      "source_id": "1602061262171",
+      "source_plain_id": "1602061262171",
+      "sku": "ALI-AAH5TMb-AOXiPwuEY8CE7JdC",
+      "slug": "wholesale-zinc-alloy-silver-color-portrait-relief-pendant-charm-vintage-jewelry-accessories-necklace-pendant-cross-border-hot",
+      "title": "Wholesale Zinc Alloy Silver Color Portrait Relief Pendant Charm Vintage Jewelry Accessories Necklace Pendant Cross Border Hot",
+      "status": "publish",
+      "product_type": "simple",
+      "url": "https://mecrt.com/product/wholesale-zinc-alloy-silver-color-portrait-relief-pendant-charm-vintage-jewelry-accessories-necklace-pendant-cross-border-hot/",
+      "modified_at": "2026-12-20T18:50:55+00:00",
+      "source_modified_at": "2026-12-21 00:44:25",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Accessories",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Jewelry Main Material",
+          "slug": "jewelry-main-material",
+          "values": ["Alloy"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Pendants or Charms Type",
+          "slug": "pendants-or-charms-type",
+          "values": ["Themed Pendants"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Gender",
+          "slug": "gender",
+          "values": ["Women's", "Men's", "Unisex"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Main Stone",
+          "slug": "main-stone",
+          "values": ["None"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Occasion",
+          "slug": "occasion",
+          "values": ["Engagement", "Gift", "Wedding", "Anniversary", "Party"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Style",
+          "slug": "style",
+          "values": ["Religious"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Place of Origin",
+          "slug": "place-of-origin",
+          "values": ["CN;ZHE"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Brand Name",
+          "slug": "brand-name",
+          "values": ["Mecrt"],
+          "variation": false,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "0.15",
+        "price": "0.15",
+        "tiers": [
+          {
+            "start_quantity": "100",
+            "price": "0.15",
+            "source_sku_id": "110180135338"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "0.12",
+            "source_sku_id": "110180135338"
+          },
+          {
+            "start_quantity": "12000",
+            "price": "0.11",
+            "source_sku_id": "110180135338"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19812,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H86259b6bc9404cc58f818c3117f3b2b0C.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H86259b6bc9404cc58f818c3117f3b2b0C.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19813,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H033d1ad3584a485f81b01ec58906577fO.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H033d1ad3584a485f81b01ec58906577fO.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19814,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf16bdb05ccf3412b92cc47215d9c1fa7X.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hf16bdb05ccf3412b92cc47215d9c1fa7X.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19815,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H82479d5487a54b338009086d1f90218ct.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H82479d5487a54b338009086d1f90218ct.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19816,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd0112c1ec3eb432e9b790aa041450118F.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hd0112c1ec3eb432e9b790aa041450118F.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Wholesale-Zinc-Alloy-Silver-Color-Portrait_1602061262171.html",
+        "group_id": "941222969",
+        "category_id": "201642003",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/H86259b6bc9404cc58f818c3117f3b2b0C.png",
+          "https://sc04.alicdn.com/kf/H033d1ad3584a485f81b01ec58906577fO.jpg",
+          "https://sc04.alicdn.com/kf/Hf16bdb05ccf3412b92cc47215d9c1fa7X.jpg",
+          "https://sc04.alicdn.com/kf/H82479d5487a54b338009086d1f90218ct.png",
+          "https://sc04.alicdn.com/kf/Hd0112c1ec3eb432e9b790aa041450118F.jpg"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/H57aea2ff0be449eca4dd6bf247c828f5a.jpg",
+          "https://sc04.alicdn.com/kf/H853e10a161fe47f6a110afa07f054eear.jpg"
+        ]
+      },
+      "variations": []
+    },
+    {
+      "wp_id": 19817,
+      "source_id": "1601768518509",
+      "source_plain_id": "1601768518509",
+      "sku": "ALI-AAFFTMb-AOXiPwuEY8F2cbl0",
+      "slug": "hot-exotic-hollow-cross-stainless-steel-unisex-easter-holiday-jewelry-ring",
+      "title": "Hot Exotic Hollow Cross Stainless Steel Unisex Easter Holiday Jewelry Ring",
+      "status": "publish",
+      "product_type": "variable",
+      "url": "https://mecrt.com/product/hot-exotic-hollow-cross-stainless-steel-unisex-easter-holiday-jewelry-ring/",
+      "modified_at": "2026-12-20T18:50:55+00:00",
+      "source_modified_at": "2026-12-20 21:52:17",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 161,
+          "name": "Rings",
+          "slug": "rings"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Variant",
+          "slug": "pa_variant",
+          "values": ["Golden", "Black", "Silver"],
+          "variation": true,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "",
+        "price": "0.44",
+        "tiers": [
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737139"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737141"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737140"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737143"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737142"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.44",
+            "source_sku_id": "108173737145"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737144"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.44",
+            "source_sku_id": "108173737147"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.44",
+            "source_sku_id": "108173737146"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.44",
+            "source_sku_id": "108173737149"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.44",
+            "source_sku_id": "108173737148"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737151"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.44",
+            "source_sku_id": "108173737150"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737153"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737152"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737155"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737154"
+          },
+          {
+            "start_quantity": "-1",
+            "price": "0.51",
+            "source_sku_id": "108173737156"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19824,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H01e1dac4f02d418c989ac2bc870262b5R.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H01e1dac4f02d418c989ac2bc870262b5R.png",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 19825,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha11af1ab9eec4ee8bb8f539b3a593d72I.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Ha11af1ab9eec4ee8bb8f539b3a593d72I.png",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 19826,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd6b24c79028346838fb7dbcb2a92476ep.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hd6b24c79028346838fb7dbcb2a92476ep.png",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 19827,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He18c303946154e8782c49a0e51ef5842H.webp",
+          "source_url": "https://sc04.alicdn.com/kf/He18c303946154e8782c49a0e51ef5842H.png",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 19828,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hbb0c5a1d751949a0a0e83c95ccd32e15W.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hbb0c5a1d751949a0a0e83c95ccd32e15W.png",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Hot-Exotic-Hollow-Cross-Stainless-Steel_1601768518509.html",
+        "group_id": "942768163",
+        "category_id": "201650701",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/H01e1dac4f02d418c989ac2bc870262b5R.png",
+          "https://sc04.alicdn.com/kf/Ha11af1ab9eec4ee8bb8f539b3a593d72I.png",
+          "https://sc04.alicdn.com/kf/Hd6b24c79028346838fb7dbcb2a92476ep.png",
+          "https://sc04.alicdn.com/kf/He18c303946154e8782c49a0e51ef5842H.png",
+          "https://sc04.alicdn.com/kf/Hbb0c5a1d751949a0a0e83c95ccd32e15W.png"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/H222434827a554133b1539915b2d13359Y.png",
+          "https://sc04.alicdn.com/kf/H7f0b753f3462488bbf47f9f0aa7736e6t.png",
+          "https://sc04.alicdn.com/kf/H6c8f0589e49c4939b1ce8fae7cc6142bJ.png",
+          "https://sc04.alicdn.com/kf/H1277d1578b6442b79d72c0c6ffee4094Y.png",
+          "https://sc04.alicdn.com/kf/H26b8b1bebbf1476db39c59cc701bf471B.png",
+          "https://sc04.alicdn.com/kf/H4fb70389b87641e6811c39b2393c3ee1U.png",
+          "https://sc04.alicdn.com/kf/H1bd2e7765afc4660a4a55b701ba1782dR.png",
+          "https://sc04.alicdn.com/kf/He3585f3b8d2244e9866900ca4ae2113es.png",
+          "https://sc04.alicdn.com/kf/H358421654e7d4e2699bf008583c2c36ak.png",
+          "https://sc04.alicdn.com/kf/H63f86e971882463d8dc2bd369e6a0888a.png",
+          "https://sc04.alicdn.com/kf/H776b763a50e345e3b0a613f840824de92.png"
+        ]
+      },
+      "variations": [
+        {
+          "wp_id": 19821,
+          "sku": "ALI-AAFFTMb-AOXiPwuEY8F2cbl0-V--1",
+          "source_sku_id": "108173737139",
+          "source_variant_value_id": "-1",
+          "attributes": {
+            "pa_variant": "golden"
+          },
+          "regular_price": "0.51",
+          "price": "0.51",
+          "price_tiers": [
+            {
+              "start_quantity": "-1",
+              "price": "0.51",
+              "source_sku_id": "108173737139"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/H00d8e5f029ef4bb18ed778a9db46df512.webp",
+            "source_url": "https://sc04.alicdn.com/kf/H00d8e5f029ef4bb18ed778a9db46df512.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "wp_id": 19822,
+          "sku": "ALI-AAFFTMb-AOXiPwuEY8F2cbl0-V--2",
+          "source_sku_id": "108173737145",
+          "source_variant_value_id": "-2",
+          "attributes": {
+            "pa_variant": "silver"
+          },
+          "regular_price": "0.44",
+          "price": "0.44",
+          "price_tiers": [
+            {
+              "start_quantity": "-1",
+              "price": "0.44",
+              "source_sku_id": "108173737145"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/H3c0482090b5a4f388f8d7d829296bd6c2.webp",
+            "source_url": "https://sc04.alicdn.com/kf/H3c0482090b5a4f388f8d7d829296bd6c2.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "wp_id": 19823,
+          "sku": "ALI-AAFFTMb-AOXiPwuEY8F2cbl0-V--3",
+          "source_sku_id": "108173737151",
+          "source_variant_value_id": "-3",
+          "attributes": {
+            "pa_variant": "black"
+          },
+          "regular_price": "0.51",
+          "price": "0.51",
+          "price_tiers": [
+            {
+              "start_quantity": "-1",
+              "price": "0.51",
+              "source_sku_id": "108173737151"
+            }
+          ],
+          "image": {
+            "url": "https://mecrt.com/wp-content/uploads/2026/12/H7f6e549eea0e42c8a65601120ac24039x.webp",
+            "source_url": "https://sc04.alicdn.com/kf/H7f6e549eea0e42c8a65601120ac24039x.jpg",
             "alt": ""
           }
         }

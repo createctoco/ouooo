@@ -1,12 +1,15 @@
 {
   "schemaVersion": 3,
   "locale": "en",
-  "generatedAt": "2026-12-20T18:01:23.374Z",
+  "generatedAt": "2026-12-21T21:53:41.520Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-19T17:58:23.389Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602061262171",
+      "1601768518509"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -17,7 +20,7 @@
     ]
   },
   "enrichmentSummary": {
-    "generated": 0,
+    "generated": 2,
     "reused": 1141,
     "source_fallback": 0
   },
@@ -260108,6 +260111,463 @@
             "contentHash": "7dd107ed9a1dde6e955dcc4af555afa131f3ec5b26c674b2f484d79555da9ad4",
             "attempts": 0,
             "updatedAt": "2026-12-19T17:58:35.429Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602061262171",
+      "sourceId": "1602061262171",
+      "sourceFingerprint": "0774d05304ee2d9939dcb3eb33ae45fab27f8758dd8e8f4cd9eeb6a721cc62d1",
+      "locale": "en",
+      "slug": "wholesale-zinc-alloy-silver-color-portrait-relief-pendant-charm-vintage-jewelry-accessories-necklace-pendant-cross-border-hot",
+      "title": "Silver-Tone Zinc Alloy Portrait Relief Cross Pendant Charm",
+      "eyebrow": "zinc alloy silver-tone portrait relief pendant charm",
+      "summary": "This silver-tone zinc alloy pendant charm features a portrait relief and cross motif in a vintage style. Designed as a themed pendant for women, men, and unisex jewelry, it suits necklaces, bracelets, and gift projects. The alloy construction contains no main stone, giving the piece a clean metal finish.",
+      "description": "A sculpted portrait relief and cross motif define this silver-tone pendant charm. The vintage-style treatment gives the metal a softened, collectible look that works with both simple chains and layered necklace designs. Made from zinc alloy with no main stone, the charm keeps its detail in the metalwork rather than added settings. The unisex design makes it suitable for women's and men's jewelry, and the religious style places it within devotional-themed accessories.",
+      "catholicContext": "The pendant is styled as religious jewelry and features a cross, a devotional symbol in Catholic tradition; it is not described as a crucifix.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accessories",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAH5TMb-AOXiPwuEY8CE7JdC",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H86259b6bc9404cc58f818c3117f3b2b0C.webp",
+      "imageAlt": "Silver-Tone Zinc Alloy Portrait Relief Cross Pendant Charm",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H86259b6bc9404cc58f818c3117f3b2b0C.webp",
+          "alt": "Silver-Tone Zinc Alloy Portrait Relief Cross Pendant Charm"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H033d1ad3584a485f81b01ec58906577fO.webp",
+          "alt": "Silver-Tone Zinc Alloy Portrait Relief Cross Pendant Charm"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf16bdb05ccf3412b92cc47215d9c1fa7X.webp",
+          "alt": "Silver-Tone Zinc Alloy Portrait Relief Cross Pendant Charm"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H82479d5487a54b338009086d1f90218ct.webp",
+          "alt": "Silver-Tone Zinc Alloy Portrait Relief Cross Pendant Charm"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd0112c1ec3eb432e9b790aa041450118F.webp",
+          "alt": "Silver-Tone Zinc Alloy Portrait Relief Cross Pendant Charm"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6f7c72",
+      "features": [
+        "Zinc alloy construction with a silver-tone finish",
+        "Portrait relief and cross motif",
+        "Vintage-style themed pendant",
+        "Unisex design for women and men",
+        "No main stone"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Zinc alloy"
+        },
+        {
+          "name": "Color",
+          "value": "Silver-tone"
+        },
+        {
+          "name": "Pendant type",
+          "value": "Themed pendant charm"
+        },
+        {
+          "name": "Motif",
+          "value": "Portrait relief with cross"
+        },
+        {
+          "name": "Style",
+          "value": "Religious, vintage"
+        },
+        {
+          "name": "Gender",
+          "value": "Women's, men's, unisex"
+        },
+        {
+          "name": "Main stone",
+          "value": "None"
+        },
+        {
+          "name": "Brand",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [
+        "Necklace pendants",
+        "Bracelet charms",
+        "Religious-themed jewelry making",
+        "Gift and occasion jewelry"
+      ],
+      "faq": [
+        {
+          "question": "What material is the pendant charm made from?",
+          "answer": "The pendant charm is made from zinc alloy with a silver-tone finish and contains no main stone."
+        },
+        {
+          "question": "What design does the charm feature?",
+          "answer": "The charm features a portrait relief and cross motif in a vintage religious style."
+        },
+        {
+          "question": "Is the pendant suitable for both men and women?",
+          "answer": "Yes, the pendant is listed as a unisex design suitable for women's and men's jewelry."
+        }
+      ],
+      "pricing": {
+        "price": "0.15",
+        "regularPrice": "0.15",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.11",
+          "max": "0.15"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Silver-Tone Zinc Alloy Portrait Relief Cross Pendant Charm",
+          "description": "Silver-tone zinc alloy portrait relief pendant charm with a cross motif. Vintage-style religious jewelry accessory for necklaces, bracelets, and gift making.",
+          "sku": "ALI-AAH5TMb-AOXiPwuEY8CE7JdC",
+          "image": [
+            "https://sc04.alicdn.com/kf/H86259b6bc9404cc58f818c3117f3b2b0C.png",
+            "https://sc04.alicdn.com/kf/H033d1ad3584a485f81b01ec58906577fO.jpg",
+            "https://sc04.alicdn.com/kf/Hf16bdb05ccf3412b92cc47215d9c1fa7X.jpg",
+            "https://sc04.alicdn.com/kf/H82479d5487a54b338009086d1f90218ct.png",
+            "https://sc04.alicdn.com/kf/Hd0112c1ec3eb432e9b790aa041450118F.jpg"
+          ],
+          "category": "Accessories",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Zinc alloy"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Color",
+              "value": "Silver-tone"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pendant type",
+              "value": "Themed pendant charm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Motif",
+              "value": "Portrait relief with cross"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religious, vintage"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Gender",
+              "value": "Women's, men's, unisex"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Main stone",
+              "value": "None"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Brand",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.15",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.11",
+              "maxPrice": "0.15",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What material is the pendant charm made from?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The pendant charm is made from zinc alloy with a silver-tone finish and contains no main stone."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What design does the charm feature?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The charm features a portrait relief and cross motif in a vintage religious style."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the pendant suitable for both men and women?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, the pendant is listed as a unisex design suitable for women's and men's jewelry."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "5cb7a439ceda101963d90ee1266edb32132215f7f710ada2cd6d7ce698c0ab0c",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "5cb7a439ceda101963d90ee1266edb32132215f7f710ada2cd6d7ce698c0ab0c",
+            "contentHash": "5cb7a439ceda101963d90ee1266edb32132215f7f710ada2cd6d7ce698c0ab0c",
+            "attempts": 0,
+            "updatedAt": "2026-12-21T21:53:40.770Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601768518509",
+      "sourceId": "1601768518509",
+      "sourceFingerprint": "651d2ec872ecc08b8128966108078d9247536add211983b128a24fa5bdb2c601",
+      "locale": "en",
+      "slug": "hot-exotic-hollow-cross-stainless-steel-unisex-easter-holiday-jewelry-ring",
+      "title": "Hollow Cross Stainless Steel Ring",
+      "eyebrow": "Hollow cross stainless steel ring",
+      "summary": "This stainless steel ring features a hollow cross design with an openwork structure. Available in golden, black, and silver finishes, the ring is unisex and suited to Easter and holiday jewelry assortments. Its open cross motif offers a lighter visual profile than solid cross bands.",
+      "description": "The hollow cross ring presents a cross motif with an open, cut-out structure rather than a solid face. The design is offered in three finishes: golden, black, and silver. As a unisex ring, it can be merchandised across men's and women's jewelry selections. The stainless steel construction distinguishes it from plated or base-metal alternatives. For buyers comparing cross rings, this piece combines an openwork cross shape with a choice of colorways, making it suitable for Easter and holiday jewelry programs.",
+      "catholicContext": "The cross is a central Christian symbol; this ring features a hollow cross design, but it is a plain cross, not a crucifix.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "161",
+          "name": "Rings",
+          "slug": "rings"
+        }
+      ],
+      "sku": "ALI-AAFFTMb-AOXiPwuEY8F2cbl0",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H01e1dac4f02d418c989ac2bc870262b5R.webp",
+      "imageAlt": "Hollow Cross Stainless Steel Ring",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H01e1dac4f02d418c989ac2bc870262b5R.webp",
+          "alt": "Hollow Cross Stainless Steel Ring"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha11af1ab9eec4ee8bb8f539b3a593d72I.webp",
+          "alt": "Hollow Cross Stainless Steel Ring"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd6b24c79028346838fb7dbcb2a92476ep.webp",
+          "alt": "Hollow Cross Stainless Steel Ring"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He18c303946154e8782c49a0e51ef5842H.webp",
+          "alt": "Hollow Cross Stainless Steel Ring"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hbb0c5a1d751949a0a0e83c95ccd32e15W.webp",
+          "alt": "Hollow Cross Stainless Steel Ring"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H00d8e5f029ef4bb18ed778a9db46df512.webp",
+          "alt": "Hollow Cross Stainless Steel Ring - golden",
+          "label": "golden",
+          "sku": "ALI-AAFFTMb-AOXiPwuEY8F2cbl0-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3c0482090b5a4f388f8d7d829296bd6c2.webp",
+          "alt": "Hollow Cross Stainless Steel Ring - silver",
+          "label": "silver",
+          "sku": "ALI-AAFFTMb-AOXiPwuEY8F2cbl0-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7f6e549eea0e42c8a65601120ac24039x.webp",
+          "alt": "Hollow Cross Stainless Steel Ring - black",
+          "label": "black",
+          "sku": "ALI-AAFFTMb-AOXiPwuEY8F2cbl0-V--3"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Hollow cross design with openwork structure",
+        "Stainless steel construction",
+        "Available in golden, black, and silver finishes",
+        "Unisex styling",
+        "Suited to Easter and holiday jewelry assortments"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Stainless steel"
+        },
+        {
+          "name": "Design",
+          "value": "Hollow cross"
+        },
+        {
+          "name": "Finishes",
+          "value": "Golden, black, silver"
+        },
+        {
+          "name": "Gender",
+          "value": "Unisex"
+        },
+        {
+          "name": "Product type",
+          "value": "Ring"
+        }
+      ],
+      "applications": [
+        "Easter jewelry assortments",
+        "Holiday jewelry displays",
+        "Unisex ring selections",
+        "Cross-themed jewelry merchandising"
+      ],
+      "faq": [
+        {
+          "question": "What finishes are available for the hollow cross ring?",
+          "answer": "The hollow cross ring is offered in golden, black, and silver finishes."
+        },
+        {
+          "question": "Is the hollow cross ring a crucifix?",
+          "answer": "No. The product facts describe a hollow cross design, not a crucifix with a corpus. The ring is a plain cross ring."
+        },
+        {
+          "question": "Is the hollow cross ring intended for a specific gender?",
+          "answer": "The ring is described as unisex, so it is not limited to men's or women's jewelry."
+        }
+      ],
+      "pricing": {
+        "price": "0.44",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.44",
+          "max": "0.51"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Hollow Cross Stainless Steel Ring",
+          "description": "Hollow cross stainless steel ring in golden, black, or silver finishes. A unisex cross ring with an openwork design, suited to Easter and holiday jewelry selections.",
+          "sku": "ALI-AAFFTMb-AOXiPwuEY8F2cbl0",
+          "image": [
+            "https://sc04.alicdn.com/kf/H01e1dac4f02d418c989ac2bc870262b5R.png",
+            "https://sc04.alicdn.com/kf/Ha11af1ab9eec4ee8bb8f539b3a593d72I.png",
+            "https://sc04.alicdn.com/kf/Hd6b24c79028346838fb7dbcb2a92476ep.png",
+            "https://sc04.alicdn.com/kf/He18c303946154e8782c49a0e51ef5842H.png",
+            "https://sc04.alicdn.com/kf/Hbb0c5a1d751949a0a0e83c95ccd32e15W.png"
+          ],
+          "category": "Rings",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Stainless steel"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Design",
+              "value": "Hollow cross"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Finishes",
+              "value": "Golden, black, silver"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Gender",
+              "value": "Unisex"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Product type",
+              "value": "Ring"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.44",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.44",
+              "maxPrice": "0.51",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What finishes are available for the hollow cross ring?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The hollow cross ring is offered in golden, black, and silver finishes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the hollow cross ring a crucifix?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. The product facts describe a hollow cross design, not a crucifix with a corpus. The ring is a plain cross ring."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the hollow cross ring intended for a specific gender?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The ring is described as unisex, so it is not limited to men's or women's jewelry."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "2c5400a5f1d0a3575730bdf7713bf8c830834e543ea5296a813ae99306bd5cf9",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "2c5400a5f1d0a3575730bdf7713bf8c830834e543ea5296a813ae99306bd5cf9",
+            "contentHash": "2c5400a5f1d0a3575730bdf7713bf8c830834e543ea5296a813ae99306bd5cf9",
+            "attempts": 0,
+            "updatedAt": "2026-12-21T21:53:40.559Z",
             "model": "deepseek-v4-flash"
           }
         }
