@@ -2,13 +2,17 @@
   "schemaVersion": 3,
   "locale": "fr",
   "sourceLocale": "en",
-  "sourceCatalogHash": "a5fd5b1891c4fdc064438c9e5926d61b6b986cf192a8a832112aa7726d2b0939",
-  "generatedAt": "2026-12-22T20:07:48.511Z",
+  "sourceCatalogHash": "114e57a05a6ddd96ea6313769b387eab35f3c3adc39e12cbb2fcbb1b7336394a",
+  "generatedAt": "2026-12-23T19:47:34.221Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-21T21:53:29.479Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602065711425",
+      "1602064092946",
+      "1602065621984"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +37,16 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1136,
+    "ready": 1139,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1136,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 3,
+    "generatedProductIds": [
+      "1602064092946",
+      "1602065711425",
+      "1602065621984"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 7,
     "dropped": 0,
@@ -266826,6 +266834,629 @@
             "contentHash": "1728595dc6bca903e25c46970e3be1ce476e06ae7ccb4e7f92f0b5aea972c81f",
             "attempts": 1,
             "updatedAt": "2026-12-21T21:55:43.621Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602064092946",
+      "sourceId": "1602064092946",
+      "sourceFingerprint": "53aa3520177d543231f1f1614fe8896ad6d0f0ba2bf3b5b729ffe6118d0db490",
+      "locale": "fr",
+      "slug": "wholesale-zinc-alloy-three-hole-connector-jewelry-findings-diy-rosary-necklace-bracelet-pendant-link-accessories",
+      "title": "Connecteur de bijoux pour chapelet à trois trous en alliage de zinc",
+      "eyebrow": "Connecteur de bijoux à trois trous en alliage de zinc",
+      "summary": "Pour les acheteurs qui assemblent des branches de chapelet ou des bijoux reliés, ce connecteur en alliage de zinc offre trois trous permettant de réunir plusieurs composants en un seul point de jonction. Il s'agit d'un type de connecteur de notre gamme d'accessoires de bijouterie, identifié par la marque OUOOO, avec une origine enregistrée en Chine, Zhejiang.",
+      "description": "Lorsqu'un design nécessite un point unique où trois éléments se rejoignent, ce connecteur à trois trous assure la jonction. Il est fabriqué en alliage de zinc et fourni comme accessoire de bijouterie dans la catégorie des connecteurs ; il convient donc à l'assemblage de branches plutôt qu'à la vente en tant que bijou fini.\n\nLe connecteur est référencé sous la marque OUOOO, avec un lieu d'origine enregistré comme CN;ZHE. Les acheteurs qui prévoient des branches de chapelet ou des colliers et bracelets reliés peuvent l'associer à une chaîne, un fil métallique ou d'autres accessoires ; le diamètre précis des trous, la finition et les quantités par lot ne sont pas indiqués dans la fiche produit actuelle, il convient donc de confirmer ces détails avant de commander.",
+      "catholicContext": "Le chapelet est une prière catholique centrée sur la contemplation des événements de la vie de Jésus-Christ et de la Vierge Marie, et les fabricants de chapelets utilisent des accessoires comme ces connecteurs pour joindre les composants des grains de prière.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accessoires",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAHUTMb-AOXiPwuEY8CE0EUL",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H83028bbb8ad0491f8af3e58514348aa2d.webp",
+      "imageAlt": "Connecteur de bijoux pour chapelet à trois trous en alliage de zinc",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H83028bbb8ad0491f8af3e58514348aa2d.webp",
+          "alt": "Connecteur de bijoux pour chapelet à trois trous en alliage de zinc"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb2c8739697a24f0e815795b129216e4bb.webp",
+          "alt": "Connecteur de bijoux pour chapelet à trois trous en alliage de zinc"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a69dcd4afb041389b435c98d0142447s.webp",
+          "alt": "Connecteur de bijoux pour chapelet à trois trous en alliage de zinc"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H504bedde0a4847359606abf1197b8414q.webp",
+          "alt": "Connecteur de bijoux pour chapelet à trois trous en alliage de zinc"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "Conception de connecteur à trois trous pour réunir plusieurs composants en un seul point de jonction",
+        "Fabriqué en alliage de zinc",
+        "Classé comme accessoire de bijouterie de type connecteur",
+        "Marque indiquée : OUOOO",
+        "Lieu d'origine enregistré : CN;ZHE"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau",
+          "value": "Alliage de zinc"
+        },
+        {
+          "name": "Type d'accessoire de bijouterie",
+          "value": "Connecteurs"
+        },
+        {
+          "name": "Nombre de trous",
+          "value": "Trois"
+        },
+        {
+          "name": "Nom de la marque",
+          "value": "OUOOO"
+        },
+        {
+          "name": "Lieu d'origine",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Assemblage de branches de chapelet",
+        "Reliage de composants de colliers",
+        "Reliage de composants de bracelets",
+        "Projets de bijoux DIY et de raccordement de pendentifs"
+      ],
+      "faq": [
+        {
+          "question": "En quel matériau le connecteur est-il fabriqué ?",
+          "answer": "Le connecteur est fabriqué en alliage de zinc, selon la fiche produit."
+        },
+        {
+          "question": "Combien de trous le connecteur comporte-t-il, et quelles sont leurs dimensions ?",
+          "answer": "Il comporte trois trous. Le diamètre des trous et les autres mesures ne sont pas indiqués dans les informations produit disponibles ; veuillez donc confirmer les dimensions auprès de nous avant de commander."
+        },
+        {
+          "question": "S'agit-il d'une pièce finie ou d'un composant à assembler ?",
+          "answer": "Il s'agit d'un accessoire de bijouterie de la catégorie des connecteurs, destiné à l'assemblage DIY d'articles tels que des branches de chapelet, des colliers et des bracelets, et non d'une pièce finie."
+        }
+      ],
+      "pricing": {
+        "price": "0.05",
+        "regularPrice": "0.05",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.03",
+          "max": "0.05"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Connecteur de bijoux pour chapelet à trois trous en alliage de zinc",
+          "description": "Pour les acheteurs qui assemblent des branches de chapelet ou des bijoux reliés, ce connecteur en alliage de zinc offre trois trous permettant de réunir plusieurs composants en un seul point de jonction. Il s'agit d'un type de connecteur de notre gamme d'accessoires de bijouterie, identifié par la marque OUOOO, avec une origine enregistrée en Chine, Zhejiang.",
+          "sku": "ALI-AAHUTMb-AOXiPwuEY8CE0EUL",
+          "image": [
+            "https://sc04.alicdn.com/kf/H83028bbb8ad0491f8af3e58514348aa2d.png",
+            "https://sc04.alicdn.com/kf/Hb2c8739697a24f0e815795b129216e4bb.jpg",
+            "https://sc04.alicdn.com/kf/H5a69dcd4afb041389b435c98d0142447s.jpg",
+            "https://sc04.alicdn.com/kf/H504bedde0a4847359606abf1197b8414q.jpg"
+          ],
+          "category": "Accessoires",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau",
+              "value": "Alliage de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type d'accessoire de bijouterie",
+              "value": "Connecteurs"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Nombre de trous",
+              "value": "Trois"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Nom de la marque",
+              "value": "OUOOO"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lieu d'origine",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.05",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.03",
+              "maxPrice": "0.05",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "En quel matériau le connecteur est-il fabriqué ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le connecteur est fabriqué en alliage de zinc, selon la fiche produit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien de trous le connecteur comporte-t-il, et quelles sont leurs dimensions ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il comporte trois trous. Le diamètre des trous et les autres mesures ne sont pas indiqués dans les informations produit disponibles ; veuillez donc confirmer les dimensions auprès de nous avant de commander."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "S'agit-il d'une pièce finie ou d'un composant à assembler ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il s'agit d'un accessoire de bijouterie de la catégorie des connecteurs, destiné à l'assemblage DIY d'articles tels que des branches de chapelet, des colliers et des bracelets, et non d'une pièce finie."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+            "contentHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+            "attempts": 0,
+            "updatedAt": "2026-12-23T19:45:13.167Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+            "contentHash": "8ad6e3d0bb9ec7f9705e7edd0ba638e40d39db7abe818417fcfd16873cad87e2",
+            "attempts": 1,
+            "updatedAt": "2026-12-23T19:47:29.012Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602065711425",
+      "sourceId": "1602065711425",
+      "sourceFingerprint": "42e296acb3312d289e5884bb4a46937e19dda9ac8f9e03164f94d168a55dc7b1",
+      "locale": "fr",
+      "slug": "wholesale-gold-color-beaded-strand-bracelet-handmade-woven-rosary-bracelet-vintage-fashion-jewelry-accessories",
+      "title": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main",
+      "eyebrow": "Bracelets de chapelet",
+      "summary": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main, accessoires de bijoux fantaisie vintage",
+      "description": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main, accessoires de bijoux fantaisie vintage",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracelets de chapelet",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAE_TMb-AOXiPwuEY8CEKItY",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H23804655eb4046a2b715cab5109f9c16C.webp",
+      "imageAlt": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H23804655eb4046a2b715cab5109f9c16C.webp",
+          "alt": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H316e8d4a979546afa2455581169748e9N.webp",
+          "alt": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha1b5ee8738e34031a99a7fc1b9fec8fft.webp",
+          "alt": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H86677119eb364cbdac7c02f4edaacfbdT.webp",
+          "alt": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "Matériau principal du bijou : Plastique",
+        "Type de bracelets ou bangles : Bracelets à perles",
+        "Pierre principale : Résine",
+        "Type de bijou : Bracelets, bangles",
+        "Plaquage : Doré",
+        "Style : Religieux",
+        "Lieu d'origine : CN;ZHE",
+        "Nom de marque : OUOOO"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau principal du bijou",
+          "value": "Plastique"
+        },
+        {
+          "name": "Type de bracelets ou bangles",
+          "value": "Bracelets à perles"
+        },
+        {
+          "name": "Pierre principale",
+          "value": "Résine"
+        },
+        {
+          "name": "Type de bijou",
+          "value": "Bracelets, bangles"
+        },
+        {
+          "name": "Plaquage",
+          "value": "Doré"
+        },
+        {
+          "name": "Style",
+          "value": "Religieux"
+        },
+        {
+          "name": "Lieu d'origine",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "Nom de marque",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "2.97",
+        "regularPrice": "2.97",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.15",
+          "max": "2.97"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main",
+          "description": "Bracelet à perles doré en gros, bracelet de chapelet tissé à la main, accessoires de bijoux fantaisie vintage",
+          "sku": "ALI-AAE_TMb-AOXiPwuEY8CEKItY",
+          "image": [
+            "https://sc04.alicdn.com/kf/H23804655eb4046a2b715cab5109f9c16C.jpg",
+            "https://sc04.alicdn.com/kf/H316e8d4a979546afa2455581169748e9N.jpg",
+            "https://sc04.alicdn.com/kf/Ha1b5ee8738e34031a99a7fc1b9fec8fft.jpg",
+            "https://sc04.alicdn.com/kf/H86677119eb364cbdac7c02f4edaacfbdT.png"
+          ],
+          "category": "Bracelets de chapelet",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau principal du bijou",
+              "value": "Plastique"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de bracelets ou bangles",
+              "value": "Bracelets à perles"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pierre principale",
+              "value": "Résine"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de bijou",
+              "value": "Bracelets, bangles"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Plaquage",
+              "value": "Doré"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religieux"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lieu d'origine",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Nom de marque",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "2.97",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.15",
+              "maxPrice": "2.97",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+            "contentHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+            "attempts": 0,
+            "updatedAt": "2026-12-23T19:45:26.742Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+            "contentHash": "0c8c116cae0c8e1b16169b8ed6771a5f7f79f9a8997d9eb3c5e23a9c8253bea0",
+            "attempts": 1,
+            "updatedAt": "2026-12-23T19:47:30.684Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602065621984",
+      "sourceId": "1602065621984",
+      "sourceFingerprint": "6abb32fab2d457f72a97a086335a444a43701b1b688ebe41ad3eaa619595170c",
+      "locale": "fr",
+      "slug": "wholesale-blue-beaded-long-prayer-necklace-handmade-vintage-fashion-jewelry-accessories-women-men",
+      "title": "Collier de prière en perles de verre bleu, 26 pouces",
+      "eyebrow": "Collier de prière en perles de verre bleu fait main",
+      "summary": "Ce collier de prière fait main est composé de perles en verre et de perles soufflées à la lampe bleues, montées en chaîne de perles de 26 pouces. Sans pierre principale, le design repose sur les perles de verre elles-mêmes. Un accessoire de style religieux adapté à un port dévotionnel ou mode.",
+      "description": "Des perles soufflées à la lampe et en verre forment le corps de ce collier de prière en perles de 26 pouces. La fabrication artisanale utilise le verre comme matériau principal, sans pierre principale ; la couleur et la finition proviennent donc des perles elles-mêmes. Le collier est présenté comme bijou religieux et convient aux acheteurs recherchant un accessoire dévotionnel en perles. Chaque pièce est faite main, et sa longueur de 26 pouces offre un tombé long et facile. En tant qu'article en gros, il peut convenir aux boutiques qui proposent des chapelets et des cadeaux religieux ou des bijoux de mode à thème dévotionnel. Le verre bleu donne un aspect homogène sur toute la longueur, et l'absence de pendentif garde le collier simple et facile à assortir.",
+      "catholicContext": "Le Catéchisme de l'Église catholique cite le Rosaire parmi les formes de piété populaire qui entourent la vie sacramentelle de l'Église.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Chapelets catholiques",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAEBTMb-AOXiPwuEY8CEKyn5",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H84a0b00639614999806d4489b4ba762eX.webp",
+      "imageAlt": "Collier de prière en perles de verre bleu, 26 pouces",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H84a0b00639614999806d4489b4ba762eX.webp",
+          "alt": "Collier de prière en perles de verre bleu, 26 pouces"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf7753ea2b31a4a879dee249193e59fcag.webp",
+          "alt": "Collier de prière en perles de verre bleu, 26 pouces"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8e2154ae97454b428d500269985e5ef7w.webp",
+          "alt": "Collier de prière en perles de verre bleu, 26 pouces"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9f813294ba914974b5f8989da050d064u.webp",
+          "alt": "Collier de prière en perles de verre bleu, 26 pouces"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9e0fcd3d35454c89877e459816a3c75dE.webp",
+          "alt": "Collier de prière en perles de verre bleu, 26 pouces"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "Fabrication artisanale en perles soufflées à la lampe et en verre",
+        "Longueur de la chaîne de perles : 26 pouces",
+        "Aucune pierre principale ; les perles de verre assurent la couleur",
+        "Design de collier en perles de style religieux",
+        "Couleur bleue sur toute la longueur"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau principal",
+          "value": "Perles soufflées à la lampe et verre"
+        },
+        {
+          "name": "Pierre principale",
+          "value": "Aucune"
+        },
+        {
+          "name": "Type de collier",
+          "value": "Collier en perles"
+        },
+        {
+          "name": "Type de chaîne",
+          "value": "Perles"
+        },
+        {
+          "name": "Longueur",
+          "value": "26 pouces"
+        },
+        {
+          "name": "Style",
+          "value": "Religieux"
+        }
+      ],
+      "applications": [
+        "Collier de prière dévotionnel",
+        "Vente au détail de bijoux religieux",
+        "Accessoire de mode pour hommes et femmes",
+        "Rayon religieux de boutique cadeaux"
+      ],
+      "faq": [
+        {
+          "question": "De quoi est fait le collier ?",
+          "answer": "Le collier est fait de perles soufflées à la lampe et de perles en verre, sans pierre principale. Les perles forment la chaîne de perles."
+        },
+        {
+          "question": "Quelle est la longueur du collier ?",
+          "answer": "Le collier mesure 26 pouces de longueur."
+        },
+        {
+          "question": "Ce collier est-il fait main ?",
+          "answer": "Oui, le produit est décrit comme fait main."
+        }
+      ],
+      "pricing": {
+        "price": "4.92",
+        "regularPrice": "4.92",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.55",
+          "max": "4.92"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Collier de prière en perles de verre bleu, 26 pouces",
+          "description": "Ce collier de prière fait main est composé de perles en verre et de perles soufflées à la lampe bleues, montées en chaîne de perles de 26 pouces. Sans pierre principale, le design repose sur les perles de verre elles-mêmes. Un accessoire de style religieux adapté à un port dévotionnel ou mode.",
+          "sku": "ALI-AAEBTMb-AOXiPwuEY8CEKyn5",
+          "image": [
+            "https://sc04.alicdn.com/kf/H84a0b00639614999806d4489b4ba762eX.jpg",
+            "https://sc04.alicdn.com/kf/Hf7753ea2b31a4a879dee249193e59fcag.jpg",
+            "https://sc04.alicdn.com/kf/H8e2154ae97454b428d500269985e5ef7w.jpg",
+            "https://sc04.alicdn.com/kf/H9f813294ba914974b5f8989da050d064u.jpg",
+            "https://sc04.alicdn.com/kf/H9e0fcd3d35454c89877e459816a3c75dE.jpg"
+          ],
+          "category": "Chapelets catholiques",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau principal",
+              "value": "Perles soufflées à la lampe et verre"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pierre principale",
+              "value": "Aucune"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de collier",
+              "value": "Collier en perles"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de chaîne",
+              "value": "Perles"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Longueur",
+              "value": "26 pouces"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religieux"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "4.92",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.55",
+              "maxPrice": "4.92",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "De quoi est fait le collier ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le collier est fait de perles soufflées à la lampe et de perles en verre, sans pierre principale. Les perles forment la chaîne de perles."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est la longueur du collier ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le collier mesure 26 pouces de longueur."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ce collier est-il fait main ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, le produit est décrit comme fait main."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+            "contentHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+            "attempts": 0,
+            "updatedAt": "2026-12-23T19:45:08.252Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+            "contentHash": "46afde879b0ad44eace9b7e36c2d3698c2cd89e1c7419f0e5c7bf0f8d9da34b3",
+            "attempts": 1,
+            "updatedAt": "2026-12-23T19:47:34.219Z",
             "model": "deepseek-v4-flash"
           }
         }

@@ -2,13 +2,17 @@
   "schemaVersion": 3,
   "locale": "zh-hant",
   "sourceLocale": "en",
-  "sourceCatalogHash": "a5fd5b1891c4fdc064438c9e5926d61b6b986cf192a8a832112aa7726d2b0939",
-  "generatedAt": "2026-12-22T20:10:31.962Z",
+  "sourceCatalogHash": "114e57a05a6ddd96ea6313769b387eab35f3c3adc39e12cbb2fcbb1b7336394a",
+  "generatedAt": "2026-12-23T19:50:34.447Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-21T21:53:29.479Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602065711425",
+      "1602064092946",
+      "1602065621984"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +37,16 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1140,
+    "ready": 1143,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1140,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 3,
+    "generatedProductIds": [
+      "1602064092946",
+      "1602065711425",
+      "1602065621984"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 3,
     "dropped": 0,
@@ -268457,6 +268465,629 @@
             "contentHash": "cfe05f887ffa427f2c64fa7fbffad113196c5e9ce43911e941b8faadcb4d7ec9",
             "attempts": 1,
             "updatedAt": "2026-12-21T21:58:49.099Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602064092946",
+      "sourceId": "1602064092946",
+      "sourceFingerprint": "53aa3520177d543231f1f1614fe8896ad6d0f0ba2bf3b5b729ffe6118d0db490",
+      "locale": "zh-hant",
+      "slug": "wholesale-zinc-alloy-three-hole-connector-jewelry-findings-diy-rosary-necklace-bracelet-pendant-link-accessories",
+      "title": "鋅合金三孔玫瑰經飾品連接件",
+      "eyebrow": "鋅合金三孔飾品連接件",
+      "summary": "此款鋅合金連接件適合組裝玫瑰經念珠串或串連飾品的買家，具三個孔，可在單一連接點接合多個元件。它是我們飾品配件系列中的一種連接件，以 OUOOO 品牌標示，產地記錄為中國浙江。",
+      "description": "當設計需要在單一位置匯合三個元件時，這款三孔連接件負責完成接合。它以鋅合金製成，並以連接件類別的飾品配件供應，因此適合用於串珠組裝，而非單獨作為成飾販售。\n\n此連接件以 OUOOO 品牌列出，產地記錄為 CN;ZHE。規劃玫瑰經念珠串或串連項鍊與手鍊的買家可將其搭配鏈條、線材或其他配件使用；目前商品資料未載明孔徑、表面處理與包裝數量，因此下單前請確認這些細節。",
+      "catholicContext": "玫瑰經是天主教祈禱，以默想耶穌基督與童貞瑪利亞生命中的事蹟為中心；玫瑰經製作者使用此類連接件等配件來接合祈禱念珠的元件。",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "45",
+          "name": "飾品配件",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAHUTMb-AOXiPwuEY8CE0EUL",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H83028bbb8ad0491f8af3e58514348aa2d.webp",
+      "imageAlt": "鋅合金三孔玫瑰經飾品連接件",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H83028bbb8ad0491f8af3e58514348aa2d.webp",
+          "alt": "鋅合金三孔玫瑰經飾品連接件"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb2c8739697a24f0e815795b129216e4bb.webp",
+          "alt": "鋅合金三孔玫瑰經飾品連接件"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a69dcd4afb041389b435c98d0142447s.webp",
+          "alt": "鋅合金三孔玫瑰經飾品連接件"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H504bedde0a4847359606abf1197b8414q.webp",
+          "alt": "鋅合金三孔玫瑰經飾品連接件"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "三孔連接件設計，可在單一連接點接合多個元件",
+        "以鋅合金製成",
+        "歸類為飾品連接件配件",
+        "品牌列為 OUOOO",
+        "產地記錄為 CN;ZHE"
+      ],
+      "specifications": [
+        {
+          "name": "材質",
+          "value": "鋅合金"
+        },
+        {
+          "name": "飾品配件類型",
+          "value": "連接件"
+        },
+        {
+          "name": "孔數",
+          "value": "三孔"
+        },
+        {
+          "name": "品牌名稱",
+          "value": "OUOOO"
+        },
+        {
+          "name": "原產地",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "組裝玫瑰經念珠串",
+        "串連項鍊元件",
+        "串連手鍊元件",
+        "DIY 飾品與吊飾連接專案"
+      ],
+      "faq": [
+        {
+          "question": "此連接件由什麼材質製成？",
+          "answer": "根據商品資料，此連接件以鋅合金製成。"
+        },
+        {
+          "question": "此連接件有幾個孔，孔徑是多少？",
+          "answer": "有三個孔。現有商品資料未載明孔徑與其他尺寸，因此下單前請向我們確認尺寸。"
+        },
+        {
+          "question": "這是成品還是供組裝使用的元件？",
+          "answer": "它是連接件類別的飾品配件，供 DIY 組裝玫瑰經念珠串、項鍊與手鍊等物品使用，並非成品。"
+        }
+      ],
+      "pricing": {
+        "price": "0.05",
+        "regularPrice": "0.05",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.03",
+          "max": "0.05"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "鋅合金三孔玫瑰經飾品連接件",
+          "description": "此款鋅合金連接件適合組裝玫瑰經念珠串或串連飾品的買家，具三個孔，可在單一連接點接合多個元件。它是我們飾品配件系列中的一種連接件，以 OUOOO 品牌標示，產地記錄為中國浙江。",
+          "sku": "ALI-AAHUTMb-AOXiPwuEY8CE0EUL",
+          "image": [
+            "https://sc04.alicdn.com/kf/H83028bbb8ad0491f8af3e58514348aa2d.png",
+            "https://sc04.alicdn.com/kf/Hb2c8739697a24f0e815795b129216e4bb.jpg",
+            "https://sc04.alicdn.com/kf/H5a69dcd4afb041389b435c98d0142447s.jpg",
+            "https://sc04.alicdn.com/kf/H504bedde0a4847359606abf1197b8414q.jpg"
+          ],
+          "category": "飾品配件",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "材質",
+              "value": "鋅合金"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "飾品配件類型",
+              "value": "連接件"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "孔數",
+              "value": "三孔"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "品牌名稱",
+              "value": "OUOOO"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "原產地",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.05",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.03",
+              "maxPrice": "0.05",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "此連接件由什麼材質製成？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "根據商品資料，此連接件以鋅合金製成。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "此連接件有幾個孔，孔徑是多少？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "有三個孔。現有商品資料未載明孔徑與其他尺寸，因此下單前請向我們確認尺寸。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "這是成品還是供組裝使用的元件？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "它是連接件類別的飾品配件，供 DIY 組裝玫瑰經念珠串、項鍊與手鍊等物品使用，並非成品。"
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+            "contentHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+            "attempts": 0,
+            "updatedAt": "2026-12-23T19:45:13.167Z",
+            "model": "deepseek-v4-flash"
+          },
+          "zh-hant": {
+            "status": "ready",
+            "sourceHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+            "contentHash": "30ac8d92723aee827f1363d6b97a48742990f8884b293583505e7b59de5d2871",
+            "attempts": 1,
+            "updatedAt": "2026-12-23T19:50:29.939Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602065711425",
+      "sourceId": "1602065711425",
+      "sourceFingerprint": "42e296acb3312d289e5884bb4a46937e19dda9ac8f9e03164f94d168a55dc7b1",
+      "locale": "zh-hant",
+      "slug": "wholesale-gold-color-beaded-strand-bracelet-handmade-woven-rosary-bracelet-vintage-fashion-jewelry-accessories",
+      "title": "批發金色串珠手鍊 手工編織玫瑰經手鍊",
+      "eyebrow": "玫瑰經手鍊",
+      "summary": "批發金色串珠手鍊 手工編織玫瑰經手鍊 復古時尚飾品配件",
+      "description": "批發金色串珠手鍊 手工編織玫瑰經手鍊 復古時尚飾品配件",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "玫瑰經手鍊",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAE_TMb-AOXiPwuEY8CEKItY",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H23804655eb4046a2b715cab5109f9c16C.webp",
+      "imageAlt": "批發金色串珠手鍊 手工編織玫瑰經手鍊",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H23804655eb4046a2b715cab5109f9c16C.webp",
+          "alt": "批發金色串珠手鍊 手工編織玫瑰經手鍊"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H316e8d4a979546afa2455581169748e9N.webp",
+          "alt": "批發金色串珠手鍊 手工編織玫瑰經手鍊"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha1b5ee8738e34031a99a7fc1b9fec8fft.webp",
+          "alt": "批發金色串珠手鍊 手工編織玫瑰經手鍊"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H86677119eb364cbdac7c02f4edaacfbdT.webp",
+          "alt": "批發金色串珠手鍊 手工編織玫瑰經手鍊"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "飾品主要材質：塑膠",
+        "手鍊或手鐲類型：串珠手鍊",
+        "主石：樹脂",
+        "飾品類型：手鍊、手鐲",
+        "電鍍：鍍金",
+        "風格：宗教",
+        "原產地：CN;ZHE",
+        "品牌名稱：OUOOO"
+      ],
+      "specifications": [
+        {
+          "name": "飾品主要材質",
+          "value": "塑膠"
+        },
+        {
+          "name": "手鍊或手鐲類型",
+          "value": "串珠手鍊"
+        },
+        {
+          "name": "主石",
+          "value": "樹脂"
+        },
+        {
+          "name": "飾品類型",
+          "value": "手鍊、手鐲"
+        },
+        {
+          "name": "電鍍",
+          "value": "鍍金"
+        },
+        {
+          "name": "風格",
+          "value": "宗教"
+        },
+        {
+          "name": "原產地",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "品牌名稱",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "2.97",
+        "regularPrice": "2.97",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.15",
+          "max": "2.97"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "批發金色串珠手鍊 手工編織玫瑰經手鍊",
+          "description": "批發金色串珠手鍊 手工編織玫瑰經手鍊 復古時尚飾品配件",
+          "sku": "ALI-AAE_TMb-AOXiPwuEY8CEKItY",
+          "image": [
+            "https://sc04.alicdn.com/kf/H23804655eb4046a2b715cab5109f9c16C.jpg",
+            "https://sc04.alicdn.com/kf/H316e8d4a979546afa2455581169748e9N.jpg",
+            "https://sc04.alicdn.com/kf/Ha1b5ee8738e34031a99a7fc1b9fec8fft.jpg",
+            "https://sc04.alicdn.com/kf/H86677119eb364cbdac7c02f4edaacfbdT.png"
+          ],
+          "category": "玫瑰經手鍊",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "飾品主要材質",
+              "value": "塑膠"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "手鍊或手鐲類型",
+              "value": "串珠手鍊"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "主石",
+              "value": "樹脂"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "飾品類型",
+              "value": "手鍊、手鐲"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "電鍍",
+              "value": "鍍金"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "風格",
+              "value": "宗教"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "原產地",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "品牌名稱",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "2.97",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.15",
+              "maxPrice": "2.97",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+            "contentHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+            "attempts": 0,
+            "updatedAt": "2026-12-23T19:45:26.742Z",
+            "model": "deepseek-v4-flash"
+          },
+          "zh-hant": {
+            "status": "ready",
+            "sourceHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+            "contentHash": "e2e337ee5c5a8e33853bba8482279c3d09d883be7ef9ca8a109148c0e9375bc8",
+            "attempts": 1,
+            "updatedAt": "2026-12-23T19:50:31.458Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602065621984",
+      "sourceId": "1602065621984",
+      "sourceFingerprint": "6abb32fab2d457f72a97a086335a444a43701b1b688ebe41ad3eaa619595170c",
+      "locale": "zh-hant",
+      "slug": "wholesale-blue-beaded-long-prayer-necklace-handmade-vintage-fashion-jewelry-accessories-women-men",
+      "title": "藍色玻璃串珠祈禱項鍊，26吋",
+      "eyebrow": "手工藍色玻璃串珠祈禱項鍊",
+      "summary": "這款手工祈禱項鍊採用藍色燈工玻璃珠與玻璃珠串成26吋串珠鍊。沒有主石，設計完全依靠玻璃珠本身。這是一款適合祈禱或時尚配戴的宗教風格飾品。",
+      "description": "這款26吋串珠祈禱項鍊以燈工玻璃珠與玻璃珠構成鍊身。手工製作並以玻璃為主要材質，沒有主石，因此顏色與質感都來自珠子本身。項鍊以宗教飾品風格設計，適合尋找串珠祈禱配件的買家。每件皆為手工製作，26吋長度可自然垂墜。作為批發商品，適合販售玫瑰經念珠、宗教禮品或具祈禱主題時尚飾品的店家。藍色玻璃讓整串鍊身外觀一致，沒有墜飾則讓項鍊簡潔且易於搭配。",
+      "catholicContext": "天主教教理將玫瑰經列為環繞教會聖事生活的民間熱心敬禮形式之一。",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "天主教玫瑰經念珠",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAEBTMb-AOXiPwuEY8CEKyn5",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H84a0b00639614999806d4489b4ba762eX.webp",
+      "imageAlt": "藍色玻璃串珠祈禱項鍊，26吋",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H84a0b00639614999806d4489b4ba762eX.webp",
+          "alt": "藍色玻璃串珠祈禱項鍊，26吋"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf7753ea2b31a4a879dee249193e59fcag.webp",
+          "alt": "藍色玻璃串珠祈禱項鍊，26吋"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8e2154ae97454b428d500269985e5ef7w.webp",
+          "alt": "藍色玻璃串珠祈禱項鍊，26吋"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9f813294ba914974b5f8989da050d064u.webp",
+          "alt": "藍色玻璃串珠祈禱項鍊，26吋"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9e0fcd3d35454c89877e459816a3c75dE.webp",
+          "alt": "藍色玻璃串珠祈禱項鍊，26吋"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "手工燈工玻璃珠與玻璃珠製作",
+        "26吋串珠鍊長度",
+        "沒有主石；由玻璃珠呈現色彩",
+        "宗教風格串珠項鍊設計",
+        "整串鍊身皆為藍色"
+      ],
+      "specifications": [
+        {
+          "name": "主要材質",
+          "value": "燈工玻璃與玻璃"
+        },
+        {
+          "name": "主石",
+          "value": "無"
+        },
+        {
+          "name": "項鍊類型",
+          "value": "串珠項鍊"
+        },
+        {
+          "name": "鍊型",
+          "value": "珠串"
+        },
+        {
+          "name": "長度",
+          "value": "26吋"
+        },
+        {
+          "name": "風格",
+          "value": "宗教"
+        }
+      ],
+      "applications": [
+        "祈禱項鍊",
+        "宗教飾品零售",
+        "男女時尚配件",
+        "禮品店宗教專區"
+      ],
+      "faq": [
+        {
+          "question": "這款項鍊是什麼材質？",
+          "answer": "項鍊由燈工玻璃珠與玻璃珠製成，沒有主石。珠子構成串珠鍊身。"
+        },
+        {
+          "question": "項鍊有多長？",
+          "answer": "項鍊長度為26吋。"
+        },
+        {
+          "question": "這款項鍊是手工製作的嗎？",
+          "answer": "是，本產品標示為手工製作。"
+        }
+      ],
+      "pricing": {
+        "price": "4.92",
+        "regularPrice": "4.92",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.55",
+          "max": "4.92"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "藍色玻璃串珠祈禱項鍊，26吋",
+          "description": "這款手工祈禱項鍊採用藍色燈工玻璃珠與玻璃珠串成26吋串珠鍊。沒有主石，設計完全依靠玻璃珠本身。這是一款適合祈禱或時尚配戴的宗教風格飾品。",
+          "sku": "ALI-AAEBTMb-AOXiPwuEY8CEKyn5",
+          "image": [
+            "https://sc04.alicdn.com/kf/H84a0b00639614999806d4489b4ba762eX.jpg",
+            "https://sc04.alicdn.com/kf/Hf7753ea2b31a4a879dee249193e59fcag.jpg",
+            "https://sc04.alicdn.com/kf/H8e2154ae97454b428d500269985e5ef7w.jpg",
+            "https://sc04.alicdn.com/kf/H9f813294ba914974b5f8989da050d064u.jpg",
+            "https://sc04.alicdn.com/kf/H9e0fcd3d35454c89877e459816a3c75dE.jpg"
+          ],
+          "category": "天主教玫瑰經念珠",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "主要材質",
+              "value": "燈工玻璃與玻璃"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "主石",
+              "value": "無"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "項鍊類型",
+              "value": "串珠項鍊"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "鍊型",
+              "value": "珠串"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "長度",
+              "value": "26吋"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "風格",
+              "value": "宗教"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "4.92",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.55",
+              "maxPrice": "4.92",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "這款項鍊是什麼材質？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "項鍊由燈工玻璃珠與玻璃珠製成，沒有主石。珠子構成串珠鍊身。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "項鍊有多長？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "項鍊長度為26吋。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "這款項鍊是手工製作的嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "是，本產品標示為手工製作。"
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+            "contentHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+            "attempts": 0,
+            "updatedAt": "2026-12-23T19:45:08.252Z",
+            "model": "deepseek-v4-flash"
+          },
+          "zh-hant": {
+            "status": "ready",
+            "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+            "contentHash": "4411781a99ba9cdeef1f947ffdef672133afc082f336498aeed645592f489851",
+            "attempts": 1,
+            "updatedAt": "2026-12-23T19:50:34.445Z",
             "model": "deepseek-v4-flash"
           }
         }

@@ -2,13 +2,17 @@
   "schemaVersion": 3,
   "locale": "es",
   "sourceLocale": "en",
-  "sourceCatalogHash": "a5fd5b1891c4fdc064438c9e5926d61b6b986cf192a8a832112aa7726d2b0939",
-  "generatedAt": "2026-12-22T20:07:32.626Z",
+  "sourceCatalogHash": "114e57a05a6ddd96ea6313769b387eab35f3c3adc39e12cbb2fcbb1b7336394a",
+  "generatedAt": "2026-12-23T19:47:24.623Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-21T21:53:29.479Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602065711425",
+      "1602064092946",
+      "1602065621984"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +37,16 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1137,
+    "ready": 1140,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1137,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 3,
+    "generatedProductIds": [
+      "1602064092946",
+      "1602065711425",
+      "1602065621984"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 6,
     "dropped": 0,
@@ -267369,6 +267377,629 @@
             "contentHash": "4c32ca57419f6cf185b5871809a67605e7b7e045f21e38e91bfac2d253546f74",
             "attempts": 1,
             "updatedAt": "2026-12-21T21:55:46.945Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602064092946",
+      "sourceId": "1602064092946",
+      "sourceFingerprint": "53aa3520177d543231f1f1614fe8896ad6d0f0ba2bf3b5b729ffe6118d0db490",
+      "locale": "es",
+      "slug": "wholesale-zinc-alloy-three-hole-connector-jewelry-findings-diy-rosary-necklace-bracelet-pendant-link-accessories",
+      "title": "Conector de joyería para rosario de tres agujeros de aleación de zinc",
+      "eyebrow": "Conector de joyería de tres agujeros de aleación de zinc",
+      "summary": "Para compradores que ensamblan hilos de rosario o joyería enlazada, este conector de aleación de zinc ofrece tres agujeros para unir varios componentes en una sola unión. Es un tipo de conector de nuestra gama de componentes de joyería, identificado con la marca OUOOO, con origen registrado en China, Zhejiang.",
+      "description": "Cuando un diseño requiere un único punto donde se encuentren tres elementos, este conector de tres agujeros realiza la unión. Está fabricado en aleación de zinc y se suministra como componente de joyería en la categoría de conectores, por lo que es adecuado para el ensamblaje de hilos y no para la venta como pieza terminada por sí solo.\n\nEl conector está listado bajo la marca OUOOO, con lugar de origen registrado como CN;ZHE. Los compradores que planifican hilos de rosario o collares y pulseras enlazados pueden combinarlo con cadena, alambre u otros componentes; el diámetro específico de los agujeros, el acabado y las cantidades por paquete no se indican en el registro actual del producto, por lo que conviene confirmar esos detalles antes de realizar el pedido.",
+      "catholicContext": "El Rosario es una oración católica centrada en la contemplación de los acontecimientos de la vida de Jesucristo y de la Virgen María, y los artesanos del rosario utilizan componentes como estos conectores para unir las piezas de las cuentas de oración.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "45",
+          "name": "Accesorios",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "sku": "ALI-AAHUTMb-AOXiPwuEY8CE0EUL",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H83028bbb8ad0491f8af3e58514348aa2d.webp",
+      "imageAlt": "Conector de joyería para rosario de tres agujeros de aleación de zinc",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H83028bbb8ad0491f8af3e58514348aa2d.webp",
+          "alt": "Conector de joyería para rosario de tres agujeros de aleación de zinc"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb2c8739697a24f0e815795b129216e4bb.webp",
+          "alt": "Conector de joyería para rosario de tres agujeros de aleación de zinc"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a69dcd4afb041389b435c98d0142447s.webp",
+          "alt": "Conector de joyería para rosario de tres agujeros de aleación de zinc"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H504bedde0a4847359606abf1197b8414q.webp",
+          "alt": "Conector de joyería para rosario de tres agujeros de aleación de zinc"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "Diseño de conector de tres agujeros para unir varios componentes en una sola unión",
+        "Fabricado en aleación de zinc",
+        "Clasificado como componente conector para joyería",
+        "Marca indicada como OUOOO",
+        "Lugar de origen registrado como CN;ZHE"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aleación de zinc"
+        },
+        {
+          "name": "Tipo de componente de joyería",
+          "value": "Conectores"
+        },
+        {
+          "name": "Número de agujeros",
+          "value": "Tres"
+        },
+        {
+          "name": "Nombre de la marca",
+          "value": "OUOOO"
+        },
+        {
+          "name": "Lugar de origen",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Ensamblaje de hilos de rosario",
+        "Enlace de componentes de collares",
+        "Enlace de componentes de pulseras",
+        "Proyectos de joyería DIY y conexión de colgantes"
+      ],
+      "faq": [
+        {
+          "question": "¿De qué material está hecho el conector?",
+          "answer": "Según el registro del producto, el conector está fabricado en aleación de zinc."
+        },
+        {
+          "question": "¿Cuántos agujeros tiene el conector y cuáles son sus dimensiones?",
+          "answer": "Tiene tres agujeros. El diámetro de los agujeros y otras medidas no se indican en los datos disponibles del producto, por lo que conviene confirmar las dimensiones con nosotros antes de realizar el pedido."
+        },
+        {
+          "question": "¿Es una pieza terminada o un componente para ensamblaje?",
+          "answer": "Es un componente de joyería de la categoría de conectores, destinado al ensamblaje DIY de artículos como hilos de rosario, collares y pulseras, y no es una pieza terminada."
+        }
+      ],
+      "pricing": {
+        "price": "0.05",
+        "regularPrice": "0.05",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.03",
+          "max": "0.05"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Conector de joyería para rosario de tres agujeros de aleación de zinc",
+          "description": "Para compradores que ensamblan hilos de rosario o joyería enlazada, este conector de aleación de zinc ofrece tres agujeros para unir varios componentes en una sola unión. Es un tipo de conector de nuestra gama de componentes de joyería, identificado con la marca OUOOO, con origen registrado en China, Zhejiang.",
+          "sku": "ALI-AAHUTMb-AOXiPwuEY8CE0EUL",
+          "image": [
+            "https://sc04.alicdn.com/kf/H83028bbb8ad0491f8af3e58514348aa2d.png",
+            "https://sc04.alicdn.com/kf/Hb2c8739697a24f0e815795b129216e4bb.jpg",
+            "https://sc04.alicdn.com/kf/H5a69dcd4afb041389b435c98d0142447s.jpg",
+            "https://sc04.alicdn.com/kf/H504bedde0a4847359606abf1197b8414q.jpg"
+          ],
+          "category": "Accesorios",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Aleación de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de componente de joyería",
+              "value": "Conectores"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Número de agujeros",
+              "value": "Tres"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Nombre de la marca",
+              "value": "OUOOO"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lugar de origen",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.05",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.03",
+              "maxPrice": "0.05",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿De qué material está hecho el conector?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Según el registro del producto, el conector está fabricado en aleación de zinc."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuántos agujeros tiene el conector y cuáles son sus dimensiones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tiene tres agujeros. El diámetro de los agujeros y otras medidas no se indican en los datos disponibles del producto, por lo que conviene confirmar las dimensiones con nosotros antes de realizar el pedido."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Es una pieza terminada o un componente para ensamblaje?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Es un componente de joyería de la categoría de conectores, destinado al ensamblaje DIY de artículos como hilos de rosario, collares y pulseras, y no es una pieza terminada."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+            "contentHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+            "attempts": 0,
+            "updatedAt": "2026-12-23T19:45:13.167Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "e3f303dd5d441496f1e64feefa5aa44919335b164cdb0464f07f3d5679a2967b",
+            "contentHash": "bd71011312acb2fd228623de8d8f3ac4c1232970281f9dcf7b64b10061d71d79",
+            "attempts": 1,
+            "updatedAt": "2026-12-23T19:47:20.072Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602065711425",
+      "sourceId": "1602065711425",
+      "sourceFingerprint": "42e296acb3312d289e5884bb4a46937e19dda9ac8f9e03164f94d168a55dc7b1",
+      "locale": "es",
+      "slug": "wholesale-gold-color-beaded-strand-bracelet-handmade-woven-rosary-bracelet-vintage-fashion-jewelry-accessories",
+      "title": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor",
+      "eyebrow": "Pulseras de rosario",
+      "summary": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor, accesorios de joyería de moda vintage",
+      "description": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor, accesorios de joyería de moda vintage",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseras de rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAE_TMb-AOXiPwuEY8CEKItY",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H23804655eb4046a2b715cab5109f9c16C.webp",
+      "imageAlt": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H23804655eb4046a2b715cab5109f9c16C.webp",
+          "alt": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H316e8d4a979546afa2455581169748e9N.webp",
+          "alt": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha1b5ee8738e34031a99a7fc1b9fec8fft.webp",
+          "alt": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H86677119eb364cbdac7c02f4edaacfbdT.webp",
+          "alt": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "Material principal de joyería: Plástico",
+        "Tipo de pulsera o brazalete: Pulseras de cuentas",
+        "Piedra principal: Resina",
+        "Tipo de joyería: Pulseras, brazaletes",
+        "Recubrimiento: Baño de oro",
+        "Estilo: Religioso",
+        "Lugar de origen: CN;ZHE",
+        "Marca: OUOOO"
+      ],
+      "specifications": [
+        {
+          "name": "Material principal de joyería",
+          "value": "Plástico"
+        },
+        {
+          "name": "Tipo de pulsera o brazalete",
+          "value": "Pulseras de cuentas"
+        },
+        {
+          "name": "Piedra principal",
+          "value": "Resina"
+        },
+        {
+          "name": "Tipo de joyería",
+          "value": "Pulseras, brazaletes"
+        },
+        {
+          "name": "Recubrimiento",
+          "value": "Baño de oro"
+        },
+        {
+          "name": "Estilo",
+          "value": "Religioso"
+        },
+        {
+          "name": "Lugar de origen",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "Marca",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "2.97",
+        "regularPrice": "2.97",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.15",
+          "max": "2.97"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor",
+          "description": "Pulsera de rosario tejida a mano con hilo de cuentas dorado al por mayor, accesorios de joyería de moda vintage",
+          "sku": "ALI-AAE_TMb-AOXiPwuEY8CEKItY",
+          "image": [
+            "https://sc04.alicdn.com/kf/H23804655eb4046a2b715cab5109f9c16C.jpg",
+            "https://sc04.alicdn.com/kf/H316e8d4a979546afa2455581169748e9N.jpg",
+            "https://sc04.alicdn.com/kf/Ha1b5ee8738e34031a99a7fc1b9fec8fft.jpg",
+            "https://sc04.alicdn.com/kf/H86677119eb364cbdac7c02f4edaacfbdT.png"
+          ],
+          "category": "Pulseras de rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material principal de joyería",
+              "value": "Plástico"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de pulsera o brazalete",
+              "value": "Pulseras de cuentas"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Piedra principal",
+              "value": "Resina"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de joyería",
+              "value": "Pulseras, brazaletes"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Recubrimiento",
+              "value": "Baño de oro"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Estilo",
+              "value": "Religioso"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lugar de origen",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Marca",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "2.97",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.15",
+              "maxPrice": "2.97",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+            "contentHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+            "attempts": 0,
+            "updatedAt": "2026-12-23T19:45:26.742Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "34c4f483be24577d09f02fd3da1992ff895d1b5132f5dcf4c4cb8709791311e2",
+            "contentHash": "b208d246cbed517efb951ef84afa406eb9e53d73e5e7cf48a5aec5d69de5d333",
+            "attempts": 1,
+            "updatedAt": "2026-12-23T19:47:21.930Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602065621984",
+      "sourceId": "1602065621984",
+      "sourceFingerprint": "6abb32fab2d457f72a97a086335a444a43701b1b688ebe41ad3eaa619595170c",
+      "locale": "es",
+      "slug": "wholesale-blue-beaded-long-prayer-necklace-handmade-vintage-fashion-jewelry-accessories-women-men",
+      "title": "Collar de oración con cuentas de vidrio azul, 26 pulgadas",
+      "eyebrow": "Collar de oración artesanal con cuentas de vidrio azul",
+      "summary": "Este collar de oración artesanal presenta cuentas de vidrio soplado a la lámpara y de vidrio en tono azul, ensartadas como una cadena de cuentas de 26 pulgadas. Sin piedra principal, el diseño se basa en las propias cuentas de vidrio. Un accesorio de estilo religioso adecuado para uso devocional o de moda.",
+      "description": "Cuentas de vidrio soplado a la lámpara y de vidrio forman el cuerpo de este collar de oración con cuentas de 26 pulgadas. La construcción artesanal utiliza vidrio como material principal, sin piedra principal, por lo que el color y el acabado provienen de las propias cuentas. El collar tiene un estilo de joyería religiosa y se adapta a compradores que buscan un accesorio devocional con cuentas. Cada pieza es artesanal, y la longitud de 26 pulgadas ofrece una caída larga y cómoda. Como artículo al por mayor, puede servir a tiendas que venden rosarios y regalos religiosos, o joyería de moda con temática devocional. El vidrio azul proporciona un aspecto uniforme en todo el hilo, y la ausencia de colgante mantiene el collar sencillo y fácil de combinar.",
+      "catholicContext": "El Catecismo de la Iglesia Católica incluye el Rosario entre las formas de piedad popular que rodean la vida sacramental de la Iglesia.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Rosarios católicos",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAEBTMb-AOXiPwuEY8CEKyn5",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H84a0b00639614999806d4489b4ba762eX.webp",
+      "imageAlt": "Collar de oración con cuentas de vidrio azul, 26 pulgadas",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H84a0b00639614999806d4489b4ba762eX.webp",
+          "alt": "Collar de oración con cuentas de vidrio azul, 26 pulgadas"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf7753ea2b31a4a879dee249193e59fcag.webp",
+          "alt": "Collar de oración con cuentas de vidrio azul, 26 pulgadas"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8e2154ae97454b428d500269985e5ef7w.webp",
+          "alt": "Collar de oración con cuentas de vidrio azul, 26 pulgadas"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9f813294ba914974b5f8989da050d064u.webp",
+          "alt": "Collar de oración con cuentas de vidrio azul, 26 pulgadas"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9e0fcd3d35454c89877e459816a3c75dE.webp",
+          "alt": "Collar de oración con cuentas de vidrio azul, 26 pulgadas"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "Construcción artesanal con cuentas de vidrio soplado a la lámpara y de vidrio",
+        "Cadena de cuentas de 26 pulgadas de longitud",
+        "Sin piedra principal; las cuentas de vidrio aportan el color",
+        "Diseño de collar con cuentas de estilo religioso",
+        "Color azul en todo el hilo"
+      ],
+      "specifications": [
+        {
+          "name": "Material principal",
+          "value": "Vidrio soplado a la lámpara y vidrio"
+        },
+        {
+          "name": "Piedra principal",
+          "value": "Ninguna"
+        },
+        {
+          "name": "Tipo de collar",
+          "value": "Collar de cuentas"
+        },
+        {
+          "name": "Tipo de cadena",
+          "value": "Cuentas"
+        },
+        {
+          "name": "Longitud",
+          "value": "26 pulgadas"
+        },
+        {
+          "name": "Estilo",
+          "value": "Religioso"
+        }
+      ],
+      "applications": [
+        "Collar de oración devocional",
+        "Venta minorista de joyería religiosa",
+        "Accesorio de moda para hombres y mujeres",
+        "Sección religiosa de tienda de regalos"
+      ],
+      "faq": [
+        {
+          "question": "¿De qué está hecho el collar?",
+          "answer": "El collar está hecho de cuentas de vidrio soplado a la lámpara y de vidrio, sin piedra principal. Las cuentas forman la cadena de cuentas."
+        },
+        {
+          "question": "¿Cuánto mide el collar?",
+          "answer": "El collar mide 26 pulgadas de longitud."
+        },
+        {
+          "question": "¿Este collar es artesanal?",
+          "answer": "Sí, el producto se describe como artesanal."
+        }
+      ],
+      "pricing": {
+        "price": "4.92",
+        "regularPrice": "4.92",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "3.55",
+          "max": "4.92"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Collar de oración con cuentas de vidrio azul, 26 pulgadas",
+          "description": "Este collar de oración artesanal presenta cuentas de vidrio soplado a la lámpara y de vidrio en tono azul, ensartadas como una cadena de cuentas de 26 pulgadas. Sin piedra principal, el diseño se basa en las propias cuentas de vidrio. Un accesorio de estilo religioso adecuado para uso devocional o de moda.",
+          "sku": "ALI-AAEBTMb-AOXiPwuEY8CEKyn5",
+          "image": [
+            "https://sc04.alicdn.com/kf/H84a0b00639614999806d4489b4ba762eX.jpg",
+            "https://sc04.alicdn.com/kf/Hf7753ea2b31a4a879dee249193e59fcag.jpg",
+            "https://sc04.alicdn.com/kf/H8e2154ae97454b428d500269985e5ef7w.jpg",
+            "https://sc04.alicdn.com/kf/H9f813294ba914974b5f8989da050d064u.jpg",
+            "https://sc04.alicdn.com/kf/H9e0fcd3d35454c89877e459816a3c75dE.jpg"
+          ],
+          "category": "Rosarios católicos",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material principal",
+              "value": "Vidrio soplado a la lámpara y vidrio"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Piedra principal",
+              "value": "Ninguna"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de collar",
+              "value": "Collar de cuentas"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de cadena",
+              "value": "Cuentas"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Longitud",
+              "value": "26 pulgadas"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Estilo",
+              "value": "Religioso"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "4.92",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "3.55",
+              "maxPrice": "4.92",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿De qué está hecho el collar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El collar está hecho de cuentas de vidrio soplado a la lámpara y de vidrio, sin piedra principal. Las cuentas forman la cadena de cuentas."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuánto mide el collar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El collar mide 26 pulgadas de longitud."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Este collar es artesanal?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, el producto se describe como artesanal."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+            "contentHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+            "attempts": 0,
+            "updatedAt": "2026-12-23T19:45:08.252Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
+            "contentHash": "e44f4d81b15d7f2c30651d2711fbb48a24027c97a1c3af9c9457517ec34de02a",
+            "attempts": 1,
+            "updatedAt": "2026-12-23T19:47:24.621Z",
             "model": "deepseek-v4-flash"
           }
         }
