@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "synchronized_at": "2026-12-22T20:05:27.285Z",
-  "sync_cursor": "2026-12-21T21:53:29.479Z",
+  "synchronized_at": "2026-12-23T19:45:49.991Z",
+  "sync_cursor": "2026-12-23T19:44:55.595Z",
   "sync_mode": "incremental",
   "modified_after": null,
-  "changed_products": 0,
+  "changed_products": 3,
   "deleted_products": 0,
-  "changed_source_ids": [],
+  "changed_source_ids": ["1602065711425", "1602064092946", "1602065621984"],
   "deleted_source_ids": [],
-  "source_total": 1143,
-  "total": 1143,
+  "source_total": 1146,
+  "total": 1146,
   "queue": {
     "batchSize": 10,
-    "processedThisRun": 0,
+    "processedThisRun": 3,
     "remaining": 0
   },
   "products": [
@@ -361035,6 +361035,458 @@
           }
         }
       ]
+    },
+    {
+      "wp_id": 19834,
+      "source_id": "1602064092946",
+      "source_plain_id": "1602064092946",
+      "sku": "ALI-AAHUTMb-AOXiPwuEY8CE0EUL",
+      "slug": "wholesale-zinc-alloy-three-hole-connector-jewelry-findings-diy-rosary-necklace-bracelet-pendant-link-accessories",
+      "title": "Wholesale Zinc Alloy Three Hole Connector Jewelry Findings DIY Rosary Necklace Bracelet Pendant Link Accessories",
+      "status": "publish",
+      "product_type": "simple",
+      "url": "https://mecrt.com/product/wholesale-zinc-alloy-three-hole-connector-jewelry-findings-diy-rosary-necklace-bracelet-pendant-link-accessories/",
+      "modified_at": "2026-12-23T19:00:52+00:00",
+      "source_modified_at": "2026-12-23 01:13:38",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Accessories",
+          "slug": "jewelry-accessories"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Jewelry Findings Type",
+          "slug": "jewelry-findings-type",
+          "values": ["Connectors"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Place of Origin",
+          "slug": "place-of-origin",
+          "values": ["CN;ZHE"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Brand Name",
+          "slug": "brand-name",
+          "values": ["Mecrt"],
+          "variation": false,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "0.05",
+        "price": "0.05",
+        "tiers": [
+          {
+            "start_quantity": "60",
+            "price": "0.05",
+            "source_sku_id": "110193594595"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "0.04",
+            "source_sku_id": "110193594595"
+          },
+          {
+            "start_quantity": "12000",
+            "price": "0.03",
+            "source_sku_id": "110193594595"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19835,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H83028bbb8ad0491f8af3e58514348aa2d.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H83028bbb8ad0491f8af3e58514348aa2d.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19836,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hb2c8739697a24f0e815795b129216e4bb.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hb2c8739697a24f0e815795b129216e4bb.jpg",
+          "alt": "",
+          "width": 1758,
+          "height": 1758
+        },
+        {
+          "id": 19837,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a69dcd4afb041389b435c98d0142447s.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H5a69dcd4afb041389b435c98d0142447s.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19838,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H504bedde0a4847359606abf1197b8414q.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H504bedde0a4847359606abf1197b8414q.jpg",
+          "alt": "",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Wholesale-Zinc-Alloy-Three-Hole-Connector_1602064092946.html",
+        "group_id": "941222969",
+        "category_id": "202147619",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/H83028bbb8ad0491f8af3e58514348aa2d.png",
+          "https://sc04.alicdn.com/kf/Hb2c8739697a24f0e815795b129216e4bb.jpg",
+          "https://sc04.alicdn.com/kf/H5a69dcd4afb041389b435c98d0142447s.jpg",
+          "https://sc04.alicdn.com/kf/H504bedde0a4847359606abf1197b8414q.jpg"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/Haa8754e2944b44629a74eba0610cc5b2k.jpg",
+          "https://sc04.alicdn.com/kf/H7bf0949e78284d47a39abddb24ab2631k.jpg",
+          "https://sc04.alicdn.com/kf/Ha5a5bf2015c94714a364457240f80607e.png"
+        ]
+      },
+      "variations": []
+    },
+    {
+      "wp_id": 19829,
+      "source_id": "1602065711425",
+      "source_plain_id": "1602065711425",
+      "sku": "ALI-AAE_TMb-AOXiPwuEY8CEKItY",
+      "slug": "wholesale-gold-color-beaded-strand-bracelet-handmade-woven-rosary-bracelet-vintage-fashion-jewelry-accessories",
+      "title": "Wholesale Gold Color Beaded Strand Bracelet Handmade Woven Rosary Bracelet Vintage Fashion Jewelry Accessories",
+      "status": "publish",
+      "product_type": "simple",
+      "url": "https://mecrt.com/product/wholesale-gold-color-beaded-strand-bracelet-handmade-woven-rosary-bracelet-vintage-fashion-jewelry-accessories/",
+      "modified_at": "2026-12-23T19:00:52+00:00",
+      "source_modified_at": "2026-12-24 02:45:38",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 20,
+          "name": "Rosary bracelets",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Jewelry Main Material",
+          "slug": "jewelry-main-material",
+          "values": ["Plastic"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Bracelets or Bangles Type",
+          "slug": "bracelets-or-bangles-type",
+          "values": ["Beaded Bracelets"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Main Stone",
+          "slug": "main-stone",
+          "values": ["Resin"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Jewelry Type",
+          "slug": "jewelry-type",
+          "values": ["Bracelets, Bangles"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Plating",
+          "slug": "plating",
+          "values": ["Gold Plated"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Style",
+          "slug": "style",
+          "values": ["Religious"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Place of Origin",
+          "slug": "place-of-origin",
+          "values": ["CN;ZHE"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Brand Name",
+          "slug": "brand-name",
+          "values": ["Mecrt"],
+          "variation": false,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "2.97",
+        "price": "2.97",
+        "tiers": [
+          {
+            "start_quantity": "600",
+            "price": "2.97",
+            "source_sku_id": "110200240289"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "2.48",
+            "source_sku_id": "110200240289"
+          },
+          {
+            "start_quantity": "12000",
+            "price": "2.15",
+            "source_sku_id": "110200240289"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19830,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H23804655eb4046a2b715cab5109f9c16C.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H23804655eb4046a2b715cab5109f9c16C.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19831,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H316e8d4a979546afa2455581169748e9N.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H316e8d4a979546afa2455581169748e9N.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19832,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha1b5ee8738e34031a99a7fc1b9fec8fft.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Ha1b5ee8738e34031a99a7fc1b9fec8fft.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19833,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H86677119eb364cbdac7c02f4edaacfbdT.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H86677119eb364cbdac7c02f4edaacfbdT.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Wholesale-Gold-Color-Beaded-Strand-Bracelet_1602065711425.html",
+        "group_id": "940281856",
+        "category_id": "202121901",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/H23804655eb4046a2b715cab5109f9c16C.jpg",
+          "https://sc04.alicdn.com/kf/H316e8d4a979546afa2455581169748e9N.jpg",
+          "https://sc04.alicdn.com/kf/Ha1b5ee8738e34031a99a7fc1b9fec8fft.jpg",
+          "https://sc04.alicdn.com/kf/H86677119eb364cbdac7c02f4edaacfbdT.png"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/Hd1ff448313ee4d23be1e547c9180325cl.jpg",
+          "https://sc04.alicdn.com/kf/H9b52115cb07f4086be037eee6a679a82x.jpg",
+          "https://sc04.alicdn.com/kf/H8a9b4907e4e7476991df8844544d85131.jpg"
+        ]
+      },
+      "variations": []
+    },
+    {
+      "wp_id": 19839,
+      "source_id": "1602065621984",
+      "source_plain_id": "1602065621984",
+      "sku": "ALI-AAEBTMb-AOXiPwuEY8CEKyn5",
+      "slug": "wholesale-blue-beaded-long-prayer-necklace-handmade-vintage-fashion-jewelry-accessories-women-men",
+      "title": "Wholesale Blue Beaded Long Prayer Necklace Handmade Vintage Fashion Jewelry Accessories Women Men",
+      "status": "publish",
+      "product_type": "simple",
+      "url": "https://mecrt.com/product/wholesale-blue-beaded-long-prayer-necklace-handmade-vintage-fashion-jewelry-accessories-women-men/",
+      "modified_at": "2026-12-23T19:00:52+00:00",
+      "source_modified_at": "2026-12-24 02:58:59",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 15,
+          "name": "Catholic Rosaries",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Jewelry Main Material",
+          "slug": "jewelry-main-material",
+          "values": ["Lampwork,Glass"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Main Stone",
+          "slug": "main-stone",
+          "values": ["None"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Necklaces Type",
+          "slug": "necklaces-type",
+          "values": ["Beaded Necklaces"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "chain type",
+          "slug": "chain-type",
+          "values": ["Beads"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Length",
+          "slug": "length",
+          "values": ["26inches"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Style",
+          "slug": "style",
+          "values": ["Religious"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Place of Origin",
+          "slug": "place-of-origin",
+          "values": ["CN;ZHE"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Brand Name",
+          "slug": "brand-name",
+          "values": ["Mecrt"],
+          "variation": false,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "4.92",
+        "price": "4.92",
+        "tiers": [
+          {
+            "start_quantity": "600",
+            "price": "4.92",
+            "source_sku_id": "110200109866"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "4.10",
+            "source_sku_id": "110200109866"
+          },
+          {
+            "start_quantity": "12000",
+            "price": "3.55",
+            "source_sku_id": "110200109866"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19840,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H84a0b00639614999806d4489b4ba762eX.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H84a0b00639614999806d4489b4ba762eX.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19841,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf7753ea2b31a4a879dee249193e59fcag.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hf7753ea2b31a4a879dee249193e59fcag.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19842,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8e2154ae97454b428d500269985e5ef7w.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H8e2154ae97454b428d500269985e5ef7w.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19843,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9f813294ba914974b5f8989da050d064u.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H9f813294ba914974b5f8989da050d064u.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19844,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9e0fcd3d35454c89877e459816a3c75dE.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H9e0fcd3d35454c89877e459816a3c75dE.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Wholesale-Blue-Beaded-Long-Prayer-Necklace_1602065621984.html",
+        "group_id": "940080769",
+        "category_id": "202121702",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/H84a0b00639614999806d4489b4ba762eX.jpg",
+          "https://sc04.alicdn.com/kf/Hf7753ea2b31a4a879dee249193e59fcag.jpg",
+          "https://sc04.alicdn.com/kf/H8e2154ae97454b428d500269985e5ef7w.jpg",
+          "https://sc04.alicdn.com/kf/H9f813294ba914974b5f8989da050d064u.jpg",
+          "https://sc04.alicdn.com/kf/H9e0fcd3d35454c89877e459816a3c75dE.jpg"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/H3ff2b0b5be7f4d4894a8dd4abc1da26bP.jpg",
+          "https://sc04.alicdn.com/kf/H9e679a8287144faf87b34f2c7d57221eT.jpg",
+          "https://sc04.alicdn.com/kf/H551c62582f6747b68892103be2a6f73eb.jpg",
+          "https://sc04.alicdn.com/kf/H4ae0e2ac6812465eb53d569dab8ab018N.jpg"
+        ]
+      },
+      "variations": []
     }
   ]
 }
