@@ -9,5 +9,48 @@ import logo from '~/assets/images/ouooo-logo.svg';
     display: block;
     width: auto;
     height: 1.75rem;
+    transform-origin: center;
+    transition:
+      filter 220ms ease,
+      transform 220ms ease;
+  }
+
+  :global(a:hover) .ouooo-logo,
+  :global(a:focus-visible) .ouooo-logo {
+    filter: brightness(0.76) saturate(1.18);
+    animation: ouooo-logo-wiggle 520ms ease-out;
+  }
+
+  :global(a:active) .ouooo-logo {
+    filter: brightness(0.68) saturate(1.2);
+    animation: none;
+    transform: scale(0.97);
+  }
+
+  @keyframes ouooo-logo-wiggle {
+    0% {
+      transform: translateY(0) rotate(0) scale(1);
+    }
+    28% {
+      transform: translateY(-2px) rotate(-2deg) scale(1.035);
+    }
+    58% {
+      transform: translateY(0) rotate(1.6deg) scale(1.025);
+    }
+    100% {
+      transform: translateY(-0.5px) rotate(0) scale(1.02);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ouooo-logo {
+      transition: filter 180ms ease;
+    }
+
+    :global(a:hover) .ouooo-logo,
+    :global(a:focus-visible) .ouooo-logo {
+      animation: none;
+      transform: none;
+    }
   }
 </style>
