@@ -3,16 +3,12 @@
   "locale": "zh-hans",
   "sourceLocale": "en",
   "sourceCatalogHash": "114e57a05a6ddd96ea6313769b387eab35f3c3adc39e12cbb2fcbb1b7336394a",
-  "generatedAt": "2026-12-23T19:51:27.753Z",
+  "generatedAt": "2026-12-24T19:49:09.702Z",
   "sync": {
     "mode": "incremental",
-    "cursor": "2026-12-21T21:53:29.479Z",
+    "cursor": "2026-12-23T19:44:55.595Z",
     "modifiedAfter": null,
-    "changedProductIds": [
-      "1602065711425",
-      "1602064092946",
-      "1602065621984"
-    ],
+    "changedProductIds": [],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -35,24 +31,21 @@
     "brooch": "胸针",
     "uncategorized": "未分类"
   },
-  "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
+  "categoryGlossarySourceHash": "4690718f2518f328993371574e4d34d0eed00278188b4d27ba1769813161dfca",
   "translationSummary": {
     "ready": 1143,
     "skipped": 1,
     "skippedProductIds": [
       "1602065621984"
     ],
-    "reused": 1141,
-    "generated": 2,
-    "generatedProductIds": [
-      "1602064092946",
-      "1602065711425"
-    ],
+    "reused": 1143,
+    "generated": 0,
+    "generatedProductIds": [],
     "gaveUp": 0,
     "gaveUpSkipped": 2,
     "dropped": 0,
     "droppedProductIds": [],
-    "retriedBacklog": 0,
+    "retriedBacklog": 1,
     "glossaryReused": true
   },
   "translationBacklog": [
@@ -274,7 +267,7 @@
   ],
   "translationRetries": {
     "1602065621984": {
-      "count": 1,
+      "count": 2,
       "sourceHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f"
     }
   },
