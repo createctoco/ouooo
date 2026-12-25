@@ -1,12 +1,17 @@
 {
   "schemaVersion": 3,
   "locale": "en",
-  "generatedAt": "2026-12-24T19:43:20.278Z",
+  "generatedAt": "2026-12-25T19:30:46.611Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-23T19:44:55.595Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602068559871",
+      "1602068633566",
+      "1602068605624",
+      "1602054984866"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -17,9 +22,9 @@
     ]
   },
   "enrichmentSummary": {
-    "generated": 0,
+    "generated": 3,
     "reused": 1146,
-    "source_fallback": 0
+    "source_fallback": 1
   },
   "products": [
     {
@@ -261164,6 +261169,937 @@
             "contentHash": "a3171aa0dd7084c64230dcafddd389efcb2162fc822ca5989ce4e0aa91defb1f",
             "attempts": 0,
             "updatedAt": "2026-12-23T19:45:08.252Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602068559871",
+      "sourceId": "1602068559871",
+      "sourceFingerprint": "a4244f9e8870d64d6300f19797dba3cf01ea9c71d358ef6ebf4d4f3bd292cf1a",
+      "locale": "en",
+      "slug": "wholesale-hand-woven-cross-prayer-bracelet-rhinestone-adjustable-rope-magnetic-buckle-religious-jewelry-gift",
+      "title": "Hand-Woven Cross Prayer Bracelet with Rhinestones",
+      "eyebrow": "Hand-woven cross prayer bracelet with rhinestones and magnetic buckle",
+      "summary": "A hand-woven cross prayer bracelet featuring rhinestone accents, an adjustable rope, and a magnetic buckle. The bracelet is available in 25 color variants, including colorful options and classic black, red, and white, making it suitable for religious jewelry assortments.",
+      "description": "This hand-woven cross prayer bracelet combines a knotted rope construction with rhinestone accents and a magnetic buckle closure. The adjustable rope allows the fit to be modified, while the magnetic buckle offers a secure fastening. With 25 color variants ranging from colorful combinations to black, red, and white, the bracelet can be merchandised as part of a religious jewelry or rosary bracelet range. The product is categorized as a rosary bracelet, and the cross design serves as a devotional reference.",
+      "catholicContext": "The Rosary is a Catholic prayer centered on contemplation of events in the lives of Jesus Christ and the Virgin Mary; the traditional mysteries are grouped as Joyful, Luminous, Sorrowful, and Glorious.",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Rosary bracelets",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H7852817cfea943baa96e087c7a319726O.webp",
+      "imageAlt": "Hand-Woven Cross Prayer Bracelet with Rhinestones",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7852817cfea943baa96e087c7a319726O.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He601111db49148c4b9e8869f82e4d858i.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha16a5d6fcca34d7e854b7430e4c2534f1.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hbf872b97329746febe48e43b0fe3343ex.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6f842b67b0ab4b999846e32f786c5142g.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6c449fb34b6c442192533ecb9e6a36acg.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd72ad17646724ce19f6ebdaf03d8a6453.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-9",
+          "label": "colorful-9",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--9"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H20a7db1fc01d4a3a83635989b04b979c8.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-10",
+          "label": "colorful-10",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--10"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H127838c5a15f40ebbce5994658fbbd41J.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-7",
+          "label": "colorful-7",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H372d1b811c1c4b17be6f355fec860f4d0.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-8",
+          "label": "colorful-8",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--8"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9da1e0e1491a48adaf6c400c3601c235M.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-5",
+          "label": "colorful-5",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H95b36011ea33455989bb3375d21e2d86e.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-6",
+          "label": "colorful-6",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8d54664602354e0e9eb78eeb3645f606G.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - black",
+          "label": "black",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V-3327837"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf453ba027fb4457889430356d3cf13304.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-4",
+          "label": "colorful-4",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H348d15d87d6f4a2abfaeb4ff301202b9n.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-17",
+          "label": "colorful-17",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--17"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H87a845e4735748e6b24309a361299284G.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-18",
+          "label": "colorful-18",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--18"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H55d82f2038494282b0c46eee7f9fa05do.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-15",
+          "label": "colorful-15",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--15"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H22a7b8bcb4b948519742f8bc3a9fa051g.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-16",
+          "label": "colorful-16",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--16"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a86378a69b1427b9c5977894911da71L.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-13",
+          "label": "colorful-13",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--13"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8373cba1187f4369bd5e2f95abdf8ca07.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-14",
+          "label": "colorful-14",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--14"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7e629afb70904e2e8bc57f5d91f19157t.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-11",
+          "label": "colorful-11",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--11"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H037cd575257841228db9e4969ff7e268p.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-12",
+          "label": "colorful-12",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--12"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H03220db662ea483fab9d9d5cbc81f665P.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-23",
+          "label": "colorful-23",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--23"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3647bd70570e4e239f921fabce2c1a4a6.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-24",
+          "label": "colorful-24",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--24"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4188b051ecf54b45ac61af45cfd8c7dfX.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-21",
+          "label": "colorful-21",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--21"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4d1134bdd06245ecace9f17401336e29i.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-22",
+          "label": "colorful-22",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--22"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf51870c70b7e4add95041b7682917af86.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-19",
+          "label": "colorful-19",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--19"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1fae8fda10c04c398d43a37d2d6bb881q.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - colorful-20",
+          "label": "colorful-20",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--20"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H51bedc3fcbf548cf8a8bc79fd45beaf7Y.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - red",
+          "label": "red",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V-3331260"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H874789bbcfb54aa7aa52a1e1240035eaV.webp",
+          "alt": "Hand-Woven Cross Prayer Bracelet with Rhinestones - white",
+          "label": "white",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V-3331185"
+        }
+      ],
+      "accent": "#8b6b4a",
+      "features": [
+        "Hand-woven rope construction",
+        "Rhinestone accents",
+        "Adjustable rope for fit adjustment",
+        "Magnetic buckle closure",
+        "Cross design",
+        "Available in 25 color variants, including colorful, black, red, and white"
+      ],
+      "specifications": [
+        {
+          "name": "Construction",
+          "value": "Hand-woven rope"
+        },
+        {
+          "name": "Accents",
+          "value": "Rhinestones"
+        },
+        {
+          "name": "Closure",
+          "value": "Magnetic buckle"
+        },
+        {
+          "name": "Adjustability",
+          "value": "Adjustable rope"
+        },
+        {
+          "name": "Design",
+          "value": "Cross"
+        },
+        {
+          "name": "Color variants",
+          "value": "25 variants including colorful, black, red, and white"
+        }
+      ],
+      "applications": [
+        "Religious jewelry assortments",
+        "Rosary bracelet displays",
+        "Devotional gift retail",
+        "Wholesale prayer bracelet selection"
+      ],
+      "faq": [
+        {
+          "question": "What color variants are available for this bracelet?",
+          "answer": "The bracelet is offered in 25 variants: 21 colorful combinations plus black, red, and white."
+        },
+        {
+          "question": "How does the bracelet fasten and adjust?",
+          "answer": "It uses a magnetic buckle closure and an adjustable rope to modify the fit."
+        },
+        {
+          "question": "What materials are used in the bracelet?",
+          "answer": "The product facts describe a hand-woven rope construction with rhinestone accents and a magnetic buckle, but do not specify the rope fiber or metal type."
+        }
+      ],
+      "pricing": {
+        "price": "0.31",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.31",
+          "max": "1.16"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Hand-Woven Cross Prayer Bracelet with Rhinestones",
+          "description": "Hand-woven cross prayer bracelet with rhinestone accents, adjustable rope, and magnetic buckle. Available in 25 color variants for religious jewelry assortments.",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m",
+          "image": [
+            "https://sc04.alicdn.com/kf/H7852817cfea943baa96e087c7a319726O.jpg",
+            "https://sc04.alicdn.com/kf/He601111db49148c4b9e8869f82e4d858i.jpg",
+            "https://sc04.alicdn.com/kf/Ha16a5d6fcca34d7e854b7430e4c2534f1.jpg",
+            "https://sc04.alicdn.com/kf/Hbf872b97329746febe48e43b0fe3343ex.jpg",
+            "https://sc04.alicdn.com/kf/H6f842b67b0ab4b999846e32f786c5142g.jpg",
+            "https://sc04.alicdn.com/kf/H6c449fb34b6c442192533ecb9e6a36acg.jpg"
+          ],
+          "category": "Rosary bracelets",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Construction",
+              "value": "Hand-woven rope"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Accents",
+              "value": "Rhinestones"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Closure",
+              "value": "Magnetic buckle"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Adjustability",
+              "value": "Adjustable rope"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Design",
+              "value": "Cross"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Color variants",
+              "value": "25 variants including colorful, black, red, and white"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.31",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.31",
+              "maxPrice": "1.16",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What color variants are available for this bracelet?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The bracelet is offered in 25 variants: 21 colorful combinations plus black, red, and white."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does the bracelet fasten and adjust?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It uses a magnetic buckle closure and an adjustable rope to modify the fit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What materials are used in the bracelet?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The product facts describe a hand-woven rope construction with rhinestone accents and a magnetic buckle, but do not specify the rope fiber or metal type."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+            "contentHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:32.211Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602068633566",
+      "sourceId": "1602068633566",
+      "sourceFingerprint": "aee4ae4668a1d5c8db0caccd2ddc5c06286c8a3dd2e14672893a24089966f8f5",
+      "locale": "en",
+      "slug": "wholesale-natural-wood-bead-cross-bracelet-handmade-elastic-beaded-bracelet-unisex-vintage-jewelry-accessories",
+      "title": "Natural Wood Bead Cross Bracelet",
+      "eyebrow": "Wood bead cross bracelet",
+      "summary": "A handmade elastic bracelet of natural wood beads with a cross pendant. Offered in three variants: brown with a large cross, gray with a large cross, and gray with a small cross. The sandalwood construction gives each bracelet a natural grain and a vintage look.",
+      "description": "This wood bead cross bracelet is handmade with an elastic cord, so it stretches to fit most wrists. The beads are natural sandalwood, and the cross pendant is integrated into the design. Choose from three variants: a brown bracelet with a large cross, a gray bracelet with a large cross, or a gray bracelet with a small cross. The unisex styling and vintage aesthetic suit everyday wear or devotional use.",
+      "catholicContext": "The cross is a central Christian symbol; this bracelet features a cross pendant, but no corpus is specified, so it is not a crucifix.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Rosary bracelets",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H3f0663637eda40e28916c8e2ea7e5e1fc.webp",
+      "imageAlt": "Natural Wood Bead Cross Bracelet",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3f0663637eda40e28916c8e2ea7e5e1fc.webp",
+          "alt": "Natural Wood Bead Cross Bracelet"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5d768d8eb6f04ff89848a0e95044ca930.webp",
+          "alt": "Natural Wood Bead Cross Bracelet"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He53ba2062bc34657b29e1a3f0c64f6afL.webp",
+          "alt": "Natural Wood Bead Cross Bracelet"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He44e4afe099f497aa5a7a0bf8c9a3767T.webp",
+          "alt": "Natural Wood Bead Cross Bracelet"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f26acb2f94045919e0e07ae67571e67K.webp",
+          "alt": "Natural Wood Bead Cross Bracelet"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H12be8c20f3cc4c10b432d6350bce1413q.webp",
+          "alt": "Natural Wood Bead Cross Bracelet"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H64b8bf40b8ea48cca9d684315b97378fz.webp",
+          "alt": "Natural Wood Bead Cross Bracelet - brown-large-cross-sandalwood-bracelet-walnut",
+          "label": "brown-large-cross-sandalwood-bracelet-walnut",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1ed9cbcc041847fd84caa5aad72eb2043.webp",
+          "alt": "Natural Wood Bead Cross Bracelet - gray-big-cross-sandalwood-bracelet",
+          "label": "gray-big-cross-sandalwood-bracelet",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H85a7f0395f534e1b9d40babdaabe07b78.webp",
+          "alt": "Natural Wood Bead Cross Bracelet - gray-small-cross-sandalwood-bracelet",
+          "label": "gray-small-cross-sandalwood-bracelet",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H-V--1"
+        }
+      ],
+      "accent": "#6f7c72",
+      "features": [
+        "Handmade elastic beaded bracelet",
+        "Natural sandalwood beads",
+        "Cross pendant",
+        "Available in three variants: brown large cross, gray large cross, gray small cross",
+        "Unisex vintage style"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Natural sandalwood beads, elastic cord"
+        },
+        {
+          "name": "Variants",
+          "value": "Brown-Large Cross Sandalwood Bracelet (Walnut), Gray-Big Cross Sandalwood Bracelet, Gray-Small Cross Sandalwood Bracelet"
+        },
+        {
+          "name": "Style",
+          "value": "Vintage, unisex"
+        }
+      ],
+      "applications": [
+        "Everyday accessory",
+        "Devotional wear",
+        "Gift giving"
+      ],
+      "faq": [
+        {
+          "question": "What are the differences between the three variants?",
+          "answer": "The variants differ by color and cross size: brown with a large cross, gray with a large cross, and gray with a small cross."
+        },
+        {
+          "question": "Is the bracelet adjustable?",
+          "answer": "The bracelet uses an elastic cord for stretch, but no adjustable closure is specified."
+        },
+        {
+          "question": "What material are the beads?",
+          "answer": "The beads are made from natural sandalwood."
+        }
+      ],
+      "pricing": {
+        "price": "1.25",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.90",
+          "max": "1.25"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Natural Wood Bead Cross Bracelet",
+          "description": "Handmade elastic wood bead bracelet with a cross pendant, available in three sandalwood variants: brown large cross, gray large cross, and gray small cross.",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H",
+          "image": [
+            "https://sc04.alicdn.com/kf/H3f0663637eda40e28916c8e2ea7e5e1fc.jpg",
+            "https://sc04.alicdn.com/kf/H5d768d8eb6f04ff89848a0e95044ca930.jpg",
+            "https://sc04.alicdn.com/kf/He53ba2062bc34657b29e1a3f0c64f6afL.jpg",
+            "https://sc04.alicdn.com/kf/He44e4afe099f497aa5a7a0bf8c9a3767T.jpg",
+            "https://sc04.alicdn.com/kf/H0f26acb2f94045919e0e07ae67571e67K.jpg",
+            "https://sc04.alicdn.com/kf/H12be8c20f3cc4c10b432d6350bce1413q.jpg"
+          ],
+          "category": "Rosary bracelets",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Natural sandalwood beads, elastic cord"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variants",
+              "value": "Brown-Large Cross Sandalwood Bracelet (Walnut), Gray-Big Cross Sandalwood Bracelet, Gray-Small Cross Sandalwood Bracelet"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Vintage, unisex"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.25",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.90",
+              "maxPrice": "1.25",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What are the differences between the three variants?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The variants differ by color and cross size: brown with a large cross, gray with a large cross, and gray with a small cross."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the bracelet adjustable?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The bracelet uses an elastic cord for stretch, but no adjustable closure is specified."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What material are the beads?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The beads are made from natural sandalwood."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+            "contentHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:31.895Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602068605624",
+      "sourceId": "1602068605624",
+      "sourceFingerprint": "f03a07a27109dc877debaf585093cee80ea27d8468f5f38c793e260d065aa05a",
+      "locale": "en",
+      "slug": "custom-acrylic-desktop-ornament-festival-commemorative-decoration-personalized-nine-sided-interior-decoration-wholesale",
+      "title": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration",
+      "eyebrow": "Ornaments",
+      "summary": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration Personalized Nine Sided Interior Decoration Wholesale",
+      "description": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration Personalized Nine Sided Interior Decoration Wholesale",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ornaments",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H0f07a2fb9f3e474fabd9c5c64489d1f5P.webp",
+      "imageAlt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f07a2fb9f3e474fabd9c5c64489d1f5P.webp",
+          "alt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha88156ede3a844adae5aa1ab6fd5ac52Z.webp",
+          "alt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7c1b4c6a15984e70b7b859f251515c7eN.webp",
+          "alt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Heebebd469953479d81d34970a68e92adp.webp",
+          "alt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Haa7beadbd0ee438da86075167f1946dcA.webp",
+          "alt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H43939bbf20754a459a66f3481f63c58eG.webp",
+          "alt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd5d0e97315c24c76a2953e0f915f3769F.webp",
+          "alt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration - c-881-green",
+          "label": "c-881-green",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd2a3c48b22084309a2beb45f291265d1l.webp",
+          "alt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration - c-881-pink",
+          "label": "c-881-pink",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5eff2712af8247c7a8749701d6804432H.webp",
+          "alt": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration - c-881-blue",
+          "label": "c-881-blue",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh-V--2"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Variant: C-881 blue, C-881 green, C-881 pink"
+      ],
+      "specifications": [
+        {
+          "name": "Variant",
+          "value": "C-881 blue, C-881 green, C-881 pink"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "0.81",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.59",
+          "max": "0.81"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration",
+          "description": "Custom Acrylic Desktop Ornament Festival Commemorative Decoration Personalized Nine Sided Interior Decoration Wholesale",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh",
+          "image": [
+            "https://sc04.alicdn.com/kf/H0f07a2fb9f3e474fabd9c5c64489d1f5P.jpg",
+            "https://sc04.alicdn.com/kf/Ha88156ede3a844adae5aa1ab6fd5ac52Z.jpg",
+            "https://sc04.alicdn.com/kf/H7c1b4c6a15984e70b7b859f251515c7eN.jpg",
+            "https://sc04.alicdn.com/kf/Heebebd469953479d81d34970a68e92adp.jpg",
+            "https://sc04.alicdn.com/kf/Haa7beadbd0ee438da86075167f1946dcA.jpg",
+            "https://sc04.alicdn.com/kf/H43939bbf20754a459a66f3481f63c58eG.jpg"
+          ],
+          "category": "Ornaments",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variant",
+              "value": "C-881 blue, C-881 green, C-881 pink"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.81",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.59",
+              "maxPrice": "0.81",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+            "contentHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:45.691Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602054984866",
+      "sourceId": "1602054984866",
+      "sourceFingerprint": "aec53d11bba3bc9093f422ac2dcd08504f74e84d9109c7544dc255d9a9ae418c",
+      "locale": "en",
+      "slug": "wholesale-handmade-grey-beaded-strand-bracelet-vintage-style-prayer-beads-diy-jewelry-accessories-women-men",
+      "title": "Handmade Grey Beaded Prayer Bracelet, Unisex Zinc Alloy",
+      "eyebrow": "Handmade Grey Beaded Prayer Bracelet",
+      "summary": "A handmade grey beaded bracelet with a vintage religious style, designed for unisex wear. Made from zinc alloy, it serves as a prayer bead accessory or DIY jewelry component. Ideal as a gift.",
+      "description": "This handmade bracelet features grey beads strung on a strand, finished in a vintage religious style. The zinc alloy construction gives it a durable metal base. The unisex design suits both men and women, and the piece can be worn as a prayer bead bracelet or used in DIY jewelry projects. As a wholesale item from OUOOO, it is offered for buyers seeking religious accessories. The place of origin is Zhejiang, China. Contact us for ordering details.",
+      "catholicContext": "The Rosary is a Catholic prayer centered on contemplation of events in the lives of Jesus Christ and the Virgin Mary.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Rosary bracelets",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAEdTMb-AOXiPwuEY8CHTV67",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hd1a989c2a194418f869bd05d30f26f04K.webp",
+      "imageAlt": "Handmade Grey Beaded Prayer Bracelet, Unisex Zinc Alloy",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd1a989c2a194418f869bd05d30f26f04K.webp",
+          "alt": "Handmade Grey Beaded Prayer Bracelet, Unisex Zinc Alloy"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd8444b9f7fe4424cb57b88b906f22ab9x.webp",
+          "alt": "Handmade Grey Beaded Prayer Bracelet, Unisex Zinc Alloy"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9c38b6e6d3a8400d93d821c7637c8b21t.webp",
+          "alt": "Handmade Grey Beaded Prayer Bracelet, Unisex Zinc Alloy"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5bd06314b5574a7fa9f3166798c48db9P.webp",
+          "alt": "Handmade Grey Beaded Prayer Bracelet, Unisex Zinc Alloy"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcfa49c54eb8e41b8aa502ae7e714ec2dg.webp",
+          "alt": "Handmade Grey Beaded Prayer Bracelet, Unisex Zinc Alloy"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "Handmade grey beaded strand",
+        "Vintage religious style",
+        "Zinc alloy construction",
+        "Unisex design",
+        "Suitable for DIY jewelry",
+        "Gift occasion"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Zinc alloy"
+        },
+        {
+          "name": "Bracelet type",
+          "value": "Beaded"
+        },
+        {
+          "name": "Gender",
+          "value": "Unisex"
+        },
+        {
+          "name": "Style",
+          "value": "Religious"
+        },
+        {
+          "name": "Occasion",
+          "value": "Gift"
+        },
+        {
+          "name": "Place of origin",
+          "value": "Zhejiang, China"
+        }
+      ],
+      "applications": [
+        "Wearing as a prayer bead bracelet",
+        "Gift giving",
+        "DIY jewelry making"
+      ],
+      "faq": [
+        {
+          "question": "What material is the bracelet made from?",
+          "answer": "The bracelet is made from zinc alloy."
+        },
+        {
+          "question": "Is the bracelet suitable for both men and women?",
+          "answer": "Yes, the design is unisex."
+        },
+        {
+          "question": "Can the bracelet be used for DIY jewelry projects?",
+          "answer": "Yes, the beaded strand is suitable for DIY jewelry making."
+        }
+      ],
+      "pricing": {
+        "price": "1.45",
+        "regularPrice": "1.45",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.98",
+          "max": "1.45"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Handmade Grey Beaded Prayer Bracelet, Unisex Zinc Alloy",
+          "description": "Handmade grey beaded prayer bracelet in vintage religious style, unisex, made of zinc alloy. Suitable as a gift. Wholesale from OUOOO. Contact us for inquiries.",
+          "sku": "ALI-AAEdTMb-AOXiPwuEY8CHTV67",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hd1a989c2a194418f869bd05d30f26f04K.jpg",
+            "https://sc04.alicdn.com/kf/Hd8444b9f7fe4424cb57b88b906f22ab9x.jpg",
+            "https://sc04.alicdn.com/kf/H9c38b6e6d3a8400d93d821c7637c8b21t.jpg",
+            "https://sc04.alicdn.com/kf/H5bd06314b5574a7fa9f3166798c48db9P.jpg",
+            "https://sc04.alicdn.com/kf/Hcfa49c54eb8e41b8aa502ae7e714ec2dg.jpg"
+          ],
+          "category": "Rosary bracelets",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Zinc alloy"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Bracelet type",
+              "value": "Beaded"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Gender",
+              "value": "Unisex"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religious"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Occasion",
+              "value": "Gift"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Place of origin",
+              "value": "Zhejiang, China"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.45",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.98",
+              "maxPrice": "1.45",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What material is the bracelet made from?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The bracelet is made from zinc alloy."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the bracelet suitable for both men and women?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, the design is unisex."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can the bracelet be used for DIY jewelry projects?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, the beaded strand is suitable for DIY jewelry making."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+            "contentHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:27.494Z",
             "model": "deepseek-v4-flash"
           }
         }
