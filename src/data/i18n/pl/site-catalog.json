@@ -2,13 +2,18 @@
   "schemaVersion": 3,
   "locale": "pl",
   "sourceLocale": "en",
-  "sourceCatalogHash": "114e57a05a6ddd96ea6313769b387eab35f3c3adc39e12cbb2fcbb1b7336394a",
-  "generatedAt": "2026-12-24T19:46:44.750Z",
+  "sourceCatalogHash": "c4f2aa805138e39ffbbc0f924c35d6f27cd2489a619cf48c2b339786b6bff50d",
+  "generatedAt": "2026-12-25T19:34:21.942Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-23T19:44:55.595Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602068559871",
+      "1602068633566",
+      "1602068605624",
+      "1602054984866"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +38,17 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1138,
+    "ready": 1142,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1138,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 4,
+    "generatedProductIds": [
+      "1602068559871",
+      "1602068633566",
+      "1602068605624",
+      "1602054984866"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 8,
     "dropped": 0,
@@ -266913,6 +266923,969 @@
             "contentHash": "2446658bd3029fa6dfd7555d3cb8e904c9be4d57482ef2f083859acf65bc94eb",
             "attempts": 1,
             "updatedAt": "2026-12-23T19:48:54.008Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602068559871",
+      "sourceId": "1602068559871",
+      "sourceFingerprint": "a4244f9e8870d64d6300f19797dba3cf01ea9c71d358ef6ebf4d4f3bd292cf1a",
+      "locale": "pl",
+      "slug": "wholesale-hand-woven-cross-prayer-bracelet-rhinestone-adjustable-rope-magnetic-buckle-religious-jewelry-gift",
+      "title": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami",
+      "eyebrow": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem, kryształkami i magnetycznym zapięciem",
+      "summary": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem, ozdobiona kryształkami, z regulowanym sznurkiem i magnetycznym zapięciem. Bransoletka jest dostępna w 25 wariantach kolorystycznych, w tym w wersjach wielobarwnych oraz klasycznych: czarnej, czerwonej i białej, co czyni ją odpowiednią do asortymentu biżuterii religijnej.",
+      "description": "Ta ręcznie pleciona bransoletka modlitewna z krzyżykiem łączy konstrukcję z plecionego sznurka z kryształkami oraz magnetycznym zapięciem. Regulowany sznurek pozwala dopasować obwód, a magnetyczne zapięcie zapewnia pewne zamknięcie. W 25 wariantach kolorystycznych — od wielobarwnych zestawień po czarny, czerwony i biały — bransoletkę można prezentować w ramach asortymentu biżuterii religijnej lub bransoletek różańcowych. Produkt jest sklasyfikowany jako bransoletka różańcowa, a wzór krzyżyka pełni funkcję odniesienia dewocyjnego.",
+      "catholicContext": "Różaniec to katolicka modlitwa skoncentrowana na kontemplacji wydarzeń z życia Jezusa Chrystusa i Najświętszej Maryi Panny; tradycyjne tajemnice są pogrupowane jako radosne, światła, bolesne i chwalebne.",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bransoletki różańcowe",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H7852817cfea943baa96e087c7a319726O.webp",
+      "imageAlt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7852817cfea943baa96e087c7a319726O.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He601111db49148c4b9e8869f82e4d858i.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha16a5d6fcca34d7e854b7430e4c2534f1.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hbf872b97329746febe48e43b0fe3343ex.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6f842b67b0ab4b999846e32f786c5142g.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6c449fb34b6c442192533ecb9e6a36acg.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd72ad17646724ce19f6ebdaf03d8a6453.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-9",
+          "label": "colorful-9",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--9"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H20a7db1fc01d4a3a83635989b04b979c8.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-10",
+          "label": "colorful-10",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--10"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H127838c5a15f40ebbce5994658fbbd41J.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-7",
+          "label": "colorful-7",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H372d1b811c1c4b17be6f355fec860f4d0.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-8",
+          "label": "colorful-8",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--8"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9da1e0e1491a48adaf6c400c3601c235M.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-5",
+          "label": "colorful-5",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H95b36011ea33455989bb3375d21e2d86e.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-6",
+          "label": "colorful-6",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8d54664602354e0e9eb78eeb3645f606G.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - black",
+          "label": "black",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V-3327837"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf453ba027fb4457889430356d3cf13304.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-4",
+          "label": "colorful-4",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H348d15d87d6f4a2abfaeb4ff301202b9n.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-17",
+          "label": "colorful-17",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--17"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H87a845e4735748e6b24309a361299284G.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-18",
+          "label": "colorful-18",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--18"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H55d82f2038494282b0c46eee7f9fa05do.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-15",
+          "label": "colorful-15",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--15"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H22a7b8bcb4b948519742f8bc3a9fa051g.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-16",
+          "label": "colorful-16",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--16"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a86378a69b1427b9c5977894911da71L.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-13",
+          "label": "colorful-13",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--13"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8373cba1187f4369bd5e2f95abdf8ca07.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-14",
+          "label": "colorful-14",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--14"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7e629afb70904e2e8bc57f5d91f19157t.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-11",
+          "label": "colorful-11",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--11"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H037cd575257841228db9e4969ff7e268p.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-12",
+          "label": "colorful-12",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--12"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H03220db662ea483fab9d9d5cbc81f665P.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-23",
+          "label": "colorful-23",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--23"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3647bd70570e4e239f921fabce2c1a4a6.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-24",
+          "label": "colorful-24",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--24"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4188b051ecf54b45ac61af45cfd8c7dfX.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-21",
+          "label": "colorful-21",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--21"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4d1134bdd06245ecace9f17401336e29i.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-22",
+          "label": "colorful-22",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--22"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf51870c70b7e4add95041b7682917af86.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-19",
+          "label": "colorful-19",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--19"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1fae8fda10c04c398d43a37d2d6bb881q.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - colorful-20",
+          "label": "colorful-20",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--20"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H51bedc3fcbf548cf8a8bc79fd45beaf7Y.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - red",
+          "label": "red",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V-3331260"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H874789bbcfb54aa7aa52a1e1240035eaV.webp",
+          "alt": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami - white",
+          "label": "white",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V-3331185"
+        }
+      ],
+      "accent": "#8b6b4a",
+      "features": [
+        "Konstrukcja z ręcznie plecionego sznurka",
+        "Ozdoby z kryształków",
+        "Regulowany sznurek do dopasowania obwodu",
+        "Magnetyczne zapięcie",
+        "Wzór krzyżyka",
+        "Dostępna w 25 wariantach kolorystycznych, w tym wielobarwnych, czarnym, czerwonym i białym"
+      ],
+      "specifications": [
+        {
+          "name": "Konstrukcja",
+          "value": "Ręcznie pleciony sznurek"
+        },
+        {
+          "name": "Ozdoby",
+          "value": "Kryształki"
+        },
+        {
+          "name": "Zapięcie",
+          "value": "Magnetyczne zapięcie"
+        },
+        {
+          "name": "Regulacja",
+          "value": "Regulowany sznurek"
+        },
+        {
+          "name": "Wzór",
+          "value": "Krzyżyk"
+        },
+        {
+          "name": "Warianty kolorystyczne",
+          "value": "25 wariantów, w tym wielobarwne, czarny, czerwony i biały"
+        }
+      ],
+      "applications": [
+        "Asortyment biżuterii religijnej",
+        "Ekspozycje bransoletek różańcowych",
+        "Sprzedaż detaliczna prezentów dewocyjnych",
+        "Hurtowy wybór bransoletek modlitewnych"
+      ],
+      "faq": [
+        {
+          "question": "Jakie warianty kolorystyczne są dostępne dla tej bransoletki?",
+          "answer": "Bransoletka jest oferowana w 25 wariantach: 21 wielobarwnych zestawieniach oraz w kolorach czarnym, czerwonym i białym."
+        },
+        {
+          "question": "W jaki sposób bransoletka się zapina i reguluje?",
+          "answer": "Służy do tego magnetyczne zapięcie oraz regulowany sznurek umożliwiający dopasowanie obwodu."
+        },
+        {
+          "question": "Jakie materiały zastosowano w bransoletce?",
+          "answer": "Dane produktu opisują konstrukcję z ręcznie plecionego sznurka z kryształkami i magnetycznym zapięciem, ale nie określają rodzaju włókna sznurka ani rodzaju metalu."
+        }
+      ],
+      "pricing": {
+        "price": "0.31",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.31",
+          "max": "1.16"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem i kryształkami",
+          "description": "Ręcznie pleciona bransoletka modlitewna z krzyżykiem, ozdobiona kryształkami, z regulowanym sznurkiem i magnetycznym zapięciem. Bransoletka jest dostępna w 25 wariantach kolorystycznych, w tym w wersjach wielobarwnych oraz klasycznych: czarnej, czerwonej i białej, co czyni ją odpowiednią do asortymentu biżuterii religijnej.",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m",
+          "image": [
+            "https://sc04.alicdn.com/kf/H7852817cfea943baa96e087c7a319726O.jpg",
+            "https://sc04.alicdn.com/kf/He601111db49148c4b9e8869f82e4d858i.jpg",
+            "https://sc04.alicdn.com/kf/Ha16a5d6fcca34d7e854b7430e4c2534f1.jpg",
+            "https://sc04.alicdn.com/kf/Hbf872b97329746febe48e43b0fe3343ex.jpg",
+            "https://sc04.alicdn.com/kf/H6f842b67b0ab4b999846e32f786c5142g.jpg",
+            "https://sc04.alicdn.com/kf/H6c449fb34b6c442192533ecb9e6a36acg.jpg"
+          ],
+          "category": "Bransoletki różańcowe",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Konstrukcja",
+              "value": "Ręcznie pleciony sznurek"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Ozdoby",
+              "value": "Kryształki"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Zapięcie",
+              "value": "Magnetyczne zapięcie"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Regulacja",
+              "value": "Regulowany sznurek"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Wzór",
+              "value": "Krzyżyk"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Warianty kolorystyczne",
+              "value": "25 wariantów, w tym wielobarwne, czarny, czerwony i biały"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.31",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.31",
+              "maxPrice": "1.16",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Jakie warianty kolorystyczne są dostępne dla tej bransoletki?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bransoletka jest oferowana w 25 wariantach: 21 wielobarwnych zestawieniach oraz w kolorach czarnym, czerwonym i białym."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "W jaki sposób bransoletka się zapina i reguluje?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Służy do tego magnetyczne zapięcie oraz regulowany sznurek umożliwiający dopasowanie obwodu."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jakie materiały zastosowano w bransoletce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Dane produktu opisują konstrukcję z ręcznie plecionego sznurka z kryształkami i magnetycznym zapięciem, ale nie określają rodzaju włókna sznurka ani rodzaju metalu."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+            "contentHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:32.211Z",
+            "model": "deepseek-v4-flash"
+          },
+          "pl": {
+            "status": "ready",
+            "sourceHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+            "contentHash": "2b977d00ac8745cd89a1d384cdc505b8d17847076c8e2275866a7e09cafbd118",
+            "attempts": 1,
+            "updatedAt": "2026-12-25T19:34:13.187Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602068633566",
+      "sourceId": "1602068633566",
+      "sourceFingerprint": "aee4ae4668a1d5c8db0caccd2ddc5c06286c8a3dd2e14672893a24089966f8f5",
+      "locale": "pl",
+      "slug": "wholesale-natural-wood-bead-cross-bracelet-handmade-elastic-beaded-bracelet-unisex-vintage-jewelry-accessories",
+      "title": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików",
+      "eyebrow": "Bransoletka z krzyżykiem z drewnianych koralików",
+      "summary": "Ręcznie wykonana elastyczna bransoletka z naturalnych drewnianych koralików z zawieszką w kształcie krzyżyka. Dostępna w trzech wariantach: brązowa z dużym krzyżykiem, szara z dużym krzyżykiem oraz szara z małym krzyżykiem. Konstrukcja z drzewa sandałowego nadaje każdej bransoletce naturalny rysunek słojów i vintage'owy wygląd.",
+      "description": "Ta bransoletka z krzyżykiem z drewnianych koralików jest ręcznie wykonana na elastycznym sznurku, dzięki czemu rozciąga się i pasuje na większość nadgarstków. Koraliki są z naturalnego drzewa sandałowego, a zawieszka w kształcie krzyżyka jest zintegrowana z projektem. Do wyboru są trzy warianty: brązowa bransoletka z dużym krzyżykiem, szara bransoletka z dużym krzyżykiem lub szara bransoletka z małym krzyżykiem. Unisex i estetyka vintage sprawiają, że nadaje się do noszenia na co dzień lub do użytku dewocyjnego.",
+      "catholicContext": "Krzyż jest centralnym symbolem chrześcijańskim; ta bransoletka ma zawieszkę w kształcie krzyżyka, ale nie określono korpusu, więc nie jest krucyfiksem.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bransoletki różańcowe",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H3f0663637eda40e28916c8e2ea7e5e1fc.webp",
+      "imageAlt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3f0663637eda40e28916c8e2ea7e5e1fc.webp",
+          "alt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5d768d8eb6f04ff89848a0e95044ca930.webp",
+          "alt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He53ba2062bc34657b29e1a3f0c64f6afL.webp",
+          "alt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He44e4afe099f497aa5a7a0bf8c9a3767T.webp",
+          "alt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f26acb2f94045919e0e07ae67571e67K.webp",
+          "alt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H12be8c20f3cc4c10b432d6350bce1413q.webp",
+          "alt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H64b8bf40b8ea48cca9d684315b97378fz.webp",
+          "alt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików - brown-large-cross-sandalwood-bracelet-walnut",
+          "label": "brown-large-cross-sandalwood-bracelet-walnut",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1ed9cbcc041847fd84caa5aad72eb2043.webp",
+          "alt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików - gray-big-cross-sandalwood-bracelet",
+          "label": "gray-big-cross-sandalwood-bracelet",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H85a7f0395f534e1b9d40babdaabe07b78.webp",
+          "alt": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików - gray-small-cross-sandalwood-bracelet",
+          "label": "gray-small-cross-sandalwood-bracelet",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H-V--1"
+        }
+      ],
+      "accent": "#6f7c72",
+      "features": [
+        "Ręcznie wykonana elastyczna bransoletka z koralików",
+        "Koraliki z naturalnego drzewa sandałowego",
+        "Zawieszka w kształcie krzyżyka",
+        "Dostępna w trzech wariantach: brązowa z dużym krzyżykiem, szara z dużym krzyżykiem, szara z małym krzyżykiem",
+        "Styl unisex vintage"
+      ],
+      "specifications": [
+        {
+          "name": "Materiał",
+          "value": "Koraliki z naturalnego drzewa sandałowego, elastyczny sznurek"
+        },
+        {
+          "name": "Warianty",
+          "value": "Brown-Large Cross Sandalwood Bracelet (Walnut), Gray-Big Cross Sandalwood Bracelet, Gray-Small Cross Sandalwood Bracelet"
+        },
+        {
+          "name": "Styl",
+          "value": "Vintage, unisex"
+        }
+      ],
+      "applications": [
+        "Akcesorium na co dzień",
+        "Noszenie dewocyjne",
+        "Prezent"
+      ],
+      "faq": [
+        {
+          "question": "Czym różnią się trzy warianty?",
+          "answer": "Warianty różnią się kolorem i rozmiarem krzyżyka: brązowy z dużym krzyżykiem, szary z dużym krzyżykiem oraz szary z małym krzyżykiem."
+        },
+        {
+          "question": "Czy bransoletka jest regulowana?",
+          "answer": "Bransoletka ma elastyczny sznurek zapewniający rozciągliwość, ale nie określono regulowanego zapięcia."
+        },
+        {
+          "question": "Z jakiego materiału są koraliki?",
+          "answer": "Koraliki są wykonane z naturalnego drzewa sandałowego."
+        }
+      ],
+      "pricing": {
+        "price": "1.25",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.90",
+          "max": "1.25"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bransoletka z krzyżykiem z naturalnych drewnianych koralików",
+          "description": "Ręcznie wykonana elastyczna bransoletka z naturalnych drewnianych koralików z zawieszką w kształcie krzyżyka. Dostępna w trzech wariantach: brązowa z dużym krzyżykiem, szara z dużym krzyżykiem oraz szara z małym krzyżykiem. Konstrukcja z drzewa sandałowego nadaje każdej bransoletce naturalny rysunek słojów i vintage'owy wygląd.",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H",
+          "image": [
+            "https://sc04.alicdn.com/kf/H3f0663637eda40e28916c8e2ea7e5e1fc.jpg",
+            "https://sc04.alicdn.com/kf/H5d768d8eb6f04ff89848a0e95044ca930.jpg",
+            "https://sc04.alicdn.com/kf/He53ba2062bc34657b29e1a3f0c64f6afL.jpg",
+            "https://sc04.alicdn.com/kf/He44e4afe099f497aa5a7a0bf8c9a3767T.jpg",
+            "https://sc04.alicdn.com/kf/H0f26acb2f94045919e0e07ae67571e67K.jpg",
+            "https://sc04.alicdn.com/kf/H12be8c20f3cc4c10b432d6350bce1413q.jpg"
+          ],
+          "category": "Bransoletki różańcowe",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiał",
+              "value": "Koraliki z naturalnego drzewa sandałowego, elastyczny sznurek"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Warianty",
+              "value": "Brown-Large Cross Sandalwood Bracelet (Walnut), Gray-Big Cross Sandalwood Bracelet, Gray-Small Cross Sandalwood Bracelet"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Styl",
+              "value": "Vintage, unisex"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.25",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.90",
+              "maxPrice": "1.25",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Czym różnią się trzy warianty?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Warianty różnią się kolorem i rozmiarem krzyżyka: brązowy z dużym krzyżykiem, szary z dużym krzyżykiem oraz szary z małym krzyżykiem."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy bransoletka jest regulowana?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bransoletka ma elastyczny sznurek zapewniający rozciągliwość, ale nie określono regulowanego zapięcia."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Z jakiego materiału są koraliki?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Koraliki są wykonane z naturalnego drzewa sandałowego."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+            "contentHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:31.895Z",
+            "model": "deepseek-v4-flash"
+          },
+          "pl": {
+            "status": "ready",
+            "sourceHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+            "contentHash": "89160a690edd349bdc827d078310079f579b10dd277cdf6aa0c31f6dbc6b65b0",
+            "attempts": 1,
+            "updatedAt": "2026-12-25T19:34:16.835Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602068605624",
+      "sourceId": "1602068605624",
+      "sourceFingerprint": "f03a07a27109dc877debaf585093cee80ea27d8468f5f38c793e260d065aa05a",
+      "locale": "pl",
+      "slug": "custom-acrylic-desktop-ornament-festival-commemorative-decoration-personalized-nine-sided-interior-decoration-wholesale",
+      "title": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta",
+      "eyebrow": "Ozdoby",
+      "summary": "Akrylowa ozdoba na biurko na zamówienie – personalizowana, dziewięcioboczna dekoracja wnętrz z okazji święta. Hurt.",
+      "description": "Akrylowa ozdoba na biurko na zamówienie – personalizowana, dziewięcioboczna dekoracja wnętrz z okazji święta. Hurt.",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Ozdoby",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H0f07a2fb9f3e474fabd9c5c64489d1f5P.webp",
+      "imageAlt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f07a2fb9f3e474fabd9c5c64489d1f5P.webp",
+          "alt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha88156ede3a844adae5aa1ab6fd5ac52Z.webp",
+          "alt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7c1b4c6a15984e70b7b859f251515c7eN.webp",
+          "alt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Heebebd469953479d81d34970a68e92adp.webp",
+          "alt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Haa7beadbd0ee438da86075167f1946dcA.webp",
+          "alt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H43939bbf20754a459a66f3481f63c58eG.webp",
+          "alt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd5d0e97315c24c76a2953e0f915f3769F.webp",
+          "alt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta – c-881-green",
+          "label": "c-881-green",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd2a3c48b22084309a2beb45f291265d1l.webp",
+          "alt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta – c-881-pink",
+          "label": "c-881-pink",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5eff2712af8247c7a8749701d6804432H.webp",
+          "alt": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta – c-881-blue",
+          "label": "c-881-blue",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh-V--2"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Wariant: C-881 blue, C-881 green, C-881 pink"
+      ],
+      "specifications": [
+        {
+          "name": "Wariant",
+          "value": "C-881 blue, C-881 green, C-881 pink"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "0.81",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.59",
+          "max": "0.81"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Akrylowa ozdoba na biurko na zamówienie – dekoracja pamiątkowa z okazji święta",
+          "description": "Akrylowa ozdoba na biurko na zamówienie – personalizowana, dziewięcioboczna dekoracja wnętrz z okazji święta. Hurt.",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh",
+          "image": [
+            "https://sc04.alicdn.com/kf/H0f07a2fb9f3e474fabd9c5c64489d1f5P.jpg",
+            "https://sc04.alicdn.com/kf/Ha88156ede3a844adae5aa1ab6fd5ac52Z.jpg",
+            "https://sc04.alicdn.com/kf/H7c1b4c6a15984e70b7b859f251515c7eN.jpg",
+            "https://sc04.alicdn.com/kf/Heebebd469953479d81d34970a68e92adp.jpg",
+            "https://sc04.alicdn.com/kf/Haa7beadbd0ee438da86075167f1946dcA.jpg",
+            "https://sc04.alicdn.com/kf/H43939bbf20754a459a66f3481f63c58eG.jpg"
+          ],
+          "category": "Ozdoby",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Wariant",
+              "value": "C-881 blue, C-881 green, C-881 pink"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.81",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.59",
+              "maxPrice": "0.81",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+            "contentHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:45.691Z",
+            "model": "deepseek-v4-flash"
+          },
+          "pl": {
+            "status": "ready",
+            "sourceHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+            "contentHash": "9d41329c8975599cd18122b8d089b976c0cb9aa4c0d1c65267a3902b526a89e9",
+            "attempts": 1,
+            "updatedAt": "2026-12-25T19:34:18.522Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602054984866",
+      "sourceId": "1602054984866",
+      "sourceFingerprint": "aec53d11bba3bc9093f422ac2dcd08504f74e84d9109c7544dc255d9a9ae418c",
+      "locale": "pl",
+      "slug": "wholesale-handmade-grey-beaded-strand-bracelet-vintage-style-prayer-beads-diy-jewelry-accessories-women-men",
+      "title": "Ręcznie robiona szara bransoletka modlitewna z koralików, uniwersalna, stop cynku",
+      "eyebrow": "Ręcznie robiona szara bransoletka modlitewna z koralików",
+      "summary": "Ręcznie robiona szara bransoletka z koralików w stylu vintage o charakterze religijnym, zaprojektowana jako uniwersalna. Wykonana ze stopu cynku, służy jako akcesorium modlitewne z koralików lub element do samodzielnego tworzenia biżuterii. Idealna jako prezent.",
+      "description": "Ta ręcznie robiona bransoletka ma szare koraliki nawleczone na sznurek i wykończenie w stylu vintage o charakterze religijnym. Wykonanie ze stopu cynku zapewnia trwałą metalową podstawę. Uniwersalny design pasuje zarówno mężczyznom, jak i kobietom, a element można nosić jako bransoletkę modlitewną z koralików lub wykorzystać w projektach samodzielnego tworzenia biżuterii. Jako produkt hurtowy OUOOO jest oferowany kupcom poszukującym akcesoriów religijnych. Miejsce pochodzenia: Zhejiang, Chiny. W sprawie szczegółów zamówienia prosimy o kontakt.",
+      "catholicContext": "Różaniec to katolicka modlitwa polegająca na kontemplacji wydarzeń z życia Jezusa Chrystusa i Najświętszej Maryi Panny.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bransoletki różańcowe",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAEdTMb-AOXiPwuEY8CHTV67",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hd1a989c2a194418f869bd05d30f26f04K.webp",
+      "imageAlt": "Ręcznie robiona szara bransoletka modlitewna z koralików, uniwersalna, stop cynku",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd1a989c2a194418f869bd05d30f26f04K.webp",
+          "alt": "Ręcznie robiona szara bransoletka modlitewna z koralików, uniwersalna, stop cynku"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd8444b9f7fe4424cb57b88b906f22ab9x.webp",
+          "alt": "Ręcznie robiona szara bransoletka modlitewna z koralików, uniwersalna, stop cynku"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9c38b6e6d3a8400d93d821c7637c8b21t.webp",
+          "alt": "Ręcznie robiona szara bransoletka modlitewna z koralików, uniwersalna, stop cynku"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5bd06314b5574a7fa9f3166798c48db9P.webp",
+          "alt": "Ręcznie robiona szara bransoletka modlitewna z koralików, uniwersalna, stop cynku"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcfa49c54eb8e41b8aa502ae7e714ec2dg.webp",
+          "alt": "Ręcznie robiona szara bransoletka modlitewna z koralików, uniwersalna, stop cynku"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "Ręcznie robiony sznurek z szarych koralików",
+        "Styl vintage o charakterze religijnym",
+        "Wykonanie ze stopu cynku",
+        "Uniwersalny design",
+        "Odpowiednia do samodzielnego tworzenia biżuterii",
+        "Okazja na prezent"
+      ],
+      "specifications": [
+        {
+          "name": "Materiał",
+          "value": "Stop cynku"
+        },
+        {
+          "name": "Typ bransoletki",
+          "value": "Z koralików"
+        },
+        {
+          "name": "Płeć",
+          "value": "Uniwersalna"
+        },
+        {
+          "name": "Styl",
+          "value": "Religijny"
+        },
+        {
+          "name": "Okazja",
+          "value": "Prezent"
+        },
+        {
+          "name": "Miejsce pochodzenia",
+          "value": "Zhejiang, Chiny"
+        }
+      ],
+      "applications": [
+        "Noszenie jako bransoletki modlitewnej z koralików",
+        "Wręczanie jako prezent",
+        "Samodzielne tworzenie biżuterii"
+      ],
+      "faq": [
+        {
+          "question": "Z jakiego materiału wykonana jest bransoletka?",
+          "answer": "Bransoletka jest wykonana ze stopu cynku."
+        },
+        {
+          "question": "Czy bransoletka jest odpowiednia zarówno dla mężczyzn, jak i kobiet?",
+          "answer": "Tak, design jest uniwersalny."
+        },
+        {
+          "question": "Czy bransoletkę można wykorzystać w projektach samodzielnego tworzenia biżuterii?",
+          "answer": "Tak, sznurek z koralików jest odpowiedni do samodzielnego tworzenia biżuterii."
+        }
+      ],
+      "pricing": {
+        "price": "1.45",
+        "regularPrice": "1.45",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.98",
+          "max": "1.45"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Ręcznie robiona szara bransoletka modlitewna z koralików, uniwersalna, stop cynku",
+          "description": "Ręcznie robiona szara bransoletka z koralików w stylu vintage o charakterze religijnym, zaprojektowana jako uniwersalna. Wykonana ze stopu cynku, służy jako akcesorium modlitewne z koralików lub element do samodzielnego tworzenia biżuterii. Idealna jako prezent.",
+          "sku": "ALI-AAEdTMb-AOXiPwuEY8CHTV67",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hd1a989c2a194418f869bd05d30f26f04K.jpg",
+            "https://sc04.alicdn.com/kf/Hd8444b9f7fe4424cb57b88b906f22ab9x.jpg",
+            "https://sc04.alicdn.com/kf/H9c38b6e6d3a8400d93d821c7637c8b21t.jpg",
+            "https://sc04.alicdn.com/kf/H5bd06314b5574a7fa9f3166798c48db9P.jpg",
+            "https://sc04.alicdn.com/kf/Hcfa49c54eb8e41b8aa502ae7e714ec2dg.jpg"
+          ],
+          "category": "Bransoletki różańcowe",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiał",
+              "value": "Stop cynku"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Typ bransoletki",
+              "value": "Z koralików"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Płeć",
+              "value": "Uniwersalna"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Styl",
+              "value": "Religijny"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Okazja",
+              "value": "Prezent"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Miejsce pochodzenia",
+              "value": "Zhejiang, Chiny"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.45",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.98",
+              "maxPrice": "1.45",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Z jakiego materiału wykonana jest bransoletka?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bransoletka jest wykonana ze stopu cynku."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy bransoletka jest odpowiednia zarówno dla mężczyzn, jak i kobiet?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak, design jest uniwersalny."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy bransoletkę można wykorzystać w projektach samodzielnego tworzenia biżuterii?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak, sznurek z koralików jest odpowiedni do samodzielnego tworzenia biżuterii."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+            "contentHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:27.494Z",
+            "model": "deepseek-v4-flash"
+          },
+          "pl": {
+            "status": "ready",
+            "sourceHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+            "contentHash": "804d9f19a4f38eb7ced2cf0a13581b37e68bce68b5351b0c8454012253448a52",
+            "attempts": 1,
+            "updatedAt": "2026-12-25T19:34:21.940Z",
             "model": "deepseek-v4-flash"
           }
         }

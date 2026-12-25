@@ -2,13 +2,18 @@
   "schemaVersion": 3,
   "locale": "es",
   "sourceLocale": "en",
-  "sourceCatalogHash": "114e57a05a6ddd96ea6313769b387eab35f3c3adc39e12cbb2fcbb1b7336394a",
-  "generatedAt": "2026-12-24T19:45:28.461Z",
+  "sourceCatalogHash": "c4f2aa805138e39ffbbc0f924c35d6f27cd2489a619cf48c2b339786b6bff50d",
+  "generatedAt": "2026-12-25T19:33:05.469Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-23T19:44:55.595Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1602068559871",
+      "1602068633566",
+      "1602068605624",
+      "1602054984866"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +38,17 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1140,
+    "ready": 1144,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1140,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 4,
+    "generatedProductIds": [
+      "1602068559871",
+      "1602068633566",
+      "1602068605624",
+      "1602054984866"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 6,
     "dropped": 0,
@@ -267992,6 +268002,969 @@
             "contentHash": "e44f4d81b15d7f2c30651d2711fbb48a24027c97a1c3af9c9457517ec34de02a",
             "attempts": 1,
             "updatedAt": "2026-12-23T19:47:24.621Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602068559871",
+      "sourceId": "1602068559871",
+      "sourceFingerprint": "a4244f9e8870d64d6300f19797dba3cf01ea9c71d358ef6ebf4d4f3bd292cf1a",
+      "locale": "es",
+      "slug": "wholesale-hand-woven-cross-prayer-bracelet-rhinestone-adjustable-rope-magnetic-buckle-religious-jewelry-gift",
+      "title": "Pulsera de oración con cruz tejida a mano y pedrería",
+      "eyebrow": "Pulsera de oración con cruz tejida a mano, pedrería y broche magnético",
+      "summary": "Pulsera de oración con cruz tejida a mano, con detalles de pedrería, cordón ajustable y broche magnético. Disponible en 25 variantes de color, incluidas opciones multicolores y los clásicos negro, rojo y blanco, apta para surtidos de joyería religiosa.",
+      "description": "Esta pulsera de oración con cruz tejida a mano combina una estructura de cordón anudado con detalles de pedrería y un broche magnético. El cordón ajustable permite modificar el ajuste, mientras que el broche magnético ofrece un cierre seguro. Con 25 variantes de color, desde combinaciones multicolores hasta negro, rojo y blanco, la pulsera puede comercializarse como parte de una línea de joyería religiosa o de pulseras de rosario. El producto está categorizado como pulsera de rosario, y el diseño de cruz sirve como referencia devocional.",
+      "catholicContext": "El Rosario es una oración católica centrada en la contemplación de los acontecimientos de la vida de Jesucristo y de la Virgen María; los misterios tradicionales se agrupan en Gozosos, Luminosos, Dolorosos y Gloriosos.",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseras de rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H7852817cfea943baa96e087c7a319726O.webp",
+      "imageAlt": "Pulsera de oración con cruz tejida a mano y pedrería",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7852817cfea943baa96e087c7a319726O.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He601111db49148c4b9e8869f82e4d858i.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha16a5d6fcca34d7e854b7430e4c2534f1.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hbf872b97329746febe48e43b0fe3343ex.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6f842b67b0ab4b999846e32f786c5142g.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H6c449fb34b6c442192533ecb9e6a36acg.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd72ad17646724ce19f6ebdaf03d8a6453.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-9",
+          "label": "colorful-9",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--9"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H20a7db1fc01d4a3a83635989b04b979c8.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-10",
+          "label": "colorful-10",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--10"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H127838c5a15f40ebbce5994658fbbd41J.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-7",
+          "label": "colorful-7",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--7"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H372d1b811c1c4b17be6f355fec860f4d0.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-8",
+          "label": "colorful-8",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--8"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9da1e0e1491a48adaf6c400c3601c235M.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-5",
+          "label": "colorful-5",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--5"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H95b36011ea33455989bb3375d21e2d86e.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-6",
+          "label": "colorful-6",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--6"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8d54664602354e0e9eb78eeb3645f606G.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - black",
+          "label": "black",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V-3327837"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf453ba027fb4457889430356d3cf13304.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-4",
+          "label": "colorful-4",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--4"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H348d15d87d6f4a2abfaeb4ff301202b9n.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-17",
+          "label": "colorful-17",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--17"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H87a845e4735748e6b24309a361299284G.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-18",
+          "label": "colorful-18",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--18"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H55d82f2038494282b0c46eee7f9fa05do.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-15",
+          "label": "colorful-15",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--15"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H22a7b8bcb4b948519742f8bc3a9fa051g.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-16",
+          "label": "colorful-16",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--16"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5a86378a69b1427b9c5977894911da71L.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-13",
+          "label": "colorful-13",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--13"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H8373cba1187f4369bd5e2f95abdf8ca07.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-14",
+          "label": "colorful-14",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--14"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7e629afb70904e2e8bc57f5d91f19157t.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-11",
+          "label": "colorful-11",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--11"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H037cd575257841228db9e4969ff7e268p.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-12",
+          "label": "colorful-12",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--12"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H03220db662ea483fab9d9d5cbc81f665P.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-23",
+          "label": "colorful-23",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--23"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3647bd70570e4e239f921fabce2c1a4a6.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-24",
+          "label": "colorful-24",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--24"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4188b051ecf54b45ac61af45cfd8c7dfX.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-21",
+          "label": "colorful-21",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--21"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H4d1134bdd06245ecace9f17401336e29i.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-22",
+          "label": "colorful-22",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--22"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf51870c70b7e4add95041b7682917af86.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-19",
+          "label": "colorful-19",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--19"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1fae8fda10c04c398d43a37d2d6bb881q.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - colorful-20",
+          "label": "colorful-20",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V--20"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H51bedc3fcbf548cf8a8bc79fd45beaf7Y.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - red",
+          "label": "red",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V-3331260"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H874789bbcfb54aa7aa52a1e1240035eaV.webp",
+          "alt": "Pulsera de oración con cruz tejida a mano y pedrería - white",
+          "label": "white",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m-V-3331185"
+        }
+      ],
+      "accent": "#8b6b4a",
+      "features": [
+        "Estructura de cordón tejido a mano",
+        "Detalles de pedrería",
+        "Cordón ajustable para adaptar el ajuste",
+        "Cierre de broche magnético",
+        "Diseño de cruz",
+        "Disponible en 25 variantes de color, incluidas multicolores, negro, rojo y blanco"
+      ],
+      "specifications": [
+        {
+          "name": "Estructura",
+          "value": "Cordón tejido a mano"
+        },
+        {
+          "name": "Detalles",
+          "value": "Pedrería"
+        },
+        {
+          "name": "Cierre",
+          "value": "Broche magnético"
+        },
+        {
+          "name": "Ajustabilidad",
+          "value": "Cordón ajustable"
+        },
+        {
+          "name": "Diseño",
+          "value": "Cruz"
+        },
+        {
+          "name": "Variantes de color",
+          "value": "25 variantes, incluidas multicolores, negro, rojo y blanco"
+        }
+      ],
+      "applications": [
+        "Surtidos de joyería religiosa",
+        "Exhibiciones de pulseras de rosario",
+        "Venta al por menor de regalos devocionales",
+        "Selección mayorista de pulseras de oración"
+      ],
+      "faq": [
+        {
+          "question": "¿Qué variantes de color están disponibles para esta pulsera?",
+          "answer": "La pulsera se ofrece en 25 variantes: 21 combinaciones multicolores, además de negro, rojo y blanco."
+        },
+        {
+          "question": "¿Cómo se abrocha y se ajusta la pulsera?",
+          "answer": "Utiliza un cierre de broche magnético y un cordón ajustable para modificar el ajuste."
+        },
+        {
+          "question": "¿Qué materiales se utilizan en la pulsera?",
+          "answer": "Los datos del producto describen una estructura de cordón tejido a mano con detalles de pedrería y un broche magnético, pero no especifican el tipo de fibra del cordón ni el tipo de metal."
+        }
+      ],
+      "pricing": {
+        "price": "0.31",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.31",
+          "max": "1.16"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Pulsera de oración con cruz tejida a mano y pedrería",
+          "description": "Pulsera de oración con cruz tejida a mano, con detalles de pedrería, cordón ajustable y broche magnético. Disponible en 25 variantes de color, incluidas opciones multicolores y los clásicos negro, rojo y blanco, apta para surtidos de joyería religiosa.",
+          "sku": "ALI-AAEzTMb-AOXiPwuEY8CEHH3m",
+          "image": [
+            "https://sc04.alicdn.com/kf/H7852817cfea943baa96e087c7a319726O.jpg",
+            "https://sc04.alicdn.com/kf/He601111db49148c4b9e8869f82e4d858i.jpg",
+            "https://sc04.alicdn.com/kf/Ha16a5d6fcca34d7e854b7430e4c2534f1.jpg",
+            "https://sc04.alicdn.com/kf/Hbf872b97329746febe48e43b0fe3343ex.jpg",
+            "https://sc04.alicdn.com/kf/H6f842b67b0ab4b999846e32f786c5142g.jpg",
+            "https://sc04.alicdn.com/kf/H6c449fb34b6c442192533ecb9e6a36acg.jpg"
+          ],
+          "category": "Pulseras de rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Estructura",
+              "value": "Cordón tejido a mano"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Detalles",
+              "value": "Pedrería"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Cierre",
+              "value": "Broche magnético"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Ajustabilidad",
+              "value": "Cordón ajustable"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Diseño",
+              "value": "Cruz"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes de color",
+              "value": "25 variantes, incluidas multicolores, negro, rojo y blanco"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.31",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.31",
+              "maxPrice": "1.16",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué variantes de color están disponibles para esta pulsera?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La pulsera se ofrece en 25 variantes: 21 combinaciones multicolores, además de negro, rojo y blanco."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo se abrocha y se ajusta la pulsera?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Utiliza un cierre de broche magnético y un cordón ajustable para modificar el ajuste."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué materiales se utilizan en la pulsera?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Los datos del producto describen una estructura de cordón tejido a mano con detalles de pedrería y un broche magnético, pero no especifican el tipo de fibra del cordón ni el tipo de metal."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+            "contentHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:32.211Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "2e37c31c77fa064b31871e10e33a4e9a353371eae33de991107c142e69c41c64",
+            "contentHash": "824486f4d13290861e734e10ed317c2b554aea8b5c983f8da9ee7e65f19fcf27",
+            "attempts": 1,
+            "updatedAt": "2026-12-25T19:32:59.508Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602068633566",
+      "sourceId": "1602068633566",
+      "sourceFingerprint": "aee4ae4668a1d5c8db0caccd2ddc5c06286c8a3dd2e14672893a24089966f8f5",
+      "locale": "es",
+      "slug": "wholesale-natural-wood-bead-cross-bracelet-handmade-elastic-beaded-bracelet-unisex-vintage-jewelry-accessories",
+      "title": "Pulsera de cruz con cuentas de madera natural",
+      "eyebrow": "Pulsera de cruz con cuentas de madera",
+      "summary": "Una pulsera elástica hecha a mano con cuentas de madera natural y un colgante de cruz. Se ofrece en tres variantes: marrón con cruz grande, gris con cruz grande y gris con cruz pequeña. La construcción en sándalo le da a cada pulsera una veta natural y un aspecto vintage.",
+      "description": "Esta pulsera de cruz con cuentas de madera está hecha a mano con cordón elástico, por lo que se estira para adaptarse a la mayoría de las muñecas. Las cuentas son de sándalo natural y el colgante de cruz está integrado en el diseño. Elija entre tres variantes: una pulsera marrón con cruz grande, una pulsera gris con cruz grande o una pulsera gris con cruz pequeña. El estilo unisex y la estética vintage son adecuados para el uso diario o devocional.",
+      "catholicContext": "La cruz es un símbolo cristiano central; esta pulsera presenta un colgante de cruz, pero no se especifica ningún corpus, por lo que no es un crucifijo.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseras de rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H3f0663637eda40e28916c8e2ea7e5e1fc.webp",
+      "imageAlt": "Pulsera de cruz con cuentas de madera natural",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H3f0663637eda40e28916c8e2ea7e5e1fc.webp",
+          "alt": "Pulsera de cruz con cuentas de madera natural"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5d768d8eb6f04ff89848a0e95044ca930.webp",
+          "alt": "Pulsera de cruz con cuentas de madera natural"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He53ba2062bc34657b29e1a3f0c64f6afL.webp",
+          "alt": "Pulsera de cruz con cuentas de madera natural"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He44e4afe099f497aa5a7a0bf8c9a3767T.webp",
+          "alt": "Pulsera de cruz con cuentas de madera natural"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f26acb2f94045919e0e07ae67571e67K.webp",
+          "alt": "Pulsera de cruz con cuentas de madera natural"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H12be8c20f3cc4c10b432d6350bce1413q.webp",
+          "alt": "Pulsera de cruz con cuentas de madera natural"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H64b8bf40b8ea48cca9d684315b97378fz.webp",
+          "alt": "Pulsera de cruz con cuentas de madera natural - brown-large-cross-sandalwood-bracelet-walnut",
+          "label": "brown-large-cross-sandalwood-bracelet-walnut",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H1ed9cbcc041847fd84caa5aad72eb2043.webp",
+          "alt": "Pulsera de cruz con cuentas de madera natural - gray-big-cross-sandalwood-bracelet",
+          "label": "gray-big-cross-sandalwood-bracelet",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H-V--2"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H85a7f0395f534e1b9d40babdaabe07b78.webp",
+          "alt": "Pulsera de cruz con cuentas de madera natural - gray-small-cross-sandalwood-bracelet",
+          "label": "gray-small-cross-sandalwood-bracelet",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H-V--1"
+        }
+      ],
+      "accent": "#6f7c72",
+      "features": [
+        "Pulsera de cuentas elástica hecha a mano",
+        "Cuentas de sándalo natural",
+        "Colgante de cruz",
+        "Disponible en tres variantes: marrón cruz grande, gris cruz grande, gris cruz pequeña",
+        "Estilo vintage unisex"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Cuentas de sándalo natural, cordón elástico"
+        },
+        {
+          "name": "Variantes",
+          "value": "Pulsera de sándalo marrón con cruz grande (nogal), pulsera de sándalo gris con cruz grande, pulsera de sándalo gris con cruz pequeña"
+        },
+        {
+          "name": "Estilo",
+          "value": "Vintage, unisex"
+        }
+      ],
+      "applications": [
+        "Accesorio de uso diario",
+        "Uso devocional",
+        "Obsequio"
+      ],
+      "faq": [
+        {
+          "question": "¿Cuáles son las diferencias entre las tres variantes?",
+          "answer": "Las variantes difieren por color y tamaño de cruz: marrón con cruz grande, gris con cruz grande y gris con cruz pequeña."
+        },
+        {
+          "question": "¿La pulsera es ajustable?",
+          "answer": "La pulsera utiliza un cordón elástico para estirarse, pero no se especifica un cierre ajustable."
+        },
+        {
+          "question": "¿De qué material son las cuentas?",
+          "answer": "Las cuentas están hechas de sándalo natural."
+        }
+      ],
+      "pricing": {
+        "price": "1.25",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.90",
+          "max": "1.25"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Pulsera de cruz con cuentas de madera natural",
+          "description": "Una pulsera elástica hecha a mano con cuentas de madera natural y un colgante de cruz. Se ofrece en tres variantes: marrón con cruz grande, gris con cruz grande y gris con cruz pequeña. La construcción en sándalo le da a cada pulsera una veta natural y un aspecto vintage.",
+          "sku": "ALI-AAG1TMb-AOXiPwuEY8CEHR3H",
+          "image": [
+            "https://sc04.alicdn.com/kf/H3f0663637eda40e28916c8e2ea7e5e1fc.jpg",
+            "https://sc04.alicdn.com/kf/H5d768d8eb6f04ff89848a0e95044ca930.jpg",
+            "https://sc04.alicdn.com/kf/He53ba2062bc34657b29e1a3f0c64f6afL.jpg",
+            "https://sc04.alicdn.com/kf/He44e4afe099f497aa5a7a0bf8c9a3767T.jpg",
+            "https://sc04.alicdn.com/kf/H0f26acb2f94045919e0e07ae67571e67K.jpg",
+            "https://sc04.alicdn.com/kf/H12be8c20f3cc4c10b432d6350bce1413q.jpg"
+          ],
+          "category": "Pulseras de rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Cuentas de sándalo natural, cordón elástico"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Variantes",
+              "value": "Pulsera de sándalo marrón con cruz grande (nogal), pulsera de sándalo gris con cruz grande, pulsera de sándalo gris con cruz pequeña"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Estilo",
+              "value": "Vintage, unisex"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.25",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.90",
+              "maxPrice": "1.25",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Cuáles son las diferencias entre las tres variantes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Las variantes difieren por color y tamaño de cruz: marrón con cruz grande, gris con cruz grande y gris con cruz pequeña."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿La pulsera es ajustable?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La pulsera utiliza un cordón elástico para estirarse, pero no se especifica un cierre ajustable."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿De qué material son las cuentas?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Las cuentas están hechas de sándalo natural."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+            "contentHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:31.895Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "8ef20c170a425827b937d16108db48b944218490c2f88d4784289aeccaca1f13",
+            "contentHash": "915a54fcb9fbb803495e2eb12424700a96fb83b9660dcf5936a94a0e4c9269e9",
+            "attempts": 1,
+            "updatedAt": "2026-12-25T19:33:02.010Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602068605624",
+      "sourceId": "1602068605624",
+      "sourceFingerprint": "f03a07a27109dc877debaf585093cee80ea27d8468f5f38c793e260d065aa05a",
+      "locale": "es",
+      "slug": "custom-acrylic-desktop-ornament-festival-commemorative-decoration-personalized-nine-sided-interior-decoration-wholesale",
+      "title": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva",
+      "eyebrow": "Adornos",
+      "summary": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva, decoración interior personalizada de nueve lados al por mayor",
+      "description": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva, decoración interior personalizada de nueve lados al por mayor",
+      "catholicContext": "",
+      "catholicRelevance": "none",
+      "categories": [
+        {
+          "id": "84",
+          "name": "Adornos",
+          "slug": "ornaments"
+        }
+      ],
+      "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H0f07a2fb9f3e474fabd9c5c64489d1f5P.webp",
+      "imageAlt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f07a2fb9f3e474fabd9c5c64489d1f5P.webp",
+          "alt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha88156ede3a844adae5aa1ab6fd5ac52Z.webp",
+          "alt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H7c1b4c6a15984e70b7b859f251515c7eN.webp",
+          "alt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Heebebd469953479d81d34970a68e92adp.webp",
+          "alt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Haa7beadbd0ee438da86075167f1946dcA.webp",
+          "alt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H43939bbf20754a459a66f3481f63c58eG.webp",
+          "alt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva"
+        }
+      ],
+      "variantImages": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd5d0e97315c24c76a2953e0f915f3769F.webp",
+          "alt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva - c-881-green",
+          "label": "c-881-green",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh-V--3"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd2a3c48b22084309a2beb45f291265d1l.webp",
+          "alt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva - c-881-pink",
+          "label": "c-881-pink",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh-V--1"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5eff2712af8247c7a8749701d6804432H.webp",
+          "alt": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva - c-881-blue",
+          "label": "c-881-blue",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh-V--2"
+        }
+      ],
+      "accent": "#9a6b63",
+      "features": [
+        "Variante: C-881 blue, C-881 green, C-881 pink"
+      ],
+      "specifications": [
+        {
+          "name": "Variante",
+          "value": "C-881 blue, C-881 green, C-881 pink"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "0.81",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.59",
+          "max": "0.81"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva",
+          "description": "Adorno de escritorio de acrílico personalizado, decoración conmemorativa festiva, decoración interior personalizada de nueve lados al por mayor",
+          "sku": "ALI-AAGRTMb-AOXiPwuEY8CEHKCh",
+          "image": [
+            "https://sc04.alicdn.com/kf/H0f07a2fb9f3e474fabd9c5c64489d1f5P.jpg",
+            "https://sc04.alicdn.com/kf/Ha88156ede3a844adae5aa1ab6fd5ac52Z.jpg",
+            "https://sc04.alicdn.com/kf/H7c1b4c6a15984e70b7b859f251515c7eN.jpg",
+            "https://sc04.alicdn.com/kf/Heebebd469953479d81d34970a68e92adp.jpg",
+            "https://sc04.alicdn.com/kf/Haa7beadbd0ee438da86075167f1946dcA.jpg",
+            "https://sc04.alicdn.com/kf/H43939bbf20754a459a66f3481f63c58eG.jpg"
+          ],
+          "category": "Adornos",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Variante",
+              "value": "C-881 blue, C-881 green, C-881 pink"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.81",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.59",
+              "maxPrice": "0.81",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+            "contentHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:45.691Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "64f323ef57b05df517dc3b4199a40d6ca2ba2fa332aa56aa438bdf8b420477c6",
+            "contentHash": "e2eeda747417122546dd32f0cabd5ed461666663006ac270b4e2ec4fd2a98a84",
+            "attempts": 1,
+            "updatedAt": "2026-12-25T19:33:03.301Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602054984866",
+      "sourceId": "1602054984866",
+      "sourceFingerprint": "aec53d11bba3bc9093f422ac2dcd08504f74e84d9109c7544dc255d9a9ae418c",
+      "locale": "es",
+      "slug": "wholesale-handmade-grey-beaded-strand-bracelet-vintage-style-prayer-beads-diy-jewelry-accessories-women-men",
+      "title": "Pulsera de oración artesanal de cuentas grises, aleación de zinc unisex",
+      "eyebrow": "Pulsera de oración artesanal de cuentas grises",
+      "summary": "Pulsera artesanal de cuentas grises con estilo religioso vintage, diseñada para uso unisex. Fabricada en aleación de zinc, sirve como accesorio de cuentas de oración o componente para joyería DIY. Ideal como regalo.",
+      "description": "Esta pulsera artesanal presenta cuentas grises ensartadas en un hilo, con un acabado de estilo religioso vintage. La construcción en aleación de zinc le proporciona una base metálica duradera. El diseño unisex es adecuado tanto para hombres como para mujeres, y la pieza puede llevarse como pulsera de cuentas de oración o utilizarse en proyectos de joyería DIY. Como artículo mayorista de OUOOO, se ofrece a compradores que buscan accesorios religiosos. El lugar de origen es Zhejiang, China. Contáctenos para detalles de pedido.",
+      "catholicContext": "El Rosario es una oración católica centrada en la contemplación de los acontecimientos en la vida de Jesucristo y la Virgen María.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseras de rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAEdTMb-AOXiPwuEY8CHTV67",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hd1a989c2a194418f869bd05d30f26f04K.webp",
+      "imageAlt": "Pulsera de oración artesanal de cuentas grises, aleación de zinc unisex",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd1a989c2a194418f869bd05d30f26f04K.webp",
+          "alt": "Pulsera de oración artesanal de cuentas grises, aleación de zinc unisex"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd8444b9f7fe4424cb57b88b906f22ab9x.webp",
+          "alt": "Pulsera de oración artesanal de cuentas grises, aleación de zinc unisex"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H9c38b6e6d3a8400d93d821c7637c8b21t.webp",
+          "alt": "Pulsera de oración artesanal de cuentas grises, aleación de zinc unisex"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H5bd06314b5574a7fa9f3166798c48db9P.webp",
+          "alt": "Pulsera de oración artesanal de cuentas grises, aleación de zinc unisex"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcfa49c54eb8e41b8aa502ae7e714ec2dg.webp",
+          "alt": "Pulsera de oración artesanal de cuentas grises, aleación de zinc unisex"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#7a6d92",
+      "features": [
+        "Hilo artesanal de cuentas grises",
+        "Estilo religioso vintage",
+        "Construcción en aleación de zinc",
+        "Diseño unisex",
+        "Adecuada para joyería DIY",
+        "Ocasión de regalo"
+      ],
+      "specifications": [
+        {
+          "name": "Material",
+          "value": "Aleación de zinc"
+        },
+        {
+          "name": "Tipo de pulsera",
+          "value": "De cuentas"
+        },
+        {
+          "name": "Género",
+          "value": "Unisex"
+        },
+        {
+          "name": "Estilo",
+          "value": "Religioso"
+        },
+        {
+          "name": "Ocasión",
+          "value": "Regalo"
+        },
+        {
+          "name": "Lugar de origen",
+          "value": "Zhejiang, China"
+        }
+      ],
+      "applications": [
+        "Llevarla como pulsera de cuentas de oración",
+        "Obsequio",
+        "Elaboración de joyería DIY"
+      ],
+      "faq": [
+        {
+          "question": "¿De qué material está hecha la pulsera?",
+          "answer": "La pulsera está hecha de aleación de zinc."
+        },
+        {
+          "question": "¿La pulsera es adecuada tanto para hombres como para mujeres?",
+          "answer": "Sí, el diseño es unisex."
+        },
+        {
+          "question": "¿Se puede utilizar la pulsera para proyectos de joyería DIY?",
+          "answer": "Sí, el hilo de cuentas es adecuado para la elaboración de joyería DIY."
+        }
+      ],
+      "pricing": {
+        "price": "1.45",
+        "regularPrice": "1.45",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.98",
+          "max": "1.45"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Pulsera de oración artesanal de cuentas grises, aleación de zinc unisex",
+          "description": "Pulsera artesanal de cuentas grises con estilo religioso vintage, diseñada para uso unisex. Fabricada en aleación de zinc, sirve como accesorio de cuentas de oración o componente para joyería DIY. Ideal como regalo.",
+          "sku": "ALI-AAEdTMb-AOXiPwuEY8CHTV67",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hd1a989c2a194418f869bd05d30f26f04K.jpg",
+            "https://sc04.alicdn.com/kf/Hd8444b9f7fe4424cb57b88b906f22ab9x.jpg",
+            "https://sc04.alicdn.com/kf/H9c38b6e6d3a8400d93d821c7637c8b21t.jpg",
+            "https://sc04.alicdn.com/kf/H5bd06314b5574a7fa9f3166798c48db9P.jpg",
+            "https://sc04.alicdn.com/kf/Hcfa49c54eb8e41b8aa502ae7e714ec2dg.jpg"
+          ],
+          "category": "Pulseras de rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material",
+              "value": "Aleación de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de pulsera",
+              "value": "De cuentas"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Género",
+              "value": "Unisex"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Estilo",
+              "value": "Religioso"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Ocasión",
+              "value": "Regalo"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lugar de origen",
+              "value": "Zhejiang, China"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "1.45",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.98",
+              "maxPrice": "1.45",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿De qué material está hecha la pulsera?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La pulsera está hecha de aleación de zinc."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿La pulsera es adecuada tanto para hombres como para mujeres?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, el diseño es unisex."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Se puede utilizar la pulsera para proyectos de joyería DIY?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, el hilo de cuentas es adecuado para la elaboración de joyería DIY."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+            "contentHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+            "attempts": 0,
+            "updatedAt": "2026-12-25T19:30:27.494Z",
+            "model": "deepseek-v4-flash"
+          },
+          "es": {
+            "status": "ready",
+            "sourceHash": "ab18a2429be7b6b847b3ef63007fa5f35f41a0f0a65ecb65a32b98ce46091dfc",
+            "contentHash": "cbb752445541587667da3be37043294f306b9ad20bc2b877fd17a047165c21fe",
+            "attempts": 1,
+            "updatedAt": "2026-12-25T19:33:05.467Z",
             "model": "deepseek-v4-flash"
           }
         }
