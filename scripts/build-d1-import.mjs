@@ -14,6 +14,42 @@ const quote = (value) => `'${String(value ?? '').replaceAll("'", "''")}'`;
 const catalog = JSON.parse(await readFile(inputFile, 'utf8'));
 if (!Array.isArray(catalog.products)) throw new Error(`Invalid catalog: ${inputFile}`);
 
+// Category assignment is a product-level attribute shared by every locale.
+// Localized catalogs carry translated category names, but they can lag behind
+// English category moves/overrides. Always take category slugs from the English
+// catalog and map display names through the locale glossary, so a full or
+// reconcile-triggered import can never move a sub-site back to an old category.
+if (locale !== 'en') {
+  const englishCatalog = JSON.parse(await readFile(resolve('src/data/site-catalog.json'), 'utf8'));
+  const englishCategoriesByProduct = new Map(
+    (englishCatalog.products || [])
+      .filter((product) => product && product.productId)
+      .map((product) => [String(product.productId), Array.isArray(product.categories) ? product.categories : []])
+  );
+  if (englishCategoriesByProduct.size) {
+    const glossary = catalog.categoryGlossary || {};
+    for (const product of catalog.products) {
+      const englishCategories = englishCategoriesByProduct.get(String(product.productId));
+      if (!englishCategories?.length) continue;
+      const localizedBySlug = new Map(
+        (product.categories || [])
+          .filter((category) => category?.slug)
+          .map((category) => [String(category.slug), category])
+      );
+      product.categories = englishCategories
+        .filter((category) => category?.slug)
+        .map((category) => {
+          const slug = String(category.slug);
+          const localized = localizedBySlug.get(slug);
+          return {
+            ...category,
+            name: String(glossary[slug] || localized?.name || category.name || slug),
+          };
+        });
+    }
+  }
+}
+
 // Always import the full catalog (minus translation-skipped products) so D1
 // can never drift from the committed catalog: every product and its category
 // rows are upserted on every deploy. Deploy race conditions or partial batches

@@ -204,14 +204,28 @@ async function translateProduct(product, categoryGlossary, previousProduct) {
   if (previousProduct && previousState?.status === 'ready' && previousState.sourceHash === sourceHash) {
     const productSchema = previousProduct.structuredData?.product;
     const sourceOffers = product.structuredData?.product?.offers;
-    const sourceImages =
-      product.structuredData?.product?.image || (product.gallery || []).map((image) => image.url);
+    const sourceImages = product.structuredData?.product?.image || (product.gallery || []).map((image) => image.url);
+    // Category assignment is shared by every locale: English owns the slugs,
+    // and the glossary supplies each locale's translated display name. Always
+    // refresh this on reuse so an English category move/override is not left
+    // behind by an otherwise unchanged translation.
+    const categories = (product.categories || []).map((category) => ({
+      ...category,
+      name: categoryGlossary?.[category.slug] || category.name,
+    }));
+    const categoryNames = categories
+      .map((category) => category.name)
+      .filter(Boolean)
+      .join(', ');
     const structuredData = productSchema
       ? {
           ...previousProduct.structuredData,
-          product: sourceOffers
-            ? { ...productSchema, image: sourceImages, offers: sourceOffers }
-            : { ...productSchema, image: sourceImages, offers: undefined },
+          product: {
+            ...productSchema,
+            ...(categoryNames ? { category: categoryNames } : {}),
+            image: sourceImages,
+            ...(sourceOffers ? { offers: sourceOffers } : { offers: undefined }),
+          },
         }
       : previousProduct.structuredData;
     const gallery = (product.gallery || []).map((image, index) => ({
@@ -226,6 +240,7 @@ async function translateProduct(product, categoryGlossary, previousProduct) {
     return {
       product: {
         ...previousProduct,
+        categories,
         imageUrl: product.imageUrl,
         gallery,
         variantImages,

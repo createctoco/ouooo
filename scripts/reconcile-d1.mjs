@@ -73,6 +73,13 @@ const readCatalog = (locale) => {
 };
 
 const locales = Object.keys(localeData.locales);
+const englishCatalog = readCatalog(localeData.defaultLocale);
+const englishCategoriesByProduct = new Map(
+  englishCatalog.products.map((product) => [
+    String(product.productId),
+    new Set((product.categories || []).map((c) => String(c.slug)).filter(Boolean)),
+  ])
+);
 const catalogIdsByLocale = new Map();
 const catalogCategoriesByLocale = new Map();
 for (const locale of locales) {
@@ -80,9 +87,13 @@ for (const locale of locales) {
   const ids = new Set(catalog.products.map((p) => String(p.productId)));
   const categories = new Map();
   for (const product of catalog.products) {
+    const productId = String(product.productId);
+    const englishCategories = englishCategoriesByProduct.get(productId);
     categories.set(
-      String(product.productId),
-      new Set((product.categories || []).map((c) => String(c.slug)).filter(Boolean))
+      productId,
+      englishCategories && englishCategories.size
+        ? new Set(englishCategories)
+        : new Set((product.categories || []).map((c) => String(c.slug)).filter(Boolean))
     );
   }
   catalogIdsByLocale.set(locale, ids);
