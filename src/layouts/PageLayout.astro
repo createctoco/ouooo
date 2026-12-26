@@ -6,18 +6,20 @@ import ContactChannels from '~/components/ouooo/ContactChannels.astro';
 
 import { headerData, footerData } from '~/navigation';
 
+import type { SupportedLocale } from '~/i18n/config';
 import type { MetaData } from '~/types';
 
 export interface Props {
   metadata?: MetaData;
+  alternateUrls?: Partial<Record<SupportedLocale, string>>;
 }
 
-const { metadata } = Astro.props;
+const { metadata, alternateUrls } = Astro.props;
 ---
 
 <Layout metadata={metadata}>
   <slot name="header">
-    <Header {...headerData} isSticky />
+    <Header {...headerData} isSticky alternateUrls={alternateUrls} />
   </slot>
   <main>
     <slot />

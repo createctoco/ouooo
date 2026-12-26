@@ -99,6 +99,10 @@ if (!sessionNamespaceId) {
 }
 if (!databaseId) throw new Error('Cloudflare D1 database "ouooo-catalog" was not found.');
 if (!sessionNamespaceId) throw new Error('Cloudflare KV namespace "ouooo-catalog-session" was not found.');
+
+process.stdout.write('\n[OUOOO] Building cross-locale product slug map\n');
+await run(process.execPath, ['scripts/build-product-slug-map.mjs'], {});
+
 if (localeNames.some((locale) => locale !== localeData.defaultLocale)) {
   const english = localeData.locales[localeData.defaultLocale];
   const environment = {

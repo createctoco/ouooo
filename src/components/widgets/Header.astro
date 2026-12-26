@@ -6,6 +6,7 @@ import ToggleMenu from '~/components/common/ToggleMenu.astro';
 import LanguageSwitcher from '~/components/common/LanguageSwitcher.astro';
 import Button from '~/components/ui/Button.astro';
 import { ui } from '~/i18n/ui';
+import type { SupportedLocale } from '~/i18n/config';
 
 import { getHomePermalink } from '~/utils/permalinks';
 import { trimSlash, getAsset } from '~/utils/permalinks';
@@ -32,6 +33,7 @@ export interface Props {
   showToggleTheme?: boolean;
   showRssFeed?: boolean;
   position?: string;
+  alternateUrls?: Partial<Record<SupportedLocale, string>>;
 }
 
 const {
@@ -44,6 +46,7 @@ const {
   showToggleTheme = false,
   showRssFeed = false,
   position = 'center',
+  alternateUrls,
 } = Astro.props;
 
 const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
@@ -83,7 +86,7 @@ const searchQuery = Astro.url.searchParams.get('q') || '';
         <Logo />
       </a>
       <div class="flex items-center gap-2 md:hidden">
-        <LanguageSwitcher compact />
+        <LanguageSwitcher compact alternateUrls={alternateUrls} />
         <button
           type="button"
           data-search-open
@@ -188,7 +191,7 @@ const searchQuery = Astro.url.searchParams.get('q') || '';
               aria-hidden="true"
             />
           </button>
-          <LanguageSwitcher />
+          <LanguageSwitcher alternateUrls={alternateUrls} />
         </div>
         {
           actions?.length ? (

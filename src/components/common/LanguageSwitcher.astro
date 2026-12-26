@@ -1,13 +1,24 @@
 ---
-import { BUILD_LOCALE, BUILD_LOCALE_CONFIG, LOCALES, PUBLISHED_LOCALES, getLocalizedUrl } from '~/i18n/config';
+import {
+  BUILD_LOCALE,
+  BUILD_LOCALE_CONFIG,
+  LOCALES,
+  PUBLISHED_LOCALES,
+  getLocalizedUrl,
+  type SupportedLocale,
+} from '~/i18n/config';
 
 interface Props {
   compact?: boolean;
+  alternateUrls?: Partial<Record<SupportedLocale, string>>;
 }
 
-const { compact = false } = Astro.props;
+const { compact = false, alternateUrls } = Astro.props;
 const currentPath = `${Astro.url.pathname}${Astro.url.search}`;
 const shortLabel = BUILD_LOCALE_CONFIG.hreflang.split('-')[0].toUpperCase();
+const availableLocales = alternateUrls
+  ? PUBLISHED_LOCALES.filter((locale) => locale === BUILD_LOCALE || Boolean(alternateUrls[locale]))
+  : PUBLISHED_LOCALES;
 ---
 
 <details class="language-switcher" data-language-switcher>
@@ -27,9 +38,9 @@ const shortLabel = BUILD_LOCALE_CONFIG.hreflang.split('-')[0].toUpperCase();
   </summary>
   <div class="language-menu" role="list" aria-label="Available languages">
     {
-      PUBLISHED_LOCALES.map((locale) => (
+      availableLocales.map((locale) => (
         <a
-          href={getLocalizedUrl(currentPath, locale)}
+          href={alternateUrls?.[locale] || getLocalizedUrl(currentPath, locale)}
           lang={LOCALES[locale].hreflang}
           aria-current={locale === BUILD_LOCALE ? 'page' : undefined}
           role="listitem"

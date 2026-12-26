@@ -4,6 +4,7 @@ import ProductGallery from '~/components/ouooo/ProductGallery.astro';
 import ProductCard from '~/components/ouooo/ProductCard.astro';
 import { CONTACT_EMAIL, getProductWhatsAppUrl } from '~/config/contact';
 import { BUILD_LOCALE } from '~/i18n/config';
+import { getProductAlternates } from '~/i18n/product-alternates';
 import { getProductBySlugOrAlias, getRelatedProducts } from '~/server/catalog';
 
 export const prerender = false;
@@ -21,7 +22,8 @@ if (resolved.redirectTo) {
 const product = resolved.product;
 if (!product) return new Response(null, { status: 404, statusText: 'Product not found' });
 Astro.response.headers.set('Cache-Control', 'public, s-maxage=86400, stale-while-revalidate=86400');
-const metadata = { title: product.title, description: product.summary };
+const { alternates, alternateUrls } = getProductAlternates(String(product.productId), BUILD_LOCALE, product.slug);
+const metadata = { title: product.title, description: product.summary, alternates };
 const related = await getRelatedProducts(product, 4);
 const schemas = Object.values(product.structuredData).filter(Boolean);
 const inquiryUrl = getProductWhatsAppUrl({
@@ -40,7 +42,7 @@ const formatPrice = (value: string) =>
   `${currencySymbol}${Number(value).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 ---
 
-<Layout metadata={metadata}>
+<Layout metadata={metadata} alternateUrls={alternateUrls}>
   {schemas.map((schema) => <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />)}
   <section class="mx-auto grid max-w-7xl gap-12 px-6 py-14 lg:grid-cols-2 lg:py-20">
     <ProductGallery product={product} />

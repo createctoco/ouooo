@@ -13,6 +13,7 @@
     "start": "astro dev",
     "prebuild": "npm run cf:types && node scripts/build-navigation-collections.mjs && node scripts/validate-locale-build.mjs && node scripts/prepare-current-site-copy.mjs",
     "build": "astro build",
+    "build:slug-map": "node scripts/build-product-slug-map.mjs",
     "preview": "astro preview",
     "control": "node scripts/control-center.mjs --open",
     "sync:catalog": "node --env-file-if-exists=.env scripts/catalog-client.mjs",
