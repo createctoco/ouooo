@@ -2,24 +2,15 @@ import { createHash } from 'node:crypto';
 import { readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
+import categoryOverrides from '../src/data/category-overrides.json' with { type: 'json' };
+
 const inputFile = resolve(process.env.OUOOO_ENRICHED_OUTPUT || 'src/data/enriched-catalog.json');
 const outputFile = resolve(process.env.OUOOO_SITE_CATALOG_OUTPUT || 'src/data/site-catalog.json');
 const aliasesFile = resolve(process.env.OUOOO_SLUG_ALIASES_OUTPUT || 'src/data/catalog-slug-aliases.json');
 const accents = ['#8b6b4a', '#6f7c72', '#9a6b63', '#7a6d92', '#8a7b55', '#6d7887'];
-// Curated category fixes applied at build time, keyed by the stable site slug
-// (product AAHJTG7BAOVioqqEY6e0b9PP). The MECRT source assigns this product to
-// "Uncategorized"; we move it into the existing Jewelry Packaging collection.
-// Keeping the id/name/slug identical to the target collection makes the product
-// merge into it. Because this runs during every catalog build, the fix survives
-// source-data syncs instead of being overwritten by the next sync.
-const CATEGORY_OVERRIDES = {
-  'christianity-alloy-pendant-st-benedicts-pendant-in-nusia-catholic-religious-jewelry-church-easter-gift': [{ id: '209', name: 'Fashion Necklace', slug: 'fashion-necklace' }],
-  'wholesale-copper-alloy-virgin-mary-pendant-necklace-colorful-zircon-vintage-religious-jewelry': [{ id: '209', name: 'Fashion Necklace', slug: 'fashion-necklace' }],
-  'knitted-coin-pouch-backpack-charm-e0b9pp': [{ id: '122', name: 'Jewelry Packaging', slug: 'jewelry-packaging' }],
-  'wholesale-knitted-creative-pendant-coin-storage-pouch-party-gift-square-cartoon-backpack-charm': [
-    { id: '122', name: 'Jewelry Packaging', slug: 'jewelry-packaging' },
-  ],
-};
+// Curated category fixes live in a shared JSON file so the catalog builder and
+// the static homepage/feed consumers always apply the same overrides.
+const CATEGORY_OVERRIDES = categoryOverrides;
 
 // Products to remove from the published site entirely (stale rows were left in
 // D1 after the source catalog dropped them). Keyed by source id; enforced on
@@ -34,17 +25,73 @@ const DELETED_PRODUCT_IDS = new Set([
   'AAHuTG7BAOVioqqEY6eehhWx',
 ]);
 const IMAGE_OVERRIDES = {
-  'OUOOO-catholic-crucifix-11-57cm-metal-enamel-cross-jesus-christ-bitterness-religion-prayer-decoration-big-colorful-pendant-gift': ["https://mecrt.com/wp-content/uploads/2026/06/H8f6643507fc648dbbb47fd2529fa2d29v.webp","https://mecrt.com/wp-content/uploads/2026/06/H5bb1850b95164a9d8c582b9e5f0e9f6dx.webp","https://mecrt.com/wp-content/uploads/2026/06/H99c20fb1def445baa654475569d241a9A.webp","https://mecrt.com/wp-content/uploads/2026/06/H331dad45b39f4af6a3afb4800f00e34eu.webp","https://mecrt.com/wp-content/uploads/2026/06/Hac1a6e83499a4ed58f5d55fd6cff0cfcb.webp","https://mecrt.com/wp-content/uploads/2026/06/H96943d1954694cdbbe876d6e4e492b52E.webp"],
-  'cross-ring-fashion-trend-cut-half-hollow-titanium-steel-ring-mens-and-womens-stainless-steel-ring-jewelry-wholesale': ["https://mecrt.com/wp-content/uploads/2026/06/H1c908a7b968a46cc9e31f1573b481199F.webp","https://mecrt.com/wp-content/uploads/2026/06/H6707d4df0f7242b9a929212e2eff1572t.webp","https://mecrt.com/wp-content/uploads/2026/06/Hc1837e712d0542389660428becafeafej.webp","https://mecrt.com/wp-content/uploads/2026/06/Hc8e4b90ba7844590b2a1d41a32c53dd8U.webp","https://mecrt.com/wp-content/uploads/2026/06/H50b4518d818148839f684ccc8b39745ez.webp"],
-  'jesus-cross-pendant-wall-hanging-living-room-home-decor-ornament': ["https://mecrt.com/wp-content/uploads/2026/06/Hd541f1ef95b548d8926c90f57b5e606at.webp","https://mecrt.com/wp-content/uploads/2026/06/H5600d57d37a14b9fad5f3409ae45ad81F.webp","https://mecrt.com/wp-content/uploads/2026/06/Hc7ebfa394c694a3c8a6bed21677a0e3bz.webp","https://mecrt.com/wp-content/uploads/2026/06/Hc50b65e6357c46829d947b92abfe5700Y.webp","https://mecrt.com/wp-content/uploads/2026/06/H4d7ec7bdc59b49ef8b275e3f3b5e7f610.webp"],
-  'catholic-rosary-bracelet-colorful-woven-rosary-knot-bracelet-wholesale-11-knot-rope-bracelet-with-crucifix-charm': ["https://mecrt.com/wp-content/uploads/2026/09/H53934df0edc247ab9d3993c9c9fb6eceY.webp","https://mecrt.com/wp-content/uploads/2026/09/H6ec854976c1448d89f546e477ba15812m.webp","https://mecrt.com/wp-content/uploads/2026/09/Hf4f8056b85e84b0784aa3b48545f37a71.webp","https://mecrt.com/wp-content/uploads/2026/09/H60397679dadb44b386d424ce1ec8edb04.webp","https://mecrt.com/wp-content/uploads/2026/09/H214963ee150148aea041c7c92361dc70q.webp","https://mecrt.com/wp-content/uploads/2026/09/H20ea621eb68e442a90032b4b928606c9V.webp"],
-  'christian-jewelry-necklaces-rosarios-religious-jewelry-faith-gifts-fashion-simple-vintage-cross-pendant-necklace': ["https://mecrt.com/wp-content/uploads/2026/06/Hfe4d63f6f8c944019c27a961237bc56fV.webp","https://mecrt.com/wp-content/uploads/2026/06/H8b62d496dc024cde8dfa44fe1b67325cN.webp","https://mecrt.com/wp-content/uploads/2026/06/He22148691aa24c99a0092dc82bd9488fL.webp","https://mecrt.com/wp-content/uploads/2026/06/H1abbab37e560444f9eedce0e54977bb6X.webp","https://mecrt.com/wp-content/uploads/2026/06/Hd54dfdb29ff340338533be177817c2adj.webp","https://mecrt.com/wp-content/uploads/2026/06/H7d280caae3064a15abe63e50455cf4fcy.webp"],
+  'OUOOO-catholic-crucifix-11-57cm-metal-enamel-cross-jesus-christ-bitterness-religion-prayer-decoration-big-colorful-pendant-gift':
+    [
+      'https://mecrt.com/wp-content/uploads/2026/06/H8f6643507fc648dbbb47fd2529fa2d29v.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H5bb1850b95164a9d8c582b9e5f0e9f6dx.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H99c20fb1def445baa654475569d241a9A.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H331dad45b39f4af6a3afb4800f00e34eu.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/Hac1a6e83499a4ed58f5d55fd6cff0cfcb.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H96943d1954694cdbbe876d6e4e492b52E.webp',
+    ],
+  'cross-ring-fashion-trend-cut-half-hollow-titanium-steel-ring-mens-and-womens-stainless-steel-ring-jewelry-wholesale':
+    [
+      'https://mecrt.com/wp-content/uploads/2026/06/H1c908a7b968a46cc9e31f1573b481199F.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H6707d4df0f7242b9a929212e2eff1572t.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/Hc1837e712d0542389660428becafeafej.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/Hc8e4b90ba7844590b2a1d41a32c53dd8U.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H50b4518d818148839f684ccc8b39745ez.webp',
+    ],
+  'jesus-cross-pendant-wall-hanging-living-room-home-decor-ornament': [
+    'https://mecrt.com/wp-content/uploads/2026/06/Hd541f1ef95b548d8926c90f57b5e606at.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/H5600d57d37a14b9fad5f3409ae45ad81F.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/Hc7ebfa394c694a3c8a6bed21677a0e3bz.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/Hc50b65e6357c46829d947b92abfe5700Y.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/H4d7ec7bdc59b49ef8b275e3f3b5e7f610.webp',
+  ],
+  'catholic-rosary-bracelet-colorful-woven-rosary-knot-bracelet-wholesale-11-knot-rope-bracelet-with-crucifix-charm': [
+    'https://mecrt.com/wp-content/uploads/2026/09/H53934df0edc247ab9d3993c9c9fb6eceY.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/H6ec854976c1448d89f546e477ba15812m.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/Hf4f8056b85e84b0784aa3b48545f37a71.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/H60397679dadb44b386d424ce1ec8edb04.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/H214963ee150148aea041c7c92361dc70q.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/H20ea621eb68e442a90032b4b928606c9V.webp',
+  ],
+  'christian-jewelry-necklaces-rosarios-religious-jewelry-faith-gifts-fashion-simple-vintage-cross-pendant-necklace': [
+    'https://mecrt.com/wp-content/uploads/2026/06/Hfe4d63f6f8c944019c27a961237bc56fV.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/H8b62d496dc024cde8dfa44fe1b67325cN.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/He22148691aa24c99a0092dc82bd9488fL.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/H1abbab37e560444f9eedce0e54977bb6X.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/Hd54dfdb29ff340338533be177817c2adj.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/H7d280caae3064a15abe63e50455cf4fcy.webp',
+  ],
 };
 const VARIANT_IMAGE_OVERRIDES = {
-  'OUOOO-catholic-crucifix-11-57cm-metal-enamel-cross-jesus-christ-bitterness-religion-prayer-decoration-big-colorful-pendant-gift': ["https://mecrt.com/wp-content/uploads/2026/06/H45c7ce2fb96b428a89a251845aabaa46P.webp","https://mecrt.com/wp-content/uploads/2026/06/H083e33046cd54165a8458a0870410e40c.webp","https://mecrt.com/wp-content/uploads/2026/06/H64c4380ac8724782b8ded917594e4dc6R.webp","https://mecrt.com/wp-content/uploads/2026/06/Ha651873618eb44b2a6be82aec94f7f3fF.webp","https://mecrt.com/wp-content/uploads/2026/06/H2386aeffc59249ec8282b65066639a94H.webp"],
-  'cross-ring-fashion-trend-cut-half-hollow-titanium-steel-ring-mens-and-womens-stainless-steel-ring-jewelry-wholesale': ["https://mecrt.com/wp-content/uploads/2026/06/H1708f4adea394c3bb1ebd6f6e16f2042n.webp","https://mecrt.com/wp-content/uploads/2026/06/H50b4518d818148839f684ccc8b39745ez.webp"],
-  'jesus-cross-pendant-wall-hanging-living-room-home-decor-ornament': ["https://mecrt.com/wp-content/uploads/2026/06/H48257c736e96410888de39a562cea62ae.webp","https://mecrt.com/wp-content/uploads/2026/06/H85a445ae98f24d2f9bd9d659487c31bdo.webp"],
-  'catholic-rosary-bracelet-colorful-woven-rosary-knot-bracelet-wholesale-11-knot-rope-bracelet-with-crucifix-charm': ["https://mecrt.com/wp-content/uploads/2026/09/H8d59c54a13bf4ec88a80e757d778f5deu.webp","https://mecrt.com/wp-content/uploads/2026/09/Hfa655b66eb4c4d459cc3235366faf91a4.webp","https://mecrt.com/wp-content/uploads/2026/09/H25ed2160c2b548e2831bae7bf14b2742e.webp","https://mecrt.com/wp-content/uploads/2026/09/Hba745ce0beea4c38917ccf90a75bd3a3f.webp","https://mecrt.com/wp-content/uploads/2026/09/H09571a86f3b045d2b7481811f1724d18J.webp","https://mecrt.com/wp-content/uploads/2026/09/H0f6fe663d35e4409a3f14b234281d42cA.webp"],
+  'OUOOO-catholic-crucifix-11-57cm-metal-enamel-cross-jesus-christ-bitterness-religion-prayer-decoration-big-colorful-pendant-gift':
+    [
+      'https://mecrt.com/wp-content/uploads/2026/06/H45c7ce2fb96b428a89a251845aabaa46P.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H083e33046cd54165a8458a0870410e40c.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H64c4380ac8724782b8ded917594e4dc6R.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/Ha651873618eb44b2a6be82aec94f7f3fF.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H2386aeffc59249ec8282b65066639a94H.webp',
+    ],
+  'cross-ring-fashion-trend-cut-half-hollow-titanium-steel-ring-mens-and-womens-stainless-steel-ring-jewelry-wholesale':
+    [
+      'https://mecrt.com/wp-content/uploads/2026/06/H1708f4adea394c3bb1ebd6f6e16f2042n.webp',
+      'https://mecrt.com/wp-content/uploads/2026/06/H50b4518d818148839f684ccc8b39745ez.webp',
+    ],
+  'jesus-cross-pendant-wall-hanging-living-room-home-decor-ornament': [
+    'https://mecrt.com/wp-content/uploads/2026/06/H48257c736e96410888de39a562cea62ae.webp',
+    'https://mecrt.com/wp-content/uploads/2026/06/H85a445ae98f24d2f9bd9d659487c31bdo.webp',
+  ],
+  'catholic-rosary-bracelet-colorful-woven-rosary-knot-bracelet-wholesale-11-knot-rope-bracelet-with-crucifix-charm': [
+    'https://mecrt.com/wp-content/uploads/2026/09/H8d59c54a13bf4ec88a80e757d778f5deu.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/Hfa655b66eb4c4d459cc3235366faf91a4.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/H25ed2160c2b548e2831bae7bf14b2742e.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/Hba745ce0beea4c38917ccf90a75bd3a3f.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/H09571a86f3b045d2b7481811f1724d18J.webp',
+    'https://mecrt.com/wp-content/uploads/2026/09/H0f6fe663d35e4409a3f14b234281d42cA.webp',
+  ],
 };
 const unsuitableClaim =
   /\b(bless(?:ed|ing)?|consecrat(?:e|ed|ion)|miracul(?:ous|ously)|spiritual protection|church approv(?:al|ed))\b/i;
@@ -254,9 +301,7 @@ function mapProduct(product, index, existingSlugs) {
     product.slug ||
     `${slugify(product.ai.title)}-${suffix}`;
   const imageOverride = IMAGE_OVERRIDES[slug];
-  const gallery = imageOverride
-    ? imageOverride.map((url) => ({ url, alt: product.ai.title }))
-    : imageList(product);
+  const gallery = imageOverride ? imageOverride.map((url) => ({ url, alt: product.ai.title })) : imageList(product);
   const variantOverride = VARIANT_IMAGE_OVERRIDES[slug];
   const sourceVariantImages = variantImageList(product);
   const variantImages = variantOverride

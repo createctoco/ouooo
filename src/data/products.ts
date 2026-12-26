@@ -1,3 +1,4 @@
+import categoryOverrides from './category-overrides.json';
 import siteCatalog from './site-catalog.json';
 import { BUILD_LOCALE, DEFAULT_LOCALE, type SupportedLocale } from '~/i18n/config';
 import type { ProductLocalization } from '~/i18n/catalog';
@@ -42,7 +43,11 @@ export type Product = {
   localization: ProductLocalization;
 };
 
-type SiteCatalog = { locale?: SupportedLocale; products: Product[] };
+type SiteCatalog = {
+  locale?: SupportedLocale;
+  categoryGlossary?: Record<string, string>;
+  products: Product[];
+};
 type CatalogModule = { default: SiteCatalog };
 
 const localizedCatalogs = import.meta.glob<CatalogModule>('./i18n/*/site-catalog.json', { eager: true });
@@ -53,7 +58,23 @@ if (!selectedCatalog) {
   throw new Error(`No static catalog is available for locale ${BUILD_LOCALE}.`);
 }
 
-export const products = selectedCatalog.products as Product[];
+// Category moves live in one shared override map so the static homepage,
+// product feed and RSS all agree with the catalog build before the next
+// localized-catalog regeneration. Names come from the locale glossary.
+const overridesBySlug = categoryOverrides as Record<string, ProductCategory[]>;
+const categoryGlossary = selectedCatalog.categoryGlossary || {};
+
+export const products = (selectedCatalog.products as Product[]).map((product) => {
+  const override = overridesBySlug[product.slug];
+  if (!override?.length) return product;
+  return {
+    ...product,
+    categories: override.map((category) => ({
+      ...category,
+      name: categoryGlossary[category.slug] || category.name || category.slug,
+    })),
+  };
+});
 
 export const collections = Array.from(
   products
