@@ -1,6 +1,8 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
 import { getCollection } from 'astro:content';
+import { BUILD_SITE_URL } from '~/i18n/config';
+import { breadcrumbSchema, itemListSchema, webPageSchema } from '~/utils/schema';
 
 const guides = (await getCollection('guide', ({ data }) => !data.draft)).sort(
   (a, b) => (b.data.publishDate?.getTime() || 0) - (a.data.publishDate?.getTime() || 0) || a.id.localeCompare(b.id)
@@ -10,9 +12,41 @@ const metadata = {
   title: 'Sourcing Guides - Wholesale Rosaries & Custom Religious Gifts',
   description: 'Practical guidance for sourcing rosaries and custom religious gifts.',
 };
+
+const pageUrl = `${BUILD_SITE_URL}/guides`;
+const breadcrumbId = `${pageUrl}#breadcrumb`;
+const guidesSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPageSchema({
+      url: pageUrl,
+      name: metadata.title,
+      description: metadata.description,
+      type: 'CollectionPage',
+      id: `${pageUrl}#webpage`,
+      breadcrumbId,
+    }),
+    breadcrumbSchema(
+      [
+        { name: 'OUOOO', url: BUILD_SITE_URL },
+        { name: 'Sourcing guides', url: pageUrl },
+      ],
+      breadcrumbId
+    ),
+    itemListSchema(
+      guides.map((guide) => ({
+        name: guide.data.title,
+        url: `${BUILD_SITE_URL}/guides/${guide.id}`,
+      })),
+      `${pageUrl}#guides`,
+      guides.length
+    ),
+  ],
+};
 ---
 
 <Layout metadata={metadata}>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(guidesSchema)} />
   <header class="bg-[#f6f1e8]">
     <div class="mx-auto max-w-6xl px-6 py-16">
       <p class="text-xs font-semibold uppercase tracking-[.16em] text-primary">Knowledge for buyers</p>

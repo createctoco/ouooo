@@ -1,9 +1,10 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
 import ProductCard from '~/components/ouooo/ProductCard.astro';
-import { BUILD_LOCALE } from '~/i18n/config';
+import { BUILD_LOCALE, BUILD_SITE_URL } from '~/i18n/config';
 import { ui } from '~/i18n/ui';
 import { listCollections, listProducts, searchProducts } from '~/server/catalog';
+import { breadcrumbSchema, itemListSchema, webPageSchema } from '~/utils/schema';
 export const prerender = false;
 const query = (Astro.url.searchParams.get('q') || '').trim().slice(0, 80);
 const isSearch = query.length > 0;
@@ -26,10 +27,45 @@ if (isSearch) Astro.response.headers.set('X-Robots-Tag', 'noindex, follow');
 const metadata = {
   title: isSearch ? `${ui('searchProducts')}: ${query} | OUOOO` : ui('productsMetaTitle'),
   description: ui('productsMetaDescription'),
+  ...(isSearch ? { robots: { index: false, follow: true } } : {}),
 };
+
+const pageUrl = `${BUILD_SITE_URL}/products`;
+const breadcrumbId = `${pageUrl}#breadcrumb`;
+const productsSchema = !isSearch
+  ? {
+      '@context': 'https://schema.org',
+      '@graph': [
+        webPageSchema({
+          url: pageUrl,
+          name: metadata.title,
+          description: metadata.description,
+          type: 'CollectionPage',
+          id: `${pageUrl}#webpage`,
+          breadcrumbId,
+        }),
+        breadcrumbSchema(
+          [
+            { name: 'OUOOO', url: BUILD_SITE_URL },
+            { name: ui('wholesaleCatalog'), url: pageUrl },
+          ],
+          breadcrumbId
+        ),
+        itemListSchema(
+          products.map((product) => ({
+            name: product.title,
+            url: `${BUILD_SITE_URL}/products/${product.slug}`,
+          })),
+          `${pageUrl}#products`,
+          total
+        ),
+      ],
+    }
+  : null;
 ---
 
 <Layout metadata={metadata}>
+  {productsSchema && <script is:inline type="application/ld+json" set:html={JSON.stringify(productsSchema)} />}
   <header class="bg-[#f6f1e8]">
     <div class="mx-auto max-w-7xl px-6 py-16">
       <p class="text-xs font-semibold uppercase tracking-[.16em] text-primary">{ui('wholesaleCatalog')}</p>

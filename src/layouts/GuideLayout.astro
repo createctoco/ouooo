@@ -1,6 +1,7 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
 import type { CollectionEntry } from 'astro:content';
+import { DEFAULT_OG_IMAGE_URL, ORGANIZATION_LOGO_URL } from '~/utils/schema';
 
 interface Props {
   guide: CollectionEntry<'guide'>;
@@ -10,11 +11,23 @@ const { guide } = Astro.props;
 const { data } = guide;
 const url = `/guides/${guide.id}`;
 const siteUrl = (import.meta.env.OUOOO_SITE_URL || 'https://ouooo.com').replace(/\/$/, '');
+const datePublished = data.publishDate ? data.publishDate.toISOString().slice(0, 10) : undefined;
 const dateModified = data.updateDate || data.publishDate;
+const dateModifiedIso = dateModified ? dateModified.toISOString().slice(0, 10) : undefined;
+const defaultOgImage = DEFAULT_OG_IMAGE_URL;
+const guideImage = data.image
+  ? /^https?:\/\//i.test(data.image)
+    ? data.image
+    : `${siteUrl}${data.image.startsWith('/') ? '' : '/'}${data.image}`
+  : defaultOgImage;
 
 const metadata = {
   title: data.title,
   description: data.description || data.excerpt,
+  openGraph: {
+    type: 'article',
+    images: [{ url: guideImage, width: 1200, height: 630 }],
+  },
 };
 
 const articleSchema = {
@@ -22,10 +35,17 @@ const articleSchema = {
   '@type': 'Article',
   headline: data.title,
   description: data.description || data.excerpt,
-  ...(dateModified ? { dateModified: dateModified.toISOString().slice(0, 10) } : {}),
+  ...(datePublished ? { datePublished } : {}),
+  ...(dateModifiedIso ? { dateModified: dateModifiedIso } : {}),
+  image: guideImage,
   mainEntityOfPage: `${siteUrl}${url}`,
   author: { '@type': 'Organization', name: 'OUOOO', url: siteUrl },
-  publisher: { '@type': 'Organization', name: 'OUOOO', url: siteUrl },
+  publisher: {
+    '@type': 'Organization',
+    name: 'OUOOO',
+    url: siteUrl,
+    logo: { '@type': 'ImageObject', url: ORGANIZATION_LOGO_URL },
+  },
 };
 
 const cta = data.cta;
@@ -41,6 +61,21 @@ const cta = data.cta;
       </p>
       <h1 class="mt-4 max-w-3xl text-4xl font-semibold sm:text-5xl">{data.title}</h1>
       {data.description && <p class="mt-6 max-w-3xl text-lg leading-8 text-muted">{data.description}</p>}
+      {
+        (datePublished || dateModifiedIso) && (
+          <div class="mt-6 flex flex-wrap items-center gap-2 text-sm text-muted">
+            {datePublished && <time datetime={datePublished}>{datePublished}</time>}
+            {dateModifiedIso && dateModifiedIso !== datePublished && (
+              <>
+                <span aria-hidden="true">·</span>
+                <time datetime={dateModifiedIso}>{dateModifiedIso}</time>
+              </>
+            )}
+            <span aria-hidden="true">·</span>
+            <span>OUOOO</span>
+          </div>
+        )
+      }
       <div class="mt-8 flex flex-wrap gap-4">
         {
           cta?.primaryLabel && (

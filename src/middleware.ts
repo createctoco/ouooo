@@ -24,7 +24,9 @@ const edgeCache = (): EdgeCache | undefined => {
 
 // Only cache complete, public, successful responses. `set-cookie` means the
 // response is per-visitor, so it must never be shared through the edge cache.
-const sharedMaxAge = (response: Response): number => {
+const sharedMaxAge = (response: Response, request: Request): number => {
+  if (new URL(request.url).searchParams.has('q')) return 0;
+  if ((response.headers.get('x-robots-tag') || '').toLowerCase().includes('noindex')) return 0;
   if (response.status !== 200) return 0;
   if (response.headers.has('set-cookie')) return 0;
   const match = /(?:^|,\s*)s-maxage=(\d+)/i.exec(response.headers.get('cache-control') || '');
@@ -62,7 +64,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
   const response = await localize(await next());
 
   if (cache && cacheKey) {
-    const ttl = sharedMaxAge(response);
+    const ttl = sharedMaxAge(response, request);
     if (ttl > 0) {
       const headers = new Headers(response.headers);
       // Edge copies live for the full s-maxage the route declares (crawlers keep

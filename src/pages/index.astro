@@ -5,6 +5,8 @@ import { GENERAL_WHATSAPP_URL } from '~/config/contact';
 import { products } from '~/data/products';
 import { ui } from '~/i18n/ui';
 import { getCollection } from 'astro:content';
+import { BUILD_SITE_URL } from '~/i18n/config';
+import { organizationSchema, webPageSchema, websiteSchema } from '~/utils/schema';
 
 // Featured product categories on the homepage, most recently updated first,
 // 8 products per category.
@@ -36,9 +38,25 @@ const metadata = {
   description:
     'Explore curated rosaries, devotional jewelry and custom religious gift ideas for global wholesale buyers.',
 };
+
+const homeSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    organizationSchema(),
+    websiteSchema(),
+    webPageSchema({
+      url: BUILD_SITE_URL,
+      name: metadata.title,
+      description: metadata.description,
+      type: 'WebPage',
+      id: `${BUILD_SITE_URL}/#webpage`,
+    }),
+  ],
+};
 ---
 
 <Layout metadata={metadata}>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(homeSchema)} />
   <section class="relative overflow-hidden border-b border-black/5 bg-[#f6f1e8]">
     <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-[1.05fr_.95fr] lg:py-28">
       <div>

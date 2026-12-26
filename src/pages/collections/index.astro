@@ -1,11 +1,12 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
 import ProductVisual from '~/components/ouooo/ProductVisual.astro';
-import { BUILD_LOCALE } from '~/i18n/config';
+import { BUILD_LOCALE, BUILD_SITE_URL } from '~/i18n/config';
 import { ui } from '~/i18n/ui';
 import { listCollections } from '~/server/catalog';
 import type { Product } from '~/data/products';
 import navigationCollections from '~/data/navigation-collections.json';
+import { breadcrumbSchema, itemListSchema, webPageSchema } from '~/utils/schema';
 
 type CuratedCollection = { slug: string; name: string };
 type CollectionSummary = { slug: string; productCount: number; featuredProductJson: string };
@@ -34,9 +35,41 @@ const metadata = {
   title: ui('collectionsMetaTitle'),
   description: ui('collectionsMetaDescription'),
 };
+
+const pageUrl = `${BUILD_SITE_URL}/collections`;
+const breadcrumbId = `${pageUrl}#breadcrumb`;
+const collectionsSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPageSchema({
+      url: pageUrl,
+      name: metadata.title,
+      description: metadata.description,
+      type: 'CollectionPage',
+      id: `${pageUrl}#webpage`,
+      breadcrumbId,
+    }),
+    breadcrumbSchema(
+      [
+        { name: 'OUOOO', url: BUILD_SITE_URL },
+        { name: ui('collections'), url: pageUrl },
+      ],
+      breadcrumbId
+    ),
+    itemListSchema(
+      collections.map((collection) => ({
+        name: collection.name,
+        url: `${pageUrl}/${collection.slug}`,
+      })),
+      `${pageUrl}#collections`,
+      collections.length
+    ),
+  ],
+};
 ---
 
 <Layout metadata={metadata}>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(collectionsSchema)} />
   <header class="bg-[#f6f1e8]">
     <div class="mx-auto max-w-7xl px-6 py-16 sm:py-20">
       <p class="text-xs font-semibold uppercase tracking-[.16em] text-primary">{ui('browseBySeries')}</p>

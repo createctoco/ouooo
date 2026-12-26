@@ -91,6 +91,17 @@ const mergedTwitter = merge(
     : {}
 );
 
+const socialTitle = title || METADATA?.title?.default || '';
+const socialDescription = description || METADATA?.description;
+const twitterProps = {
+  card: mergedTwitter.card,
+  ...(mergedTwitter.site ? { site: mergedTwitter.site } : {}),
+  ...(mergedTwitter.creator ? { creator: mergedTwitter.creator } : {}),
+  ...(socialTitle ? { title: socialTitle } : {}),
+  ...(socialDescription ? { description: socialDescription } : {}),
+  ...(firstImage?.url ? { image: firstImage.url, imageAlt: socialTitle } : {}),
+};
+
 const seoProps: SEOProps = {
   title: title || METADATA?.title?.default || '',
   titleTemplate: ignoreTitleTemplate ? '%s' : METADATA?.title?.template || '%s',
@@ -109,7 +120,7 @@ const seoProps: SEOProps = {
         : true,
   description: description || METADATA?.description,
   openGraph: buildOpenGraph(adaptedOg),
-  twitter: mergedTwitter,
+  twitter: twitterProps,
   surpressWarnings: true,
 };
 ---

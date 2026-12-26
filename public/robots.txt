@@ -6,6 +6,7 @@
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
 Allow: /
+Disallow: /products?q=
 
 # Search engines
 User-agent: Googlebot
@@ -19,6 +20,7 @@ User-agent: YandexBot
 User-agent: DuckDuckBot
 User-agent: Slurp
 Allow: /
+Disallow: /products?q=
 
 # AI search, citation, and user-initiated agents
 User-agent: OAI-SearchBot
@@ -32,6 +34,7 @@ User-agent: KimiBot
 User-agent: YouBot
 User-agent: DuckAssistBot
 Allow: /
+Disallow: /products?q=
 
 # Model training and fine-tuning crawlers
 User-agent: GPTBot

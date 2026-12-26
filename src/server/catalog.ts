@@ -32,7 +32,43 @@ const normalizeSearch = (value: string) =>
 // render now reads 1-2 rows instead. The row changes only on deploy, so a warm
 // isolate keeps the parsed copy in module scope and answers from memory.
 const INDEX_TTL_MS = 5 * 60 * 1000;
+const EDGE_INDEX_TTL_SECONDS = 60 * 60;
 const indexCache = new Map<string, { at: number; value: ParsedIndex | null }>();
+
+type EdgeCache = {
+  match: (request: Request) => Promise<Response | undefined>;
+  put: (request: Request, response: Response) => Promise<void>;
+};
+
+const edgeCache = (): EdgeCache | undefined => {
+  const globalCaches = (globalThis as { caches?: { default?: EdgeCache } }).caches;
+  return globalCaches?.default;
+};
+
+const indexCacheKey = (locale: string) => `https://ouooo.com/__internal/catalog-index/${encodeURIComponent(locale)}`;
+
+function parseIndexPayload(text: string): ParsedIndex | null {
+  try {
+    const parsed = JSON.parse(text) as {
+      productCount?: number;
+      order?: ParsedIndex['order'];
+      collections?: ParsedIndex['collections'];
+      briefs?: ParsedIndex['briefs'];
+      sitemap?: ParsedIndex['sitemap'];
+      categories?: ParsedIndex['categories'];
+    };
+    return {
+      productCount: Number(parsed.productCount) || 0,
+      order: parsed.order || [],
+      collections: parsed.collections || [],
+      briefs: parsed.briefs || [],
+      sitemap: parsed.sitemap || { products: [], collections: [] },
+      categories: parsed.categories || {},
+    };
+  } catch {
+    return null;
+  }
+}
 
 async function loadIndex(locale: SupportedLocale | string): Promise<ParsedIndex | null> {
   const key = String(locale);
@@ -40,7 +76,25 @@ async function loadIndex(locale: SupportedLocale | string): Promise<ParsedIndex 
   const now = Date.now();
   if (cached && now - cached.at < INDEX_TTL_MS) return cached.value;
 
+  const cache = edgeCache();
+  const cacheRequest = new Request(indexCacheKey(key));
+  if (cache) {
+    try {
+      const cachedResponse = await cache.match(cacheRequest);
+      if (cachedResponse) {
+        const parsed = parseIndexPayload(await cachedResponse.text());
+        if (parsed) {
+          indexCache.set(key, { at: now, value: parsed });
+          return parsed;
+        }
+      }
+    } catch {
+      /* edge cache reads are best effort */
+    }
+  }
+
   let value: ParsedIndex | null = null;
+  let rawPayload = '';
   try {
     // The payload is stored as ~32 KB chunks because D1 rejects longer SQL
     // statements; reassemble before parsing.
@@ -50,28 +104,29 @@ async function loadIndex(locale: SupportedLocale | string): Promise<ParsedIndex 
       .all<{ payload: string }>();
     const chunks = (result.results as Array<{ payload?: string }>).map((row) => String(row.payload ?? ''));
     if (chunks.length) {
-      const parsed = JSON.parse(chunks.join('')) as {
-        productCount?: number;
-        order?: ParsedIndex['order'];
-        collections?: ParsedIndex['collections'];
-        briefs?: ParsedIndex['briefs'];
-        sitemap?: ParsedIndex['sitemap'];
-        categories?: ParsedIndex['categories'];
-      };
-      value = {
-        productCount: Number(parsed.productCount) || 0,
-        order: parsed.order || [],
-        collections: parsed.collections || [],
-        briefs: parsed.briefs || [],
-        sitemap: parsed.sitemap || { products: [], collections: [] },
-        categories: parsed.categories || {},
-      };
+      rawPayload = chunks.join('');
+      value = parseIndexPayload(rawPayload);
     }
   } catch {
     // Index missing or unreadable: fall back to the original queries below.
     value = null;
   }
   indexCache.set(key, { at: now, value });
+  if (cache && value && rawPayload) {
+    try {
+      await cache.put(
+        cacheRequest,
+        new Response(rawPayload, {
+          headers: {
+            'content-type': 'application/json; charset=utf-8',
+            'cache-control': `public, max-age=${EDGE_INDEX_TTL_SECONDS}`,
+          },
+        })
+      );
+    } catch {
+      /* edge cache writes are best effort */
+    }
+  }
   return value;
 }
 

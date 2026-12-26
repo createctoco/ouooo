@@ -3,9 +3,10 @@ import Layout from '~/layouts/PageLayout.astro';
 import ProductGallery from '~/components/ouooo/ProductGallery.astro';
 import ProductCard from '~/components/ouooo/ProductCard.astro';
 import { CONTACT_EMAIL, getProductWhatsAppUrl } from '~/config/contact';
-import { BUILD_LOCALE } from '~/i18n/config';
+import { BUILD_LOCALE, BUILD_SITE_URL } from '~/i18n/config';
 import { getProductAlternates } from '~/i18n/product-alternates';
 import { getProductBySlugOrAlias, getRelatedProducts } from '~/server/catalog';
+import { breadcrumbSchema } from '~/utils/schema';
 
 export const prerender = false;
 
@@ -25,7 +26,29 @@ Astro.response.headers.set('Cache-Control', 'public, s-maxage=86400, stale-while
 const { alternates, alternateUrls } = getProductAlternates(String(product.productId), BUILD_LOCALE, product.slug);
 const metadata = { title: product.title, description: product.summary, alternates };
 const related = await getRelatedProducts(product, 4);
-const schemas = Object.values(product.structuredData).filter(Boolean);
+const productCategory = product.categories?.[0];
+const breadcrumbId = `${BUILD_SITE_URL}/products/${product.slug}#breadcrumb`;
+const breadcrumb = breadcrumbSchema(
+  [
+    { name: 'OUOOO', url: BUILD_SITE_URL },
+    ...(productCategory
+      ? [{ name: productCategory.name, url: `${BUILD_SITE_URL}/collections/${productCategory.slug}` }]
+      : []),
+    { name: product.title, url: `${BUILD_SITE_URL}/products/${product.slug}` },
+  ],
+  breadcrumbId
+);
+const schemas = [
+  ...Object.values(product.structuredData)
+    .filter(Boolean)
+    .map((schema) => {
+      if (schema && typeof schema === 'object' && (schema as Record<string, unknown>)['@type'] === 'Product') {
+        return { ...(schema as Record<string, unknown>), brand: { '@type': 'Brand', name: 'OUOOO' } };
+      }
+      return schema;
+    }),
+  breadcrumb,
+];
 const inquiryUrl = getProductWhatsAppUrl({
   title: product.title,
   reference: product.sku || product.sourceId,

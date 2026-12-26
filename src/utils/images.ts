@@ -61,6 +61,17 @@ export const adaptOpenGraphImages = async (
       const resolved = await findImage(image.url);
       if (!resolved) return { url: '' };
 
+      // Public paths and remote URLs are passed through as absolute URLs.
+      // This avoids making Astro download/optimize third-party or /public
+      // assets just to emit an og:image tag.
+      if (typeof resolved === 'string') {
+        return {
+          url: new URL(resolved, astroSite).toString(),
+          ...(image.width ? { width: image.width } : {}),
+          ...(image.height ? { height: image.height } : {}),
+        };
+      }
+
       // Generate an optimized JPG via Astro's image service (Sharp by default).
       const optimized = await getImage({
         src: resolved,

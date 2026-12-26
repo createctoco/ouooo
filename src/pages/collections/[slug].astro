@@ -1,9 +1,10 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
 import ProductCard from '~/components/ouooo/ProductCard.astro';
-import { BUILD_LOCALE } from '~/i18n/config';
+import { BUILD_LOCALE, BUILD_SITE_URL } from '~/i18n/config';
 import { ui } from '~/i18n/ui';
 import { getCollection } from '~/server/catalog';
+import { breadcrumbSchema, itemListSchema, webPageSchema } from '~/utils/schema';
 
 export const prerender = false;
 
@@ -15,9 +16,42 @@ const metadata = {
   title: ui('collectionMetaTitle', { name: collection.name }),
   description: ui('collectionMetaDescription', { name: collection.name.toLowerCase() }),
 };
+
+const pageUrl = `${BUILD_SITE_URL}/collections/${Astro.params.slug || ''}`;
+const breadcrumbId = `${pageUrl}#breadcrumb`;
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPageSchema({
+      url: pageUrl,
+      name: metadata.title,
+      description: metadata.description,
+      type: 'CollectionPage',
+      id: `${pageUrl}#webpage`,
+      breadcrumbId,
+    }),
+    breadcrumbSchema(
+      [
+        { name: 'OUOOO', url: BUILD_SITE_URL },
+        { name: ui('collections'), url: `${BUILD_SITE_URL}/collections` },
+        { name: collection.name, url: pageUrl },
+      ],
+      breadcrumbId
+    ),
+    itemListSchema(
+      collection.products.map((product) => ({
+        name: product.title,
+        url: `${BUILD_SITE_URL}/products/${product.slug}`,
+      })),
+      `${pageUrl}#products`,
+      collection.total
+    ),
+  ],
+};
 ---
 
 <Layout metadata={metadata}>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
   <header class="bg-[#f6f1e8]">
     <div class="mx-auto max-w-7xl px-6 py-14 sm:py-16">
       <nav class="text-sm text-muted" aria-label="Breadcrumb">
