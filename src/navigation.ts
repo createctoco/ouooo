@@ -66,6 +66,32 @@ export const footerData = {
   secondaryLinks: [],
   description:
     'An independent B2B sourcing catalog for wholesale rosaries, Catholic gifts, and custom religious products.',
-  socialLinks: [],
+  socialLinks: [
+    {
+      ariaLabel: 'TikTok',
+      href: 'https://www.tiktok.com/@mecrtrosary',
+      icon: 'tabler:brand-tiktok',
+    },
+    {
+      ariaLabel: 'Facebook',
+      href: 'https://www.facebook.com/mecrtcom/',
+      icon: 'tabler:brand-facebook',
+    },
+    {
+      ariaLabel: 'X',
+      href: 'https://x.com/mecrtchina',
+      icon: 'tabler:brand-x',
+    },
+    {
+      ariaLabel: 'YouTube',
+      href: 'https://www.youtube.com/channel/UCg69kNlc97z0EGvQ5zP-S6A',
+      icon: 'tabler:brand-youtube',
+    },
+    {
+      ariaLabel: 'Instagram',
+      href: 'https://www.instagram.com/mecrtchina',
+      icon: 'tabler:brand-instagram',
+    },
+  ],
   footNote: `Copyright © OUOOO.COM All rights reserved. — Catholic Gifts Wholesale`,
 };

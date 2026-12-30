@@ -83,31 +83,36 @@ const {
         ))
       }
     </div>
-    <div class="md:flex md:items-center md:justify-between py-6 md:py-8">
-      {
-        socialLinks?.length ? (
-          <ul class="flex mb-4 md:order-1 -ml-2 md:ml-4 md:mb-0 rtl:ml-0 rtl:-mr-2 rtl:md:ml-0 rtl:md:mr-4">
+    {
+      socialLinks?.length ? (
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-3 border-t border-gray-200 py-5 dark:border-slate-800">
+          <span class="text-xs font-bold uppercase tracking-[.12em] text-primary dark:text-[#d4b37f]">
+            Social Links
+          </span>
+          <ul class="flex items-center gap-2">
             {socialLinks.map(({ ariaLabel, href, text, icon }) => (
               <li>
                 <a
-                  class="text-muted dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5 inline-flex items-center"
+                  class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-black/10 bg-white/70 text-muted transition duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:bg-primary hover:text-white hover:shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/30 dark:border-white/15 dark:bg-white/5 dark:text-gray-300 dark:hover:border-primary/60 dark:hover:bg-primary dark:hover:text-white"
                   aria-label={ariaLabel}
                   href={href}
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
                 >
-                  {icon && <Icon name={icon} class="w-5 h-5" />}
-                  <Fragment set:html={text} />
+                  {icon && <Icon name={icon} class="h-[15px] w-[15px]" aria-hidden="true" />}
+                  {text && <Fragment set:html={text} />}
                 </a>
               </li>
             ))}
           </ul>
-        ) : (
-          ''
-        )
-      }
+        </div>
+      ) : (
+        ''
+      )
+    }
 
-      <div class="text-sm mr-4 dark:text-muted">
-        <Fragment set:html={footNote} />
-      </div>
+    <div class="border-t border-gray-200 py-6 text-sm text-muted dark:border-slate-800 dark:text-muted">
+      <Fragment set:html={footNote} />
     </div>
   </div>
 </footer>
