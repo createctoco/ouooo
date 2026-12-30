@@ -56,14 +56,20 @@ const cta = data.cta;
 
   <section class="bg-[#f6f1e8]">
     <div class="mx-auto max-w-6xl px-6 py-16 sm:py-20">
-      <p class="text-xs font-semibold uppercase tracking-[.16em] text-primary">
+      <p class="text-xs font-semibold uppercase tracking-[.16em] text-primary" data-reveal>
         Sourcing guide{data.category ? ` · ${data.category}` : ''}
       </p>
-      <h1 class="mt-4 max-w-3xl text-4xl font-semibold sm:text-5xl">{data.title}</h1>
-      {data.description && <p class="mt-6 max-w-3xl text-lg leading-8 text-muted">{data.description}</p>}
+      <h1 class="mt-4 max-w-3xl text-4xl font-semibold sm:text-5xl" data-reveal>{data.title}</h1>
+      {
+        data.description && (
+          <p class="mt-6 max-w-3xl text-lg leading-8 text-muted" data-reveal>
+            {data.description}
+          </p>
+        )
+      }
       {
         (datePublished || dateModifiedIso) && (
-          <div class="mt-6 flex flex-wrap items-center gap-2 text-sm text-muted">
+          <div class="mt-6 flex flex-wrap items-center gap-2 text-sm text-muted" data-reveal>
             {datePublished && <time datetime={datePublished}>{datePublished}</time>}
             {dateModifiedIso && dateModifiedIso !== datePublished && (
               <>
@@ -76,7 +82,7 @@ const cta = data.cta;
           </div>
         )
       }
-      <div class="mt-8 flex flex-wrap gap-4">
+      <div class="mt-8 flex flex-wrap gap-4" data-reveal>
         {
           cta?.primaryLabel && (
             <a class="btn-primary" href={cta?.primaryHref || '/contact'}>
@@ -93,7 +99,7 @@ const cta = data.cta;
 
   <section class="bg-[#0f3b2f] text-white">
     <div class="mx-auto max-w-6xl px-6 py-16">
-      <div class="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+      <div class="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between" data-reveal>
         <div class="max-w-2xl">
           <p class="text-xs font-semibold uppercase tracking-[.16em] text-[#d8c5a3]">
             {cta?.eyebrow || 'Still deciding?'}

@@ -59,9 +59,11 @@ const collectionSchema = {
           /
         </span><span>{collection.name}</span>
       </nav>
-      <p class="mt-8 text-xs font-semibold uppercase tracking-[.16em] text-primary">{ui('productSeries')}</p>
-      <h1 class="mt-4 text-4xl font-semibold text-gray-950 sm:text-5xl">{collection.name}</h1>
-      <p class="mt-4 text-base text-muted">
+      <p class="mt-8 text-xs font-semibold uppercase tracking-[.16em] text-primary" data-reveal>
+        {ui('productSeries')}
+      </p>
+      <h1 class="mt-4 text-4xl font-semibold text-gray-950 sm:text-5xl" data-reveal>{collection.name}</h1>
+      <p class="mt-4 text-base text-muted" data-reveal>
         {
           ui('synchronizedInCollection', {
             count: collection.total,

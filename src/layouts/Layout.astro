@@ -9,6 +9,7 @@ import Metadata from '~/components/common/Metadata.astro';
 import SiteVerification from '~/components/common/SiteVerification.astro';
 import Analytics from '~/components/common/Analytics.astro';
 import BasicScripts from '~/components/common/BasicScripts.astro';
+import ScrollReveal from '~/components/common/ScrollReveal.astro';
 
 // Comment the line below to disable View Transitions
 
@@ -44,5 +45,6 @@ const { metadata = {} } = Astro.props;
     <slot />
 
     <BasicScripts />
+    <ScrollReveal />
   </body>
 </html>

@@ -8,7 +8,7 @@ interface Props {
 const { columns, rows, minWidth = '760px' } = Astro.props;
 ---
 
-<div class="not-prose overflow-x-auto rounded-2xl border border-black/10 bg-white">
+<div class="not-prose overflow-x-auto rounded-2xl border border-black/10 bg-white" data-reveal>
   <table class="w-full border-collapse text-left text-sm" style={`min-width: ${minWidth}`}>
     <thead class="bg-[#f6f1e8]">
       <tr>

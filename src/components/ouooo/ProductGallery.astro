@@ -10,7 +10,7 @@ const images = product.gallery
 const initial = images[0] || { url: '', alt: product.title, label: 'Product image', sku: '' };
 ---
 
-<div class="gallery" data-product-gallery>
+<div class="gallery" data-product-gallery data-reveal="zoom">
   <div class="main-image">
     {
       initial.url ? (

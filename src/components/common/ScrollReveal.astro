@@ -1,0 +1,407 @@
+---
+// Native IntersectionObserver scroll reveal.
+// Matches the mpondwemining.com AOS rhythm:
+// 650ms ease-out-cubic, 80px trigger offset, once,
+// fade-up with a 200ms stagger, and zoom-in for media cards.
+// No third-party animation library is loaded.
+---
+
+<style is:global>
+  :root {
+    --ouooo-reveal-duration: 650ms;
+    --ouooo-reveal-ease: cubic-bezier(0.215, 0.61, 0.355, 1);
+    --ouooo-reveal-distance: 32px;
+    --ouooo-reveal-scale: 0.96;
+  }
+
+  @media (max-width: 767px) {
+    :root {
+      --ouooo-reveal-duration: 480ms;
+      --ouooo-reveal-distance: 16px;
+      --ouooo-reveal-scale: 0.975;
+    }
+  }
+
+  html.reveal-ready [data-reveal]:not([data-revealed]):not([data-reveal-skip]) {
+    opacity: 0;
+    transform: translate3d(0, var(--ouooo-reveal-distance), 0);
+  }
+
+  html.reveal-ready [data-reveal='zoom']:not([data-revealed]):not([data-reveal-skip]) {
+    transform: translate3d(0, calc(var(--ouooo-reveal-distance) * 0.5), 0) scale(var(--ouooo-reveal-scale));
+  }
+
+  html.reveal-ready [data-reveal][data-revealed]:not([data-reveal-skip]) {
+    animation: ouooo-reveal-fade-up var(--ouooo-reveal-duration) var(--ouooo-reveal-ease) var(--reveal-delay, 0ms)
+      backwards;
+  }
+
+  html.reveal-ready [data-reveal='zoom'][data-revealed]:not([data-reveal-skip]) {
+    animation-name: ouooo-reveal-zoom;
+  }
+
+  @keyframes ouooo-reveal-fade-up {
+    from {
+      opacity: 0;
+      transform: translate3d(0, var(--ouooo-reveal-distance), 0);
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
+
+  @keyframes ouooo-reveal-zoom {
+    from {
+      opacity: 0;
+      transform: translate3d(0, calc(var(--ouooo-reveal-distance) * 0.5), 0) scale(var(--ouooo-reveal-scale));
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html.reveal-ready [data-reveal] {
+      opacity: 1 !important;
+      transform: none !important;
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+
+  @media print {
+    html.reveal-ready [data-reveal] {
+      opacity: 1 !important;
+      transform: none !important;
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    const root = document.documentElement;
+    const mobileQuery = window.matchMedia('(max-width: 767px)');
+    const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    const state = (window.__ouoooRevealState = window.__ouoooRevealState || {});
+
+    const OFFSET = 80;
+    const AUTO_SELECTOR = [
+      'main > header > div > *',
+      'main section > header > div > *',
+      'main .grid > *',
+      'main.grid > *',
+      'main article',
+      'main aside',
+      'main blockquote',
+      'main h1',
+      'main section h2',
+      'main section h2 + p',
+      'main section h3',
+      'main table',
+    ].join(',');
+
+    function shouldAnimate() {
+      if (!('IntersectionObserver' in window)) return false;
+      if (reducedMotionQuery.matches) return false;
+      if (connection && (connection.saveData === true || /(^|-)2g$/.test(connection.effectiveType || ''))) return false;
+      if (
+        typeof navigator.hardwareConcurrency === 'number' &&
+        navigator.hardwareConcurrency > 0 &&
+        navigator.hardwareConcurrency <= 2
+      )
+        return false;
+      if (typeof navigator.deviceMemory === 'number' && navigator.deviceMemory > 0 && navigator.deviceMemory <= 2)
+        return false;
+      return true;
+    }
+
+    function getVariant(el) {
+      return (el.getAttribute('data-reveal') || '').trim() === 'zoom' ? 'zoom' : 'fade-up';
+    }
+
+    function getDelay(el) {
+      const explicitDelay = el.getAttribute('data-reveal-delay');
+      if (explicitDelay !== null) {
+        const value = Number(explicitDelay);
+        return Number.isFinite(value) && value >= 0 ? Math.min(value, 1000) : 0;
+      }
+
+      const parent = el.parentElement;
+      if (!parent) return 0;
+      const siblings = Array.from(parent.children).filter(
+        (child) => child.nodeType === 1 && child.hasAttribute('data-reveal') && !child.hasAttribute('data-reveal-skip')
+      );
+      const index = siblings.indexOf(el);
+      if (index < 0) return 0;
+
+      const isMobile = mobileQuery.matches;
+      const step = isMobile ? 80 : 200;
+      if (parent.classList.contains('grid') && siblings.length > 4) {
+        const wave = isMobile ? 2 : 4;
+        return (index % wave) * step;
+      }
+      const maxSteps = isMobile ? 3 : 4;
+      return Math.min(index, maxSteps) * step;
+    }
+
+    function isExcluded(el) {
+      if (!el || el.nodeType !== 1) return true;
+      if (el.closest('[data-no-reveal]')) return true;
+      if (el.closest('[class*="intersect"]')) return true;
+      if (
+        el.matches(
+          'script, style, link, meta, svg, img, video, canvas, iframe, input, textarea, select, option, button, form, nav, header, footer, template'
+        )
+      ) {
+        return true;
+      }
+      if (el.hidden || el.getAttribute('aria-hidden') === 'true' || el.hasAttribute('inert')) return true;
+      if (typeof el.getClientRects === 'function' && el.getClientRects().length === 0) return true;
+      return false;
+    }
+
+    function collectTargets(scope) {
+      if (!scope) return [];
+      const maxItems = mobileQuery.matches ? 80 : 120;
+      const items = [];
+      const processed = new Set();
+
+      // Explicit opt-in hooks always win over automatic selectors.
+      scope.querySelectorAll('[data-reveal]').forEach((el) => {
+        if (processed.has(el) || el.hasAttribute('data-reveal-processed') || el.hasAttribute('data-revealed')) return;
+        if (el.closest('[data-reveal]') !== el) return;
+        if (isExcluded(el)) return;
+        processed.add(el);
+        items.push({ el, variant: getVariant(el) });
+        el.setAttribute('data-reveal-processed', '');
+      });
+
+      // Automatic coverage for current and future sections, grids, cards,
+      // headings, tables, asides and pull quotes.
+      scope.querySelectorAll(AUTO_SELECTOR).forEach((el) => {
+        if (
+          processed.has(el) ||
+          el.hasAttribute('data-reveal') ||
+          el.hasAttribute('data-reveal-auto') ||
+          el.hasAttribute('data-reveal-processed') ||
+          el.hasAttribute('data-revealed')
+        ) {
+          return;
+        }
+        if (items.length >= maxItems) return;
+        if (isExcluded(el)) return;
+        if (el.closest('[data-reveal]')) return;
+        if (el.closest('[data-reveal-auto]')) return;
+        if (el.classList.contains('grid')) return;
+        const isCard = el.matches('article, a, li, table, aside, blockquote');
+        if (!isCard && el.querySelector('.grid')) return;
+        if (el.querySelector('[data-reveal]')) return;
+
+        processed.add(el);
+        const hasMedia = !!el.querySelector('img, picture, video, [data-product-visual], .gallery');
+        const variant = hasMedia && (isCard || el.matches('main .grid > *, main.grid > *')) ? 'zoom' : 'fade-up';
+        items.push({ el, variant });
+        el.setAttribute('data-reveal', variant);
+        el.setAttribute('data-reveal-auto', '');
+        el.setAttribute('data-reveal-processed', '');
+      });
+
+      return items;
+    }
+
+    function reveal(el) {
+      if (!el || el.hasAttribute('data-revealed')) return;
+      el.style.setProperty('--reveal-delay', `${getDelay(el)}ms`);
+      el.setAttribute('data-revealed', '');
+      if (state.observer) state.observer.unobserve(el);
+      if (state.items) state.items.delete(el);
+    }
+
+    function scheduleReveal(el) {
+      if (!el || el.hasAttribute('data-revealed') || el.hasAttribute('data-reveal-queued')) return;
+      el.setAttribute('data-reveal-queued', '');
+      window.requestAnimationFrame(() => {
+        window.requestAnimationFrame(() => {
+          el.removeAttribute('data-reveal-queued');
+          reveal(el);
+        });
+      });
+    }
+
+    function resetRevealState() {
+      document.querySelectorAll('[data-reveal-auto]').forEach((el) => {
+        el.removeAttribute('data-reveal-auto');
+        el.removeAttribute('data-reveal');
+        el.removeAttribute('data-reveal-processed');
+        el.removeAttribute('data-reveal-skip');
+        el.removeAttribute('data-revealed');
+        el.removeAttribute('data-reveal-queued');
+        el.style.removeProperty('--reveal-delay');
+      });
+      document.querySelectorAll('[data-reveal]').forEach((el) => {
+        el.removeAttribute('data-reveal-processed');
+        el.removeAttribute('data-reveal-skip');
+        el.removeAttribute('data-revealed');
+        el.removeAttribute('data-reveal-queued');
+        el.style.removeProperty('--reveal-delay');
+      });
+    }
+
+    function teardown() {
+      if (state.observer) {
+        state.observer.disconnect();
+        state.observer = null;
+      }
+      if (state.mutationObserver) {
+        state.mutationObserver.disconnect();
+        state.mutationObserver = null;
+      }
+      if (state.mutationTimer) {
+        window.clearTimeout(state.mutationTimer);
+        state.mutationTimer = null;
+      }
+      if (state.safetyTimer) {
+        window.clearTimeout(state.safetyTimer);
+        state.safetyTimer = null;
+      }
+      state.items = new Set();
+      root.classList.remove('reveal-ready');
+      resetRevealState();
+    }
+
+    function markNonAnimatedVisible(items) {
+      const known = new Set(items.map((item) => item.el));
+      if (state.items) state.items.forEach((el) => known.add(el));
+      document.querySelectorAll('[data-reveal]').forEach((el) => {
+        if (!known.has(el)) el.setAttribute('data-reveal-skip', '');
+      });
+    }
+
+    function observeItems(items) {
+      if (!items.length || !state.observer) return;
+      items.forEach(({ el, variant }) => {
+        el.setAttribute('data-reveal', variant);
+        el.removeAttribute('data-reveal-skip');
+        state.items.add(el);
+        state.observer.observe(el);
+      });
+    }
+
+    function revealNearbyItems() {
+      if (!state.items || !state.items.size) return;
+      const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+      Array.from(state.items).forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < viewportHeight - OFFSET && rect.bottom > 0) scheduleReveal(el);
+      });
+    }
+
+    function init() {
+      teardown();
+      if (!shouldAnimate()) return;
+
+      const main = document.querySelector('main') || document.body;
+      if (!main) return;
+
+      const items = collectTargets(main);
+      if (!items.length) return;
+
+      markNonAnimatedVisible(items);
+      root.classList.add('reveal-ready');
+
+      state.observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) scheduleReveal(entry.target);
+          });
+        },
+        { rootMargin: `0px 0px -${OFFSET}px 0px`, threshold: 0 }
+      );
+
+      observeItems(items);
+
+      // rootMargin -80px can leave the final short block hidden when the page
+      // cannot scroll it into view; reveal the tail once the page reaches the bottom.
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 160) {
+        state.items.forEach((el) => scheduleReveal(el));
+      }
+
+      // Safety net for browser layout shifts or a missed observer callback.
+      state.safetyTimer = window.setTimeout(() => {
+        state.safetyTimer = null;
+        revealNearbyItems();
+      }, 1400);
+
+      // Cover content added later (search, filters, future dynamic blocks).
+      state.mutationObserver = new MutationObserver(() => {
+        if (state.mutationTimer) window.clearTimeout(state.mutationTimer);
+        state.mutationTimer = window.setTimeout(() => {
+          state.mutationTimer = null;
+          const currentMain = document.querySelector('main') || document.body;
+          if (!currentMain || !shouldAnimate()) return;
+          const added = collectTargets(currentMain);
+          if (!added.length) return;
+          markNonAnimatedVisible(added);
+          observeItems(added);
+          const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+          added.forEach(({ el }) => {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < viewportHeight - OFFSET && rect.bottom > 0) scheduleReveal(el);
+          });
+        }, 140);
+      });
+      state.mutationObserver.observe(main, {
+        childList: true,
+        subtree: true,
+        attributes: true,
+        attributeFilter: ['class', 'hidden'],
+      });
+    }
+
+    if (!state.initialized) {
+      state.initialized = true;
+
+      let scrollTicking = false;
+      window.addEventListener(
+        'scroll',
+        () => {
+          if (scrollTicking || !state.items || !state.items.size) return;
+          scrollTicking = true;
+          window.requestAnimationFrame(() => {
+            scrollTicking = false;
+            if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 160) {
+              state.items.forEach((el) => scheduleReveal(el));
+            }
+          });
+        },
+        { passive: true }
+      );
+
+      document.addEventListener('focusin', (event) => {
+        const target = event.target && event.target.closest ? event.target.closest('[data-reveal]') : null;
+        if (target) scheduleReveal(target);
+      });
+
+      document.addEventListener('astro:after-swap', () => init());
+      if (reducedMotionQuery.addEventListener) {
+        reducedMotionQuery.addEventListener('change', () => init());
+      }
+    }
+
+    try {
+      init();
+    } catch {
+      // Never leave content hidden if anything goes wrong.
+      try {
+        teardown();
+      } catch {
+        root.classList.remove('reveal-ready');
+      }
+    }
+  })();
+</script>

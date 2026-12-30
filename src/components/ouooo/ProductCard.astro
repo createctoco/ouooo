@@ -12,7 +12,7 @@ const formatPrice = (value: string) =>
   `${currencySymbol}${Number(value).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 ---
 
-<article class="group">
+<article class="group" data-reveal>
   <a href={`/products/${product.slug}`} aria-label={ui('viewProduct', { title: product.title })}>
     <ProductVisual accent={product.accent} label={product.imageAlt} imageUrl={product.imageUrl} />
     <p class="mt-5 text-xs font-semibold uppercase tracking-[.14em] text-primary">{product.eyebrow}</p>
