@@ -17,7 +17,7 @@ export function organizationSchema(): SchemaNode {
     url: MAIN_SITE_URL,
     logo: ORGANIZATION_LOGO_URL,
     foundingDate: '2015',
-    sameAs: ['https://rosarysupply.com', 'https://ctoco.com'],
+    sameAs: ['https://rosarysupply.com'],
     contactPoint: [
       {
         '@type': 'ContactPoint',
