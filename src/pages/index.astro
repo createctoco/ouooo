@@ -57,37 +57,82 @@ const homeSchema = {
 
 <Layout metadata={metadata}>
   <script is:inline type="application/ld+json" set:html={JSON.stringify(homeSchema)} />
-  <section class="relative overflow-hidden border-b border-black/5 bg-[#f6f1e8]">
-    <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-[1.05fr_.95fr] lg:py-28">
-      <div>
-        <p class="mb-5 text-xs font-semibold uppercase tracking-[.16em] text-primary" data-reveal>
+  <section class="hero-poster relative isolate overflow-hidden bg-[#071f19] text-white">
+    <picture class="hero-poster-media absolute inset-0 -z-20 m-0 block">
+      <source
+        type="image/webp"
+        srcset="/images/ouooo-hero-poster-1200.webp 1200w, /images/ouooo-hero-poster-1600.webp 1600w"
+        sizes="100vw"
+      />
+      <img
+        class="hero-poster-image h-full w-full object-cover"
+        src="/images/ouooo-hero-poster.jpg"
+        width="1880"
+        height="1253"
+        alt=""
+        aria-hidden="true"
+        decoding="async"
+        fetchpriority="high"
+      />
+    </picture>
+    <div class="hero-poster-overlay absolute inset-0 -z-10" aria-hidden="true"></div>
+    <div class="hero-poster-ring" aria-hidden="true"></div>
+
+    <div
+      class="relative z-10 mx-auto grid min-h-[680px] max-w-7xl items-center gap-8 px-6 py-16 sm:py-20 lg:min-h-[calc(100vh-4.5rem)] lg:grid-cols-[minmax(0,1.22fr)_minmax(17rem,.78fr)] lg:gap-14 lg:py-24"
+    >
+      <div class="min-w-0 max-w-3xl">
+        <p class="mb-5 text-xs font-bold uppercase tracking-[.18em] text-[#e6c996] sm:text-sm" data-reveal>
           Curated for global buyers
         </p>
-        <h1 class="max-w-3xl text-4xl font-medium leading-[1.1] tracking-tight text-gray-950 sm:text-5xl" data-reveal>
-          OBJECTS OF MEANING,<br /><span class="font-normal text-primary">MADE TO CONNECT.</span>
+        <h1
+          class="hero-poster-title max-w-[10ch] text-[clamp(2.85rem,5.5vw,5.4rem)] font-bold leading-[.94] tracking-[-.05em] text-white"
+          data-reveal
+        >
+          OBJECTS OF MEANING,<br /><span class="font-medium text-[#d4b37f]">MADE TO CONNECT.</span>
         </h1>
-        <p class="mt-7 max-w-xl text-lg leading-8 text-gray-700" data-reveal>
+        <p class="mt-7 max-w-2xl text-lg font-medium leading-8 text-white/85 sm:text-xl sm:leading-9" data-reveal>
           Discover rosaries, devotional jewelry, and custom religious gifts through a clearer, more thoughtful sourcing
           experience.
         </p>
         <div class="mt-9 flex flex-wrap gap-4" data-reveal>
-          <a class="btn-primary" href="/products">Explore products</a>
-          <a class="btn-secondary" href={GENERAL_WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
-            >Start a custom project</a
+          <a
+            class="inline-flex min-h-12 items-center justify-center rounded-full bg-[#f6f1e8] px-7 py-3 text-sm font-bold text-[#0f3b2f] shadow-lg shadow-black/15 transition duration-200 hover:-translate-y-0.5 hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d4b37f] focus-visible:ring-offset-2 focus-visible:ring-offset-[#071f19]"
+            href="/products"
           >
+            Explore products
+          </a>
+          <a
+            class="inline-flex min-h-12 items-center justify-center rounded-full border border-white/30 bg-white/10 px-7 py-3 text-sm font-bold text-white backdrop-blur-sm transition duration-200 hover:-translate-y-0.5 hover:border-white hover:bg-white hover:text-[#0f3b2f] focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
+            href={GENERAL_WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Start a custom project
+          </a>
         </div>
-        <p class="mt-8 text-sm text-muted" data-reveal>Materials · Variants · Packaging · Private label</p>
+        <p class="mt-8 text-sm font-medium text-white/60" data-reveal>
+          Materials · Variants · Packaging · Private label
+        </p>
       </div>
-      <div class="mx-auto w-full max-w-xl" data-reveal="zoom" data-reveal-delay="200">
-        <img
-          class="aspect-square w-full rounded-3xl border border-black/10 bg-white object-cover"
-          src="/images/ouooo-hero.jpg"
-          width="1024"
-          height="1024"
-          alt="Catholic rosary and devotional jewelry collection"
-          decoding="async"
-          fetchpriority="high"
-        />
+
+      <div
+        class="mx-auto w-full max-w-[19rem] sm:max-w-[21rem] lg:justify-self-end"
+        data-reveal="zoom"
+        data-reveal-delay="200"
+      >
+        <div
+          class="rounded-[1.75rem] border border-white/15 bg-[#071f19]/55 p-3 shadow-2xl shadow-black/25 backdrop-blur-md"
+        >
+          <img
+            class="aspect-square w-full rounded-[1.35rem] object-cover"
+            src="/images/ouooo-hero.jpg"
+            width="1024"
+            height="1024"
+            alt="Catholic rosary and devotional jewelry collection"
+            decoding="async"
+          />
+        </div>
       </div>
     </div>
   </section>
@@ -172,3 +217,79 @@ const homeSchema = {
     </div>
   </section>
 </Layout>
+
+<style>
+  .hero-poster-media img {
+    object-position: center 58%;
+  }
+
+  .hero-poster-image {
+    animation: ouooo-hero-poster-in 1400ms cubic-bezier(0.215, 0.61, 0.355, 1) both;
+  }
+
+  .hero-poster-overlay {
+    background:
+      linear-gradient(180deg, rgb(7 31 25 / 18%) 0%, rgb(7 31 25 / 72%) 100%),
+      linear-gradient(
+        90deg,
+        rgb(5 24 19 / 98%) 0%,
+        rgb(7 31 25 / 92%) 38%,
+        rgb(9 42 33 / 56%) 70%,
+        rgb(9 42 33 / 30%) 100%
+      );
+  }
+
+  .hero-poster-ring {
+    position: absolute;
+    z-index: 0;
+    top: -17rem;
+    right: -9rem;
+    width: 38rem;
+    height: 38rem;
+    border: 1px solid rgb(212 179 127 / 20%);
+    border-radius: 999px;
+    box-shadow:
+      0 0 0 5rem rgb(212 179 127 / 3%),
+      0 0 0 10rem rgb(212 179 127 / 1.8%);
+    pointer-events: none;
+  }
+
+  .hero-poster-title {
+    text-wrap: balance;
+  }
+
+  @keyframes ouooo-hero-poster-in {
+    from {
+      transform: scale(1.045);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+
+  @media (max-width: 1023px) {
+    .hero-poster-media img {
+      object-position: center 58%;
+    }
+
+    .hero-poster-overlay {
+      background:
+        linear-gradient(180deg, rgb(7 31 25 / 82%) 0%, rgb(7 31 25 / 90%) 100%),
+        linear-gradient(90deg, rgb(5 24 19 / 65%), rgb(9 42 33 / 35%));
+    }
+
+    .hero-poster-ring {
+      top: -15rem;
+      right: -13rem;
+      width: 30rem;
+      height: 30rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-poster-image {
+      animation: none;
+      transform: none;
+    }
+  }
+</style>
