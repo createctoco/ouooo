@@ -2,13 +2,16 @@
   "schemaVersion": 3,
   "locale": "it",
   "sourceLocale": "en",
-  "sourceCatalogHash": "c4f2aa805138e39ffbbc0f924c35d6f27cd2489a619cf48c2b339786b6bff50d",
-  "generatedAt": "2026-12-30T20:30:54.694Z",
+  "sourceCatalogHash": "9a38a2c665acdb2ab4ac340ed5a41ef43f3537ba9ebef165b471a926d0677edd",
+  "generatedAt": "2026-12-31T20:46:46.452Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-25T19:30:15.976Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +36,15 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1143,
+    "ready": 1145,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1143,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 2,
+    "generatedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 7,
     "dropped": 0,
@@ -268371,6 +268377,472 @@
             "contentHash": "cb0949e34b03ead016163ab7b5aa444669af9be76402f1cc8c0c864b10b05289",
             "attempts": 1,
             "updatedAt": "2026-12-25T19:32:41.735Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601597906683",
+      "sourceId": "1601597906683",
+      "sourceFingerprint": "ade036a017363ebae0fcf160fda66eef783a84c707f04bbae3c3bf8a2f1b8393",
+      "locale": "it",
+      "slug": "catholic-8mm-frosted-beads-cross-rosary-necklace-pardon-forgiveness-baptism-communion-gift-religious-buddhism-alloy-diamond",
+      "title": "Collana rosario in vetro satinato con ciondolo a croce",
+      "eyebrow": "Collana rosario in vetro e lega di zinco con ciondolo a croce",
+      "summary": "Questa collana rosario unisce perle in vetro satinato da 8 mm a un ciondolo a croce in lega di zinco. Il design unisex si presta come regalo o per un anniversario. Il modello HY0216 è disponibile per l'acquisto all'ingrosso tramite OUOOO.",
+      "description": "La collana rosario è composta da perle in vetro satinato da 8 mm, che conferiscono al filo un aspetto morbido e opaco. Il ciondolo a croce e gli altri elementi metallici sono in lega di zinco, con incastonatura a castone indicata per la costruzione dell'intarsio. In quanto pezzo unisex, la collana utilizza una catena di perle e uno stile religioso che mantiene l'attenzione sulla croce. Per gli acquirenti all'ingrosso, la combinazione di vetro e lega di zinco offre un profilo di materiali chiaro da valutare rispetto al proprio assortimento. Il prodotto è indicato per uso regalo e anniversario e OUOOO può rispondere alle domande di approvvigionamento sul modello HY0216.",
+      "catholicContext": "Il Rosario è una preghiera cattolica incentrata sulla contemplazione degli eventi della vita di Gesù Cristo e della Vergine Maria.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Rosari cattolici",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+      "imageAlt": "Collana rosario in vetro satinato con ciondolo a croce",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+          "alt": "Collana rosario in vetro satinato con ciondolo a croce"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha3f392d8cdb446eaab5cf4bc637a832fk.webp",
+          "alt": "Collana rosario in vetro satinato con ciondolo a croce"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcde433aaee114020bba6a0e07cf9ca02s.webp",
+          "alt": "Collana rosario in vetro satinato con ciondolo a croce"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H401fa34b57db4746a3df37d7ad5510899.webp",
+          "alt": "Collana rosario in vetro satinato con ciondolo a croce"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H096de7d67020455c85684b1ef6f92e3b1.webp",
+          "alt": "Collana rosario in vetro satinato con ciondolo a croce"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "Perle in vetro satinato da 8 mm che formano il filo principale",
+        "Lega di zinco utilizzata per i componenti metallici, incluso il ciondolo a croce",
+        "Collana unisex in stile religioso con catena di perle",
+        "Ciondolo a croce con costruzione dell'intarsio a castone",
+        "Numero di modello HY0216"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale principale del gioiello",
+          "value": "Vetro"
+        },
+        {
+          "name": "Tipo di materiale",
+          "value": "Lega di zinco"
+        },
+        {
+          "name": "Dimensione perle",
+          "value": "8 mm"
+        },
+        {
+          "name": "Tipo di catena",
+          "value": "Perle"
+        },
+        {
+          "name": "Forma del ciondolo",
+          "value": "Croce"
+        },
+        {
+          "name": "Stile",
+          "value": "Religioso"
+        },
+        {
+          "name": "Genere",
+          "value": "Unisex"
+        },
+        {
+          "name": "Tecnica di incastonatura",
+          "value": "Incastonatura a castone"
+        },
+        {
+          "name": "Pietra principale",
+          "value": "Nessuna"
+        },
+        {
+          "name": "Occasione",
+          "value": "Regalo"
+        },
+        {
+          "name": "Applicazione",
+          "value": "Anniversario"
+        },
+        {
+          "name": "Numero di modello",
+          "value": "HY0216"
+        },
+        {
+          "name": "Luogo di origine",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Regalo",
+        "Anniversario",
+        "Assortimento di gioielleria religiosa"
+      ],
+      "faq": [
+        {
+          "question": "Quali materiali sono utilizzati nella collana rosario?",
+          "answer": "La collana utilizza perle in vetro satinato e lega di zinco per i componenti metallici, incluso il ciondolo a croce."
+        },
+        {
+          "question": "Qual è la dimensione delle perle?",
+          "answer": "Le perle sono in vetro satinato da 8 mm."
+        },
+        {
+          "question": "Il ciondolo è un crocifisso o una croce semplice?",
+          "answer": "Il ciondolo è identificato come croce. I dati del prodotto non menzionano un corpus, quindi non deve essere descritto come crocifisso."
+        }
+      ],
+      "pricing": {
+        "price": "0.85",
+        "regularPrice": "0.85",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.76",
+          "max": "0.85"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Collana rosario in vetro satinato con ciondolo a croce",
+          "description": "Questa collana rosario unisce perle in vetro satinato da 8 mm a un ciondolo a croce in lega di zinco. Il design unisex si presta come regalo o per un anniversario. Il modello HY0216 è disponibile per l'acquisto all'ingrosso tramite OUOOO.",
+          "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hf11db9be18494596adae54b2394899e0V.png",
+            "https://sc04.alicdn.com/kf/Ha3f392d8cdb446eaab5cf4bc637a832fk.png",
+            "https://sc04.alicdn.com/kf/Hcde433aaee114020bba6a0e07cf9ca02s.png",
+            "https://sc04.alicdn.com/kf/H401fa34b57db4746a3df37d7ad5510899.png",
+            "https://sc04.alicdn.com/kf/H096de7d67020455c85684b1ef6f92e3b1.png"
+          ],
+          "category": "Rosari cattolici",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale principale del gioiello",
+              "value": "Vetro"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo di materiale",
+              "value": "Lega di zinco"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Dimensione perle",
+              "value": "8 mm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo di catena",
+              "value": "Perle"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Forma del ciondolo",
+              "value": "Croce"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Stile",
+              "value": "Religioso"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Genere",
+              "value": "Unisex"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tecnica di incastonatura",
+              "value": "Incastonatura a castone"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pietra principale",
+              "value": "Nessuna"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Occasione",
+              "value": "Regalo"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Applicazione",
+              "value": "Anniversario"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Numero di modello",
+              "value": "HY0216"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Luogo di origine",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.85",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.76",
+              "maxPrice": "0.85",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quali materiali sono utilizzati nella collana rosario?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La collana utilizza perle in vetro satinato e lega di zinco per i componenti metallici, incluso il ciondolo a croce."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qual è la dimensione delle perle?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le perle sono in vetro satinato da 8 mm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Il ciondolo è un crocifisso o una croce semplice?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il ciondolo è identificato come croce. I dati del prodotto non menzionano un corpus, quindi non deve essere descritto come crocifisso."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:19.485Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "bac7787be2b6590951e1b516dfe3e09676e2cfbfafdd1b4660a9a004204d3bb2",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:46:44.485Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602076016216",
+      "sourceId": "1602076016216",
+      "sourceFingerprint": "7c64999a48fe0075c37a618f5ab9047f333735a159a639dcb769800d21a98c95",
+      "locale": "it",
+      "slug": "wholesale-stainless-steel-cross-pendant-beaded-bracelet-hip-hop-spliced-beads-bracelet-men-women-fashion-jewelry-accessories",
+      "title": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso",
+      "eyebrow": "Bracciali rosario",
+      "summary": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso, perline intrecciate, accessori di moda per uomo e donna",
+      "description": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso, perline intrecciate, accessori di moda per uomo e donna",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracciali rosario",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+      "imageAlt": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+          "alt": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H567cd011a6a24b699213dda0eca5cd1bl.webp",
+          "alt": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H44de43b522434c498f60e7517cd531bdr.webp",
+          "alt": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd77a324710b34267aecb8191e76b1494Y.webp",
+          "alt": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H933bd968ed234374893c05d9124fce8cQ.webp",
+          "alt": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He6bdb855274c4a6d8e7f8d15685060bda.webp",
+          "alt": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "Materiale principale di gioielleria: Acciaio inossidabile",
+        "Tipo di bracciale o braccialetto rigido: Bracciali con perline",
+        "Pietra principale: Resina",
+        "Stile: Religioso",
+        "Luogo di origine: CN;ZHE",
+        "Nome del marchio: OUOOO"
+      ],
+      "specifications": [
+        {
+          "name": "Materiale principale di gioielleria",
+          "value": "Acciaio inossidabile"
+        },
+        {
+          "name": "Tipo di bracciale o braccialetto rigido",
+          "value": "Bracciali con perline"
+        },
+        {
+          "name": "Pietra principale",
+          "value": "Resina"
+        },
+        {
+          "name": "Stile",
+          "value": "Religioso"
+        },
+        {
+          "name": "Luogo di origine",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "Nome del marchio",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "3.51",
+        "regularPrice": "3.51",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.54",
+          "max": "3.51"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso",
+          "description": "Bracciale con perline e ciondolo a croce in acciaio inossidabile stile hip hop all'ingrosso, perline intrecciate, accessori di moda per uomo e donna",
+          "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+          "image": [
+            "https://sc04.alicdn.com/kf/H0f2f527f3c3b47138b680cafa5853e6ch.png",
+            "https://sc04.alicdn.com/kf/H567cd011a6a24b699213dda0eca5cd1bl.jpg",
+            "https://sc04.alicdn.com/kf/H44de43b522434c498f60e7517cd531bdr.jpg",
+            "https://sc04.alicdn.com/kf/Hd77a324710b34267aecb8191e76b1494Y.jpg",
+            "https://sc04.alicdn.com/kf/H933bd968ed234374893c05d9124fce8cQ.jpg",
+            "https://sc04.alicdn.com/kf/He6bdb855274c4a6d8e7f8d15685060bda.jpg"
+          ],
+          "category": "Bracciali rosario",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Materiale principale di gioielleria",
+              "value": "Acciaio inossidabile"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo di bracciale o braccialetto rigido",
+              "value": "Bracciali con perline"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pietra principale",
+              "value": "Resina"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Stile",
+              "value": "Religioso"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Luogo di origine",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Nome del marchio",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.51",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.54",
+              "maxPrice": "3.51",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:40.931Z",
+            "model": "deepseek-v4-flash"
+          },
+          "it": {
+            "status": "ready",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "72ffb254ae2f79fb06cfe1a7b5cbf4f396604fb9aae85927a1b7e3d24f35a79f",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:46:46.450Z",
             "model": "deepseek-v4-flash"
           }
         }

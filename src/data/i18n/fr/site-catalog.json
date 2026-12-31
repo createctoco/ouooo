@@ -2,13 +2,16 @@
   "schemaVersion": 3,
   "locale": "fr",
   "sourceLocale": "en",
-  "sourceCatalogHash": "c4f2aa805138e39ffbbc0f924c35d6f27cd2489a619cf48c2b339786b6bff50d",
-  "generatedAt": "2026-12-30T20:30:48.364Z",
+  "sourceCatalogHash": "9a38a2c665acdb2ab4ac340ed5a41ef43f3537ba9ebef165b471a926d0677edd",
+  "generatedAt": "2026-12-31T20:46:22.107Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-25T19:30:15.976Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +36,15 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1143,
+    "ready": 1145,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1143,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 2,
+    "generatedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 7,
     "dropped": 0,
@@ -268412,6 +268418,472 @@
             "contentHash": "2991cc7cf891c2119b392d5a2d9ad2360d7886029110e03557abe0894d78186b",
             "attempts": 1,
             "updatedAt": "2026-12-25T19:32:54.144Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601597906683",
+      "sourceId": "1601597906683",
+      "sourceFingerprint": "ade036a017363ebae0fcf160fda66eef783a84c707f04bbae3c3bf8a2f1b8393",
+      "locale": "fr",
+      "slug": "catholic-8mm-frosted-beads-cross-rosary-necklace-pardon-forgiveness-baptism-communion-gift-religious-buddhism-alloy-diamond",
+      "title": "Collier chapelet en verre dépoli avec pendentif croix",
+      "eyebrow": "Collier chapelet en verre et alliage de zinc avec pendentif croix",
+      "summary": "Ce collier chapelet associe des perles en verre dépoli de 8 mm à un pendentif croix en alliage de zinc. Le design unisexe convient pour offrir un cadeau ou pour un anniversaire. Le modèle HY0216 est disponible pour l'approvisionnement en gros via OUOOO.",
+      "description": "Le collier chapelet est composé de perles en verre dépoli de 8 mm, ce qui donne au fil un aspect doux et mat. Le pendentif croix et les autres éléments métalliques sont en alliage de zinc, avec un sertissage en serti clos indiqué pour la construction de l'incrustation. En tant que pièce unisexe, le collier utilise une chaîne de perles et un style religieux qui met l'accent sur la croix. Pour les acheteurs en gros, l'association de verre et d'alliage de zinc offre un profil de matériaux clair à examiner au regard de votre assortiment. Le produit est indiqué pour un cadeau et un anniversaire, et OUOOO peut répondre aux questions d'approvisionnement concernant le modèle HY0216.",
+      "catholicContext": "Le chapelet est une prière catholique centrée sur la contemplation des événements de la vie de Jésus-Christ et de la Vierge Marie.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Chapelets catholiques",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+      "imageAlt": "Collier chapelet en verre dépoli avec pendentif croix",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+          "alt": "Collier chapelet en verre dépoli avec pendentif croix"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha3f392d8cdb446eaab5cf4bc637a832fk.webp",
+          "alt": "Collier chapelet en verre dépoli avec pendentif croix"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcde433aaee114020bba6a0e07cf9ca02s.webp",
+          "alt": "Collier chapelet en verre dépoli avec pendentif croix"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H401fa34b57db4746a3df37d7ad5510899.webp",
+          "alt": "Collier chapelet en verre dépoli avec pendentif croix"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H096de7d67020455c85684b1ef6f92e3b1.webp",
+          "alt": "Collier chapelet en verre dépoli avec pendentif croix"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "Des perles en verre dépoli de 8 mm forment le fil principal",
+        "L'alliage de zinc est utilisé pour les composants métalliques, y compris le pendentif croix",
+        "Collier unisexe de style religieux avec une chaîne de perles",
+        "Pendentif croix avec construction d'incrustation en serti clos",
+        "Numéro de modèle HY0216"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau principal du bijou",
+          "value": "Verre"
+        },
+        {
+          "name": "Type de matériau",
+          "value": "Alliage de zinc"
+        },
+        {
+          "name": "Taille des perles",
+          "value": "8 mm"
+        },
+        {
+          "name": "Type de chaîne",
+          "value": "Perles"
+        },
+        {
+          "name": "Forme du pendentif",
+          "value": "Croix"
+        },
+        {
+          "name": "Style",
+          "value": "Religieux"
+        },
+        {
+          "name": "Genre",
+          "value": "Unisexe"
+        },
+        {
+          "name": "Technique d'incrustation",
+          "value": "Serti clos"
+        },
+        {
+          "name": "Pierre principale",
+          "value": "Aucune"
+        },
+        {
+          "name": "Occasion",
+          "value": "Cadeau"
+        },
+        {
+          "name": "Application",
+          "value": "Anniversaire"
+        },
+        {
+          "name": "Numéro de modèle",
+          "value": "HY0216"
+        },
+        {
+          "name": "Lieu d'origine",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Offrir un cadeau",
+        "Anniversaire",
+        "Assortiment de bijoux religieux"
+      ],
+      "faq": [
+        {
+          "question": "Quels matériaux sont utilisés dans le collier chapelet ?",
+          "answer": "Le collier utilise des perles en verre dépoli et de l'alliage de zinc pour les composants métalliques, y compris le pendentif croix."
+        },
+        {
+          "question": "Quelle est la taille des perles ?",
+          "answer": "Les perles sont en verre dépoli de 8 mm."
+        },
+        {
+          "question": "Le pendentif est-il un crucifix ou une croix simple ?",
+          "answer": "Le pendentif est identifié comme une croix. Les données produit ne mentionnent pas de corpus, il ne doit donc pas être décrit comme un crucifix."
+        }
+      ],
+      "pricing": {
+        "price": "0.85",
+        "regularPrice": "0.85",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.76",
+          "max": "0.85"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Collier chapelet en verre dépoli avec pendentif croix",
+          "description": "Ce collier chapelet associe des perles en verre dépoli de 8 mm à un pendentif croix en alliage de zinc. Le design unisexe convient pour offrir un cadeau ou pour un anniversaire. Le modèle HY0216 est disponible pour l'approvisionnement en gros via OUOOO.",
+          "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hf11db9be18494596adae54b2394899e0V.png",
+            "https://sc04.alicdn.com/kf/Ha3f392d8cdb446eaab5cf4bc637a832fk.png",
+            "https://sc04.alicdn.com/kf/Hcde433aaee114020bba6a0e07cf9ca02s.png",
+            "https://sc04.alicdn.com/kf/H401fa34b57db4746a3df37d7ad5510899.png",
+            "https://sc04.alicdn.com/kf/H096de7d67020455c85684b1ef6f92e3b1.png"
+          ],
+          "category": "Chapelets catholiques",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau principal du bijou",
+              "value": "Verre"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de matériau",
+              "value": "Alliage de zinc"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Taille des perles",
+              "value": "8 mm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de chaîne",
+              "value": "Perles"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Forme du pendentif",
+              "value": "Croix"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religieux"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Genre",
+              "value": "Unisexe"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Technique d'incrustation",
+              "value": "Serti clos"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pierre principale",
+              "value": "Aucune"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Occasion",
+              "value": "Cadeau"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Application",
+              "value": "Anniversaire"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Numéro de modèle",
+              "value": "HY0216"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lieu d'origine",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.85",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.76",
+              "maxPrice": "0.85",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quels matériaux sont utilisés dans le collier chapelet ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le collier utilise des perles en verre dépoli et de l'alliage de zinc pour les composants métalliques, y compris le pendentif croix."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est la taille des perles ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les perles sont en verre dépoli de 8 mm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Le pendentif est-il un crucifix ou une croix simple ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le pendentif est identifié comme une croix. Les données produit ne mentionnent pas de corpus, il ne doit donc pas être décrit comme un crucifix."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:19.485Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "1c92601d98ab777a80cc7f29efa91f75c5fc980ac0dacf5c556f687f954d2ae7",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:46:19.540Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602076016216",
+      "sourceId": "1602076016216",
+      "sourceFingerprint": "7c64999a48fe0075c37a618f5ab9047f333735a159a639dcb769800d21a98c95",
+      "locale": "fr",
+      "slug": "wholesale-stainless-steel-cross-pendant-beaded-bracelet-hip-hop-spliced-beads-bracelet-men-women-fashion-jewelry-accessories",
+      "title": "Bracelet à perles avec pendentif croix en acier inoxydable style hip hop en gros",
+      "eyebrow": "Bracelets de chapelet",
+      "summary": "Bracelet à perles avec pendentif croix en acier inoxydable, perles assemblées, style hip hop, bijoux et accessoires de mode pour hommes et femmes en gros",
+      "description": "Bracelet à perles avec pendentif croix en acier inoxydable, perles assemblées, style hip hop, bijoux et accessoires de mode pour hommes et femmes en gros",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bracelets de chapelet",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+      "imageAlt": "Bracelet à perles avec pendentif croix en acier inoxydable style hip hop en gros",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+          "alt": "Bracelet à perles avec pendentif croix en acier inoxydable style hip hop en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H567cd011a6a24b699213dda0eca5cd1bl.webp",
+          "alt": "Bracelet à perles avec pendentif croix en acier inoxydable style hip hop en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H44de43b522434c498f60e7517cd531bdr.webp",
+          "alt": "Bracelet à perles avec pendentif croix en acier inoxydable style hip hop en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd77a324710b34267aecb8191e76b1494Y.webp",
+          "alt": "Bracelet à perles avec pendentif croix en acier inoxydable style hip hop en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H933bd968ed234374893c05d9124fce8cQ.webp",
+          "alt": "Bracelet à perles avec pendentif croix en acier inoxydable style hip hop en gros"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He6bdb855274c4a6d8e7f8d15685060bda.webp",
+          "alt": "Bracelet à perles avec pendentif croix en acier inoxydable style hip hop en gros"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "Matériau principal du bijou : acier inoxydable",
+        "Type de bracelet ou de bangle : bracelets à perles",
+        "Pierre principale : résine",
+        "Style : religieux",
+        "Lieu d'origine : CN;ZHE",
+        "Nom de marque : OUOOO"
+      ],
+      "specifications": [
+        {
+          "name": "Matériau principal du bijou",
+          "value": "Acier inoxydable"
+        },
+        {
+          "name": "Type de bracelet ou de bangle",
+          "value": "Bracelets à perles"
+        },
+        {
+          "name": "Pierre principale",
+          "value": "Résine"
+        },
+        {
+          "name": "Style",
+          "value": "Religieux"
+        },
+        {
+          "name": "Lieu d'origine",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "Nom de marque",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "3.51",
+        "regularPrice": "3.51",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.54",
+          "max": "3.51"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Bracelet à perles avec pendentif croix en acier inoxydable style hip hop en gros",
+          "description": "Bracelet à perles avec pendentif croix en acier inoxydable, perles assemblées, style hip hop, bijoux et accessoires de mode pour hommes et femmes en gros",
+          "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+          "image": [
+            "https://sc04.alicdn.com/kf/H0f2f527f3c3b47138b680cafa5853e6ch.png",
+            "https://sc04.alicdn.com/kf/H567cd011a6a24b699213dda0eca5cd1bl.jpg",
+            "https://sc04.alicdn.com/kf/H44de43b522434c498f60e7517cd531bdr.jpg",
+            "https://sc04.alicdn.com/kf/Hd77a324710b34267aecb8191e76b1494Y.jpg",
+            "https://sc04.alicdn.com/kf/H933bd968ed234374893c05d9124fce8cQ.jpg",
+            "https://sc04.alicdn.com/kf/He6bdb855274c4a6d8e7f8d15685060bda.jpg"
+          ],
+          "category": "Bracelets de chapelet",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Matériau principal du bijou",
+              "value": "Acier inoxydable"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Type de bracelet ou de bangle",
+              "value": "Bracelets à perles"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pierre principale",
+              "value": "Résine"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religieux"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Lieu d'origine",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Nom de marque",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.51",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.54",
+              "maxPrice": "3.51",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:40.931Z",
+            "model": "deepseek-v4-flash"
+          },
+          "fr": {
+            "status": "ready",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "df9dcb93d5fecac60f69fc43fdb63632f47bb2d78f543a4a37b9267d702938cf",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:46:22.105Z",
             "model": "deepseek-v4-flash"
           }
         }

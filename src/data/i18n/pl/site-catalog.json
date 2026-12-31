@@ -2,13 +2,16 @@
   "schemaVersion": 3,
   "locale": "pl",
   "sourceLocale": "en",
-  "sourceCatalogHash": "c4f2aa805138e39ffbbc0f924c35d6f27cd2489a619cf48c2b339786b6bff50d",
-  "generatedAt": "2026-12-30T20:31:41.517Z",
+  "sourceCatalogHash": "9a38a2c665acdb2ab4ac340ed5a41ef43f3537ba9ebef165b471a926d0677edd",
+  "generatedAt": "2026-12-31T20:47:51.517Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-25T19:30:15.976Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +36,15 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1142,
+    "ready": 1144,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1142,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 2,
+    "generatedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 8,
     "dropped": 0,
@@ -267876,6 +267882,472 @@
             "contentHash": "804d9f19a4f38eb7ced2cf0a13581b37e68bce68b5351b0c8454012253448a52",
             "attempts": 1,
             "updatedAt": "2026-12-25T19:34:21.940Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601597906683",
+      "sourceId": "1601597906683",
+      "sourceFingerprint": "ade036a017363ebae0fcf160fda66eef783a84c707f04bbae3c3bf8a2f1b8393",
+      "locale": "pl",
+      "slug": "catholic-8mm-frosted-beads-cross-rosary-necklace-pardon-forgiveness-baptism-communion-gift-religious-buddhism-alloy-diamond",
+      "title": "Naszyjnik różańcowy z mrożonego szkła z wisiorkiem w kształcie krzyża",
+      "eyebrow": "Naszyjnik różańcowy z mrożonego szkła i stopu cynku z wisiorkiem w kształcie krzyża",
+      "summary": "Ten naszyjnik różańcowy łączy 8 mm koraliki z mrożonego szkła z wisiorkiem w kształcie krzyża ze stopu cynku. Uniwersalny design sprawdza się jako prezent lub na rocznicę. Model HY0216 jest dostępny w sprzedaży hurtowej w OUOOO.",
+      "description": "Naszyjnik różańcowy jest wykonany na bazie 8 mm koralików z mrożonego szkła, co nadaje sznurkowi miękki, matowy wygląd. Wisiorek w kształcie krzyża i pozostałe elementy metalowe są ze stopu cynku, a w technologii inkrustacji wskazano oprawę typu bezel. Jako model uniwersalny naszyjnik ma łańcuszek koralikowy i styl religijny, który skupia uwagę na krzyżu. Dla kupców hurtowych połączenie szkła i stopu cynku daje jasny profil materiałowy do oceny w kontekście własnego asortymentu. Produkt jest przeznaczony do wręczania jako prezent i na rocznicę, a OUOOO może odpowiedzieć na pytania dotyczące pozyskania modelu HY0216.",
+      "catholicContext": "Różaniec to katolicka modlitwa oparta na kontemplacji wydarzeń z życia Jezusa Chrystusa i Maryi.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Różańce katolickie",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+      "imageAlt": "Naszyjnik różańcowy z mrożonego szkła z wisiorkiem w kształcie krzyża",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+          "alt": "Naszyjnik różańcowy z mrożonego szkła z wisiorkiem w kształcie krzyża"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha3f392d8cdb446eaab5cf4bc637a832fk.webp",
+          "alt": "Naszyjnik różańcowy z mrożonego szkła z wisiorkiem w kształcie krzyża"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcde433aaee114020bba6a0e07cf9ca02s.webp",
+          "alt": "Naszyjnik różańcowy z mrożonego szkła z wisiorkiem w kształcie krzyża"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H401fa34b57db4746a3df37d7ad5510899.webp",
+          "alt": "Naszyjnik różańcowy z mrożonego szkła z wisiorkiem w kształcie krzyża"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H096de7d67020455c85684b1ef6f92e3b1.webp",
+          "alt": "Naszyjnik różańcowy z mrożonego szkła z wisiorkiem w kształcie krzyża"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "Główny sznurek tworzą 8 mm koraliki z mrożonego szkła",
+        "Elementy metalowe, w tym wisiorek w kształcie krzyża, są ze stopu cynku",
+        "Uniwersalny naszyjnik w stylu religijnym z łańcuszkiem koralikowym",
+        "Wisiorek w kształcie krzyża z inkrustacją w oprawie typu bezel",
+        "Numer modelu HY0216"
+      ],
+      "specifications": [
+        {
+          "name": "Jewelry main material",
+          "value": "Szkło"
+        },
+        {
+          "name": "Material type",
+          "value": "Stop cynku"
+        },
+        {
+          "name": "Bead size",
+          "value": "8 mm"
+        },
+        {
+          "name": "Chain type",
+          "value": "Koraliki"
+        },
+        {
+          "name": "Pendant shape",
+          "value": "Krzyż"
+        },
+        {
+          "name": "Style",
+          "value": "Religijny"
+        },
+        {
+          "name": "Gender",
+          "value": "Uniwersalny"
+        },
+        {
+          "name": "Inlay technology",
+          "value": "Oprawa typu bezel"
+        },
+        {
+          "name": "Main stone",
+          "value": "Brak"
+        },
+        {
+          "name": "Occasion",
+          "value": "Prezent"
+        },
+        {
+          "name": "Application",
+          "value": "Rocznica"
+        },
+        {
+          "name": "Model number",
+          "value": "HY0216"
+        },
+        {
+          "name": "Place of origin",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Wręczanie prezentów",
+        "Rocznica",
+        "Asortyment biżuterii religijnej"
+      ],
+      "faq": [
+        {
+          "question": "Z jakich materiałów wykonano naszyjnik różańcowy?",
+          "answer": "Naszyjnik ma koraliki z mrożonego szkła, a elementy metalowe, w tym wisiorek w kształcie krzyża, są ze stopu cynku."
+        },
+        {
+          "question": "Jaki jest rozmiar koralików?",
+          "answer": "Koraliki są z mrożonego szkła i mają 8 mm."
+        },
+        {
+          "question": "Czy wisiorek to krucyfiks, czy zwykły krzyż?",
+          "answer": "Wisiorek jest określony jako krzyż. W informacjach o produkcie nie wspomniano o korpusie, dlatego nie należy go opisywać jako krucyfiksu."
+        }
+      ],
+      "pricing": {
+        "price": "0.85",
+        "regularPrice": "0.85",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.76",
+          "max": "0.85"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Naszyjnik różańcowy z mrożonego szkła z wisiorkiem w kształcie krzyża",
+          "description": "Ten naszyjnik różańcowy łączy 8 mm koraliki z mrożonego szkła z wisiorkiem w kształcie krzyża ze stopu cynku. Uniwersalny design sprawdza się jako prezent lub na rocznicę. Model HY0216 jest dostępny w sprzedaży hurtowej w OUOOO.",
+          "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hf11db9be18494596adae54b2394899e0V.png",
+            "https://sc04.alicdn.com/kf/Ha3f392d8cdb446eaab5cf4bc637a832fk.png",
+            "https://sc04.alicdn.com/kf/Hcde433aaee114020bba6a0e07cf9ca02s.png",
+            "https://sc04.alicdn.com/kf/H401fa34b57db4746a3df37d7ad5510899.png",
+            "https://sc04.alicdn.com/kf/H096de7d67020455c85684b1ef6f92e3b1.png"
+          ],
+          "category": "Różańce katolickie",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Jewelry main material",
+              "value": "Szkło"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Material type",
+              "value": "Stop cynku"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Bead size",
+              "value": "8 mm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Chain type",
+              "value": "Koraliki"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pendant shape",
+              "value": "Krzyż"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Style",
+              "value": "Religijny"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Gender",
+              "value": "Uniwersalny"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Inlay technology",
+              "value": "Oprawa typu bezel"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Main stone",
+              "value": "Brak"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Occasion",
+              "value": "Prezent"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Application",
+              "value": "Rocznica"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Model number",
+              "value": "HY0216"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Place of origin",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.85",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.76",
+              "maxPrice": "0.85",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Z jakich materiałów wykonano naszyjnik różańcowy?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Naszyjnik ma koraliki z mrożonego szkła, a elementy metalowe, w tym wisiorek w kształcie krzyża, są ze stopu cynku."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jaki jest rozmiar koralików?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Koraliki są z mrożonego szkła i mają 8 mm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy wisiorek to krucyfiks, czy zwykły krzyż?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Wisiorek jest określony jako krzyż. W informacjach o produkcie nie wspomniano o korpusie, dlatego nie należy go opisywać jako krucyfiksu."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:19.485Z",
+            "model": "deepseek-v4-flash"
+          },
+          "pl": {
+            "status": "ready",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "2ce30332d10eb1eda0917b6bac84ab460c90da86e13e54aa47e1c9fed28f26b2",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:47:49.375Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602076016216",
+      "sourceId": "1602076016216",
+      "sourceFingerprint": "7c64999a48fe0075c37a618f5ab9047f333735a159a639dcb769800d21a98c95",
+      "locale": "pl",
+      "slug": "wholesale-stainless-steel-cross-pendant-beaded-bracelet-hip-hop-spliced-beads-bracelet-men-women-fashion-jewelry-accessories",
+      "title": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop",
+      "eyebrow": "Bransoletki różańcowe",
+      "summary": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop, z łączonych koralików, dla mężczyzn i kobiet, akcesoria modowe",
+      "description": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop, z łączonych koralików, dla mężczyzn i kobiet, akcesoria modowe",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Bransoletki różańcowe",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+      "imageAlt": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+          "alt": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H567cd011a6a24b699213dda0eca5cd1bl.webp",
+          "alt": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H44de43b522434c498f60e7517cd531bdr.webp",
+          "alt": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd77a324710b34267aecb8191e76b1494Y.webp",
+          "alt": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H933bd968ed234374893c05d9124fce8cQ.webp",
+          "alt": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He6bdb855274c4a6d8e7f8d15685060bda.webp",
+          "alt": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "Główny materiał biżuterii: stal nierdzewna",
+        "Rodzaj bransoletki: bransoletki z koralików",
+        "Główny kamień: żywica",
+        "Styl: religijny",
+        "Kraj pochodzenia: CN;ZHE",
+        "Nazwa marki: OUOOO"
+      ],
+      "specifications": [
+        {
+          "name": "Główny materiał biżuterii",
+          "value": "Stal nierdzewna"
+        },
+        {
+          "name": "Rodzaj bransoletki",
+          "value": "Bransoletki z koralików"
+        },
+        {
+          "name": "Główny kamień",
+          "value": "Żywica"
+        },
+        {
+          "name": "Styl",
+          "value": "Religijny"
+        },
+        {
+          "name": "Kraj pochodzenia",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "Nazwa marki",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "3.51",
+        "regularPrice": "3.51",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.54",
+          "max": "3.51"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop",
+          "description": "Hurtowa bransoletka z koralików z wiszącym krzyżem ze stali nierdzewnej w stylu hip hop, z łączonych koralików, dla mężczyzn i kobiet, akcesoria modowe",
+          "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+          "image": [
+            "https://sc04.alicdn.com/kf/H0f2f527f3c3b47138b680cafa5853e6ch.png",
+            "https://sc04.alicdn.com/kf/H567cd011a6a24b699213dda0eca5cd1bl.jpg",
+            "https://sc04.alicdn.com/kf/H44de43b522434c498f60e7517cd531bdr.jpg",
+            "https://sc04.alicdn.com/kf/Hd77a324710b34267aecb8191e76b1494Y.jpg",
+            "https://sc04.alicdn.com/kf/H933bd968ed234374893c05d9124fce8cQ.jpg",
+            "https://sc04.alicdn.com/kf/He6bdb855274c4a6d8e7f8d15685060bda.jpg"
+          ],
+          "category": "Bransoletki różańcowe",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Główny materiał biżuterii",
+              "value": "Stal nierdzewna"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Rodzaj bransoletki",
+              "value": "Bransoletki z koralików"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Główny kamień",
+              "value": "Żywica"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Styl",
+              "value": "Religijny"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Kraj pochodzenia",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Nazwa marki",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.51",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.54",
+              "maxPrice": "3.51",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:40.931Z",
+            "model": "deepseek-v4-flash"
+          },
+          "pl": {
+            "status": "ready",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "a87162c6121d33b64ceb482e7801cf5904bd0b42cf5cbd2609ea5f954fee0519",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:47:51.515Z",
             "model": "deepseek-v4-flash"
           }
         }

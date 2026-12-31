@@ -2,13 +2,16 @@
   "schemaVersion": 3,
   "locale": "zh-hans",
   "sourceLocale": "en",
-  "sourceCatalogHash": "c4f2aa805138e39ffbbc0f924c35d6f27cd2489a619cf48c2b339786b6bff50d",
-  "generatedAt": "2026-12-30T20:34:37.866Z",
+  "sourceCatalogHash": "9a38a2c665acdb2ab4ac340ed5a41ef43f3537ba9ebef165b471a926d0677edd",
+  "generatedAt": "2026-12-31T20:50:18.367Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-25T19:30:15.976Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +36,15 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1148,
+    "ready": 1150,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1148,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 2,
+    "generatedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 2,
     "dropped": 0,
@@ -270441,6 +270447,472 @@
             "contentHash": "d35f64068ee4e88e4afc98e6b88d63224b485526fb8c9ba2100cf2c49ab33379",
             "attempts": 1,
             "updatedAt": "2026-12-25T19:37:22.621Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601597906683",
+      "sourceId": "1601597906683",
+      "sourceFingerprint": "ade036a017363ebae0fcf160fda66eef783a84c707f04bbae3c3bf8a2f1b8393",
+      "locale": "zh-hans",
+      "slug": "catholic-8mm-frosted-beads-cross-rosary-necklace-pardon-forgiveness-baptism-communion-gift-religious-buddhism-alloy-diamond",
+      "title": "磨砂玻璃十字架吊坠玫瑰经念珠项链",
+      "eyebrow": "玻璃与锌合金玫瑰经念珠项链，配十字架吊坠",
+      "summary": "这款玫瑰经念珠项链将8mm磨砂玻璃珠与锌合金十字架吊坠相结合。中性设计适合作为礼物或周年纪念赠礼。型号HY0216可通过OUOOO进行批发采购。",
+      "description": "这款玫瑰经念珠项链以8mm磨砂玻璃珠为主体，使整串项链呈现柔和的哑光外观。十字架吊坠及其他金属部件采用锌合金，镶嵌工艺标注为包边镶嵌。作为中性款，项链采用珠链和宗教风格设计，突出十字架。对于批发买家而言，玻璃与锌合金的组合提供了清晰的材质信息，便于对照您的产品组合进行评估。本产品标注适用于礼品和周年纪念用途，OUOOO可解答有关型号HY0216的采购问题。",
+      "catholicContext": "玫瑰经是天主教的一种祈祷，以默想耶稣基督和圣母玛利亚生平中的事件为中心。",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "天主教玫瑰经念珠",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+      "imageAlt": "磨砂玻璃十字架吊坠玫瑰经念珠项链",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+          "alt": "磨砂玻璃十字架吊坠玫瑰经念珠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha3f392d8cdb446eaab5cf4bc637a832fk.webp",
+          "alt": "磨砂玻璃十字架吊坠玫瑰经念珠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcde433aaee114020bba6a0e07cf9ca02s.webp",
+          "alt": "磨砂玻璃十字架吊坠玫瑰经念珠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H401fa34b57db4746a3df37d7ad5510899.webp",
+          "alt": "磨砂玻璃十字架吊坠玫瑰经念珠项链"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H096de7d67020455c85684b1ef6f92e3b1.webp",
+          "alt": "磨砂玻璃十字架吊坠玫瑰经念珠项链"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "8mm磨砂玻璃珠构成主体珠串",
+        "金属部件（包括十字架吊坠）采用锌合金",
+        "中性宗教风格项链，配珠链",
+        "十字架吊坠采用包边镶嵌工艺",
+        "型号HY0216"
+      ],
+      "specifications": [
+        {
+          "name": "首饰主要材质",
+          "value": "玻璃"
+        },
+        {
+          "name": "材质类型",
+          "value": "锌合金"
+        },
+        {
+          "name": "珠子尺寸",
+          "value": "8mm"
+        },
+        {
+          "name": "链型",
+          "value": "珠链"
+        },
+        {
+          "name": "吊坠形状",
+          "value": "十字架"
+        },
+        {
+          "name": "风格",
+          "value": "宗教"
+        },
+        {
+          "name": "性别",
+          "value": "中性"
+        },
+        {
+          "name": "镶嵌工艺",
+          "value": "包边镶嵌"
+        },
+        {
+          "name": "主石",
+          "value": "无"
+        },
+        {
+          "name": "场合",
+          "value": "礼品"
+        },
+        {
+          "name": "用途",
+          "value": "周年纪念"
+        },
+        {
+          "name": "型号",
+          "value": "HY0216"
+        },
+        {
+          "name": "产地",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "礼品赠送",
+        "周年纪念",
+        "宗教首饰产品组合"
+      ],
+      "faq": [
+        {
+          "question": "这款玫瑰经念珠项链使用什么材质？",
+          "answer": "项链使用磨砂玻璃珠，金属部件（包括十字架吊坠）采用锌合金。"
+        },
+        {
+          "question": "珠子尺寸是多少？",
+          "answer": "珠子为8mm磨砂玻璃。"
+        },
+        {
+          "question": "吊坠是苦像还是普通十字架？",
+          "answer": "吊坠标注为十字架。产品信息未提及耶稣受难像，因此不应描述为苦像。"
+        }
+      ],
+      "pricing": {
+        "price": "0.85",
+        "regularPrice": "0.85",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.76",
+          "max": "0.85"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "磨砂玻璃十字架吊坠玫瑰经念珠项链",
+          "description": "这款玫瑰经念珠项链将8mm磨砂玻璃珠与锌合金十字架吊坠相结合。中性设计适合作为礼物或周年纪念赠礼。型号HY0216可通过OUOOO进行批发采购。",
+          "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hf11db9be18494596adae54b2394899e0V.png",
+            "https://sc04.alicdn.com/kf/Ha3f392d8cdb446eaab5cf4bc637a832fk.png",
+            "https://sc04.alicdn.com/kf/Hcde433aaee114020bba6a0e07cf9ca02s.png",
+            "https://sc04.alicdn.com/kf/H401fa34b57db4746a3df37d7ad5510899.png",
+            "https://sc04.alicdn.com/kf/H096de7d67020455c85684b1ef6f92e3b1.png"
+          ],
+          "category": "天主教玫瑰经念珠",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "首饰主要材质",
+              "value": "玻璃"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "材质类型",
+              "value": "锌合金"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "珠子尺寸",
+              "value": "8mm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "链型",
+              "value": "珠链"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "吊坠形状",
+              "value": "十字架"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "风格",
+              "value": "宗教"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "性别",
+              "value": "中性"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "镶嵌工艺",
+              "value": "包边镶嵌"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "主石",
+              "value": "无"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "场合",
+              "value": "礼品"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "用途",
+              "value": "周年纪念"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "型号",
+              "value": "HY0216"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "产地",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.85",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.76",
+              "maxPrice": "0.85",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "这款玫瑰经念珠项链使用什么材质？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "项链使用磨砂玻璃珠，金属部件（包括十字架吊坠）采用锌合金。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "珠子尺寸是多少？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "珠子为8mm磨砂玻璃。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "吊坠是苦像还是普通十字架？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "吊坠标注为十字架。产品信息未提及耶稣受难像，因此不应描述为苦像。"
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:19.485Z",
+            "model": "deepseek-v4-flash"
+          },
+          "zh-hans": {
+            "status": "ready",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "244afaf3fbba15de6e0220bae239af5b9a52b86f5f2cd6603d27e3d176d0eb6c",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:50:17.249Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602076016216",
+      "sourceId": "1602076016216",
+      "sourceFingerprint": "7c64999a48fe0075c37a618f5ab9047f333735a159a639dcb769800d21a98c95",
+      "locale": "zh-hans",
+      "slug": "wholesale-stainless-steel-cross-pendant-beaded-bracelet-hip-hop-spliced-beads-bracelet-men-women-fashion-jewelry-accessories",
+      "title": "批发不锈钢十字架吊坠串珠手链嘻哈风",
+      "eyebrow": "玫瑰经手链",
+      "summary": "批发不锈钢十字架吊坠串珠手链，嘻哈风拼接珠手链，男女时尚首饰配件",
+      "description": "批发不锈钢十字架吊坠串珠手链，嘻哈风拼接珠手链，男女时尚首饰配件",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "玫瑰经手链",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+      "imageAlt": "批发不锈钢十字架吊坠串珠手链嘻哈风",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+          "alt": "批发不锈钢十字架吊坠串珠手链嘻哈风"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H567cd011a6a24b699213dda0eca5cd1bl.webp",
+          "alt": "批发不锈钢十字架吊坠串珠手链嘻哈风"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H44de43b522434c498f60e7517cd531bdr.webp",
+          "alt": "批发不锈钢十字架吊坠串珠手链嘻哈风"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd77a324710b34267aecb8191e76b1494Y.webp",
+          "alt": "批发不锈钢十字架吊坠串珠手链嘻哈风"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H933bd968ed234374893c05d9124fce8cQ.webp",
+          "alt": "批发不锈钢十字架吊坠串珠手链嘻哈风"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He6bdb855274c4a6d8e7f8d15685060bda.webp",
+          "alt": "批发不锈钢十字架吊坠串珠手链嘻哈风"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "首饰主要材质：不锈钢",
+        "手链或手镯类型：串珠手链",
+        "主石：树脂",
+        "风格：宗教",
+        "产地：CN;ZHE",
+        "品牌名称：OUOOO"
+      ],
+      "specifications": [
+        {
+          "name": "首饰主要材质",
+          "value": "不锈钢"
+        },
+        {
+          "name": "手链或手镯类型",
+          "value": "串珠手链"
+        },
+        {
+          "name": "主石",
+          "value": "树脂"
+        },
+        {
+          "name": "风格",
+          "value": "宗教"
+        },
+        {
+          "name": "产地",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "品牌名称",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "3.51",
+        "regularPrice": "3.51",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.54",
+          "max": "3.51"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "批发不锈钢十字架吊坠串珠手链嘻哈风",
+          "description": "批发不锈钢十字架吊坠串珠手链，嘻哈风拼接珠手链，男女时尚首饰配件",
+          "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+          "image": [
+            "https://sc04.alicdn.com/kf/H0f2f527f3c3b47138b680cafa5853e6ch.png",
+            "https://sc04.alicdn.com/kf/H567cd011a6a24b699213dda0eca5cd1bl.jpg",
+            "https://sc04.alicdn.com/kf/H44de43b522434c498f60e7517cd531bdr.jpg",
+            "https://sc04.alicdn.com/kf/Hd77a324710b34267aecb8191e76b1494Y.jpg",
+            "https://sc04.alicdn.com/kf/H933bd968ed234374893c05d9124fce8cQ.jpg",
+            "https://sc04.alicdn.com/kf/He6bdb855274c4a6d8e7f8d15685060bda.jpg"
+          ],
+          "category": "玫瑰经手链",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "首饰主要材质",
+              "value": "不锈钢"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "手链或手镯类型",
+              "value": "串珠手链"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "主石",
+              "value": "树脂"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "风格",
+              "value": "宗教"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "产地",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "品牌名称",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.51",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.54",
+              "maxPrice": "3.51",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:40.931Z",
+            "model": "deepseek-v4-flash"
+          },
+          "zh-hans": {
+            "status": "ready",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "d585f9b49a4d511af5ac0838960d8bcd160095725ea7faac0884afa81cda6a2e",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:50:18.365Z",
             "model": "deepseek-v4-flash"
           }
         }

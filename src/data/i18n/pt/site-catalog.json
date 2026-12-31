@@ -2,13 +2,16 @@
   "schemaVersion": 3,
   "locale": "pt",
   "sourceLocale": "en",
-  "sourceCatalogHash": "c4f2aa805138e39ffbbc0f924c35d6f27cd2489a619cf48c2b339786b6bff50d",
-  "generatedAt": "2026-12-30T20:30:27.135Z",
+  "sourceCatalogHash": "9a38a2c665acdb2ab4ac340ed5a41ef43f3537ba9ebef165b471a926d0677edd",
+  "generatedAt": "2026-12-31T20:46:39.078Z",
   "sync": {
     "mode": "incremental",
     "cursor": "2026-12-25T19:30:15.976Z",
     "modifiedAfter": null,
-    "changedProductIds": [],
+    "changedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "deletedProductIds": [
       "1601598046993",
       "1601930194431",
@@ -33,12 +36,15 @@
   },
   "categoryGlossarySourceHash": "bccaa5391e75fec801a236536146b4d104bb6643b792061f305413f6dcb98b22",
   "translationSummary": {
-    "ready": 1146,
+    "ready": 1148,
     "skipped": 0,
     "skippedProductIds": [],
     "reused": 1146,
-    "generated": 0,
-    "generatedProductIds": [],
+    "generated": 2,
+    "generatedProductIds": [
+      "1601597906683",
+      "1602076016216"
+    ],
     "gaveUp": 0,
     "gaveUpSkipped": 4,
     "dropped": 0,
@@ -269645,6 +269651,472 @@
             "contentHash": "cd80f5ff2f9f07c8be45d980b51e452f72e05b22f65223f98375e968ed68eb82",
             "attempts": 1,
             "updatedAt": "2026-12-25T19:33:02.078Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1601597906683",
+      "sourceId": "1601597906683",
+      "sourceFingerprint": "ade036a017363ebae0fcf160fda66eef783a84c707f04bbae3c3bf8a2f1b8393",
+      "locale": "pt",
+      "slug": "catholic-8mm-frosted-beads-cross-rosary-necklace-pardon-forgiveness-baptism-communion-gift-religious-buddhism-alloy-diamond",
+      "title": "Colar de Terço de Vidro Fosco com Pingente de Cruz",
+      "eyebrow": "Colar de terço de vidro e liga de zinco com pingente de cruz",
+      "summary": "Este colar de terço combina contas de vidro fosco de 8 mm com um pingente de cruz em liga de zinco. O design unissex é adequado para presentear ou celebrar aniversários de relacionamento. O modelo HY0216 está disponível para compra no atacado pela OUOOO.",
+      "description": "O colar de terço é composto por contas de vidro fosco de 8 mm, conferindo ao fio uma aparência suave e fosca. O pingente de cruz e os demais elementos metálicos são de liga de zinco, com engaste em cravação de bisel indicado para a construção da incrustação. Como peça unissex, o colar utiliza corrente de contas e um estilo religioso que mantém o foco na cruz. Para compradores no atacado, a combinação de vidro e liga de zinco oferece um perfil de materiais claro para avaliar em relação ao seu sortimento. O produto está listado para uso em presentes e aniversários de relacionamento, e a OUOOO pode responder a perguntas sobre fornecimento do modelo HY0216.",
+      "catholicContext": "O Terço é uma oração católica centrada na contemplação dos acontecimentos na vida de Jesus Cristo e da Virgem Maria.",
+      "catholicRelevance": "explicit",
+      "categories": [
+        {
+          "id": "15",
+          "name": "Terços Católicos",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+      "imageAlt": "Colar de Terço de Vidro Fosco com Pingente de Cruz",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+          "alt": "Colar de Terço de Vidro Fosco com Pingente de Cruz"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha3f392d8cdb446eaab5cf4bc637a832fk.webp",
+          "alt": "Colar de Terço de Vidro Fosco com Pingente de Cruz"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcde433aaee114020bba6a0e07cf9ca02s.webp",
+          "alt": "Colar de Terço de Vidro Fosco com Pingente de Cruz"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H401fa34b57db4746a3df37d7ad5510899.webp",
+          "alt": "Colar de Terço de Vidro Fosco com Pingente de Cruz"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H096de7d67020455c85684b1ef6f92e3b1.webp",
+          "alt": "Colar de Terço de Vidro Fosco com Pingente de Cruz"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#8a7b55",
+      "features": [
+        "Contas de vidro fosco de 8 mm formam o fio principal",
+        "Liga de zinco é usada nos componentes metálicos, incluindo o pingente de cruz",
+        "Colar unissex de estilo religioso com corrente de contas",
+        "Pingente de cruz com construção de incrustação em engaste de bisel",
+        "Número do modelo HY0216"
+      ],
+      "specifications": [
+        {
+          "name": "Material principal da joia",
+          "value": "Vidro"
+        },
+        {
+          "name": "Tipo de material",
+          "value": "Liga de zinco"
+        },
+        {
+          "name": "Tamanho das contas",
+          "value": "8 mm"
+        },
+        {
+          "name": "Tipo de corrente",
+          "value": "Contas"
+        },
+        {
+          "name": "Formato do pingente",
+          "value": "Cruz"
+        },
+        {
+          "name": "Estilo",
+          "value": "Religioso"
+        },
+        {
+          "name": "Gênero",
+          "value": "Unissex"
+        },
+        {
+          "name": "Tecnologia de incrustação",
+          "value": "Engaste de bisel"
+        },
+        {
+          "name": "Pedra principal",
+          "value": "Nenhuma"
+        },
+        {
+          "name": "Ocasião",
+          "value": "Presente"
+        },
+        {
+          "name": "Aplicação",
+          "value": "Aniversário de relacionamento"
+        },
+        {
+          "name": "Número do modelo",
+          "value": "HY0216"
+        },
+        {
+          "name": "Local de origem",
+          "value": "CN;ZHE"
+        }
+      ],
+      "applications": [
+        "Presentes",
+        "Aniversário de relacionamento",
+        "Sortimento de joias religiosas"
+      ],
+      "faq": [
+        {
+          "question": "Quais materiais são usados no colar de terço?",
+          "answer": "O colar usa contas de vidro fosco e liga de zinco nos componentes metálicos, incluindo o pingente de cruz."
+        },
+        {
+          "question": "Qual é o tamanho das contas?",
+          "answer": "As contas são de vidro fosco de 8 mm."
+        },
+        {
+          "question": "O pingente é um crucifixo ou uma cruz simples?",
+          "answer": "O pingente é identificado como uma cruz. Os fatos do produto não mencionam um corpus, portanto não deve ser descrito como um crucifixo."
+        }
+      ],
+      "pricing": {
+        "price": "0.85",
+        "regularPrice": "0.85",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "0.76",
+          "max": "0.85"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Colar de Terço de Vidro Fosco com Pingente de Cruz",
+          "description": "Este colar de terço combina contas de vidro fosco de 8 mm com um pingente de cruz em liga de zinco. O design unissex é adequado para presentear ou celebrar aniversários de relacionamento. O modelo HY0216 está disponível para compra no atacado pela OUOOO.",
+          "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+          "image": [
+            "https://sc04.alicdn.com/kf/Hf11db9be18494596adae54b2394899e0V.png",
+            "https://sc04.alicdn.com/kf/Ha3f392d8cdb446eaab5cf4bc637a832fk.png",
+            "https://sc04.alicdn.com/kf/Hcde433aaee114020bba6a0e07cf9ca02s.png",
+            "https://sc04.alicdn.com/kf/H401fa34b57db4746a3df37d7ad5510899.png",
+            "https://sc04.alicdn.com/kf/H096de7d67020455c85684b1ef6f92e3b1.png"
+          ],
+          "category": "Terços Católicos",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material principal da joia",
+              "value": "Vidro"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de material",
+              "value": "Liga de zinco"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tamanho das contas",
+              "value": "8 mm"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de corrente",
+              "value": "Contas"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Formato do pingente",
+              "value": "Cruz"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Estilo",
+              "value": "Religioso"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Gênero",
+              "value": "Unissex"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tecnologia de incrustação",
+              "value": "Engaste de bisel"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pedra principal",
+              "value": "Nenhuma"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Ocasião",
+              "value": "Presente"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Aplicação",
+              "value": "Aniversário de relacionamento"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Número do modelo",
+              "value": "HY0216"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Local de origem",
+              "value": "CN;ZHE"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0.85",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "0.76",
+              "maxPrice": "0.85",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        "faq": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quais materiais são usados no colar de terço?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O colar usa contas de vidro fosco e liga de zinco nos componentes metálicos, incluindo o pingente de cruz."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qual é o tamanho das contas?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "As contas são de vidro fosco de 8 mm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O pingente é um crucifixo ou uma cruz simples?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O pingente é identificado como uma cruz. Os fatos do produto não mencionam um corpus, portanto não deve ser descrito como um crucifixo."
+              }
+            }
+          ]
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:19.485Z",
+            "model": "deepseek-v4-flash"
+          },
+          "pt": {
+            "status": "ready",
+            "sourceHash": "c43aeda3dbebbdc244c0e0130387b37ad84b3b07a734fed9ffad49116c321aa4",
+            "contentHash": "ac87bf12b99fb1d6e0cb11eee819baa96ade726c8f59cab7bcb36ad6f024ae67",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:46:37.284Z",
+            "model": "deepseek-v4-flash"
+          }
+        }
+      }
+    },
+    {
+      "productId": "1602076016216",
+      "sourceId": "1602076016216",
+      "sourceFingerprint": "7c64999a48fe0075c37a618f5ab9047f333735a159a639dcb769800d21a98c95",
+      "locale": "pt",
+      "slug": "wholesale-stainless-steel-cross-pendant-beaded-bracelet-hip-hop-spliced-beads-bracelet-men-women-fashion-jewelry-accessories",
+      "title": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop",
+      "eyebrow": "Pulseiras de Terço",
+      "summary": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop Miçangas Spliced Pulseira Homem Mulher Acessórios de Joalheria da Moda",
+      "description": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop Miçangas Spliced Pulseira Homem Mulher Acessórios de Joalheria da Moda",
+      "catholicContext": "",
+      "catholicRelevance": "devotional_context",
+      "categories": [
+        {
+          "id": "20",
+          "name": "Pulseiras de Terço",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+      "imageUrl": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+      "imageAlt": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop",
+      "gallery": [
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+          "alt": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H567cd011a6a24b699213dda0eca5cd1bl.webp",
+          "alt": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H44de43b522434c498f60e7517cd531bdr.webp",
+          "alt": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd77a324710b34267aecb8191e76b1494Y.webp",
+          "alt": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H933bd968ed234374893c05d9124fce8cQ.webp",
+          "alt": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop"
+        },
+        {
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He6bdb855274c4a6d8e7f8d15685060bda.webp",
+          "alt": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop"
+        }
+      ],
+      "variantImages": [],
+      "accent": "#6d7887",
+      "features": [
+        "Material Principal de Joalheria: Aço Inoxidável",
+        "Tipo de Pulseira ou Bracelete: Pulseiras de Miçangas",
+        "Pedra Principal: Resina",
+        "Estilo: Religioso",
+        "Local de Origem: CN;ZHE",
+        "Nome da Marca: OUOOO"
+      ],
+      "specifications": [
+        {
+          "name": "Material Principal de Joalheria",
+          "value": "Aço Inoxidável"
+        },
+        {
+          "name": "Tipo de Pulseira ou Bracelete",
+          "value": "Pulseiras de Miçangas"
+        },
+        {
+          "name": "Pedra Principal",
+          "value": "Resina"
+        },
+        {
+          "name": "Estilo",
+          "value": "Religioso"
+        },
+        {
+          "name": "Local de Origem",
+          "value": "CN;ZHE"
+        },
+        {
+          "name": "Nome da Marca",
+          "value": "OUOOO"
+        }
+      ],
+      "applications": [],
+      "faq": [],
+      "pricing": {
+        "price": "3.51",
+        "regularPrice": "3.51",
+        "currency": "USD",
+        "onSale": false,
+        "priceRange": {
+          "min": "2.54",
+          "max": "3.51"
+        }
+      },
+      "structuredData": {
+        "product": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop",
+          "description": "Pulseira de Miçangas com Pingente de Cruz em Aço Inoxidável Atacado Hip Hop Miçangas Spliced Pulseira Homem Mulher Acessórios de Joalheria da Moda",
+          "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+          "image": [
+            "https://sc04.alicdn.com/kf/H0f2f527f3c3b47138b680cafa5853e6ch.png",
+            "https://sc04.alicdn.com/kf/H567cd011a6a24b699213dda0eca5cd1bl.jpg",
+            "https://sc04.alicdn.com/kf/H44de43b522434c498f60e7517cd531bdr.jpg",
+            "https://sc04.alicdn.com/kf/Hd77a324710b34267aecb8191e76b1494Y.jpg",
+            "https://sc04.alicdn.com/kf/H933bd968ed234374893c05d9124fce8cQ.jpg",
+            "https://sc04.alicdn.com/kf/He6bdb855274c4a6d8e7f8d15685060bda.jpg"
+          ],
+          "category": "Pulseiras de Terço",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Material Principal de Joalheria",
+              "value": "Aço Inoxidável"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Tipo de Pulseira ou Bracelete",
+              "value": "Pulseiras de Miçangas"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Pedra Principal",
+              "value": "Resina"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Estilo",
+              "value": "Religioso"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Local de Origem",
+              "value": "CN;ZHE"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Nome da Marca",
+              "value": "OUOOO"
+            }
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "3.51",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "2.54",
+              "maxPrice": "3.51",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      },
+      "localization": {
+        "sourceLocale": "en",
+        "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+        "translations": {
+          "en": {
+            "status": "source",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "attempts": 0,
+            "updatedAt": "2026-12-31T20:44:40.931Z",
+            "model": "deepseek-v4-flash"
+          },
+          "pt": {
+            "status": "ready",
+            "sourceHash": "49a13e54a8f0acc083a290c434de83384612f7048b365a05637184dbb96b8647",
+            "contentHash": "dce128b300621f2a929930d59028bf59b975fa0ce60f8b5dcb95a1fe4644fae9",
+            "attempts": 1,
+            "updatedAt": "2026-12-31T20:46:39.076Z",
             "model": "deepseek-v4-flash"
           }
         }
