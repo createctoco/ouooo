@@ -102,6 +102,14 @@ const reviewedTranslations = {
     ['Bank Code', 'Kodigo ng bangko'],
   ]),
   ro: new Map([['Branding:', 'Branding:']]),
+  'zh-hans': new Map([
+    ['OBJECTS OF MEANING', '意义之物'],
+    ['MADE TO CONNECT', '为联结而生'],
+  ]),
+  'zh-hant': new Map([
+    ['OBJECTS OF MEANING', '意義之物'],
+    ['MADE TO CONNECT', '為聯結而生'],
+  ]),
 };
 const ready = new Map();
 const pending = [];
