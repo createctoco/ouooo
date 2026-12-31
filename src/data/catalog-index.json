@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "synchronized_at": "2026-12-30T20:28:56.137Z",
-  "sync_cursor": "2026-12-25T19:30:15.976Z",
+  "synchronized_at": "2026-12-31T20:45:02.366Z",
+  "sync_cursor": "2026-12-31T20:44:08.061Z",
   "sync_mode": "incremental",
   "modified_after": null,
-  "changed_products": 0,
+  "changed_products": 2,
   "deleted_products": 0,
-  "changed_source_ids": [],
+  "changed_source_ids": ["1601597906683", "1602076016216"],
   "deleted_source_ids": [],
-  "source_total": 1150,
-  "total": 1150,
+  "source_total": 1152,
+  "total": 1152,
   "queue": {
     "batchSize": 10,
-    "processedThisRun": 0,
+    "processedThisRun": 2,
     "remaining": 0
   },
   "products": [
@@ -363016,6 +363016,441 @@
           "https://sc04.alicdn.com/kf/Hcc4b1f9801e343b7a97e4681a0c99d48o.jpg",
           "https://sc04.alicdn.com/kf/H2badb4eb250047daba398a4269738113e.jpg",
           "https://sc04.alicdn.com/kf/H8d8856c8d8f84c389a0530592ffbb270U.jpg"
+        ]
+      },
+      "variations": []
+    },
+    {
+      "wp_id": 19936,
+      "source_id": "1601597906683",
+      "source_plain_id": "1601597906683",
+      "sku": "ALI-AAHRTMb-AOXiPwuEY8FgCtTi",
+      "slug": "catholic-8mm-frosted-beads-cross-rosary-necklace-pardon-forgiveness-baptism-communion-gift-religious-buddhism-alloy-diamond",
+      "title": "Catholic 8mm Frosted Beads Cross Rosary Necklace Pardon Forgiveness Baptism Communion Gift Religious Buddhism Alloy Diamond",
+      "status": "publish",
+      "product_type": "simple",
+      "url": "https://mecrt.com/product/catholic-8mm-frosted-beads-cross-rosary-necklace-pardon-forgiveness-baptism-communion-gift-religious-buddhism-alloy-diamond/",
+      "modified_at": "2026-12-31T08:08:01+00:00",
+      "source_modified_at": "2026-12-30 13:54:49",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 15,
+          "name": "Catholic Rosaries",
+          "slug": "catholic-rosaries"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Jewelry Main Material",
+          "slug": "jewelry-main-material",
+          "values": ["Glass"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Material Type",
+          "slug": "material-type",
+          "values": ["Zinc Alloy"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Diamond shape",
+          "slug": "diamond-shape",
+          "values": ["Round Brilliant Cut"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Pearl Type",
+          "slug": "pearl-type",
+          "values": ["Other"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Gender",
+          "slug": "gender",
+          "values": ["Unisex"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Main Stone",
+          "slug": "main-stone",
+          "values": ["None"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Jewelry Type",
+          "slug": "jewelry-type",
+          "values": ["Necklaces"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Necklaces Type",
+          "slug": "necklaces-type",
+          "values": ["Pendant Necklaces"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Occasion",
+          "slug": "occasion",
+          "values": ["Gift"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Certificate Type",
+          "slug": "certificate-type",
+          "values": ["None"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "chain type",
+          "slug": "chain-type",
+          "values": ["Beads"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Shape\\pattern",
+          "slug": "shapepattern",
+          "values": ["Cross"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Style",
+          "slug": "style",
+          "values": ["Religious"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Religious Type",
+          "slug": "religious-type",
+          "values": ["Buddhism"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Inlay technology",
+          "slug": "inlay-technology",
+          "values": ["Bezel Setting"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Shape",
+          "slug": "shape",
+          "values": ["Cross"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Application",
+          "slug": "application",
+          "values": ["Anniversary"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Place of Origin",
+          "slug": "place-of-origin",
+          "values": ["CN;ZHE"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Brand Name",
+          "slug": "brand-name",
+          "values": ["Mecrt"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Model Number",
+          "slug": "model-number",
+          "values": ["HY0216"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Plating",
+          "slug": "plating",
+          "values": ["Other"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "name or words",
+          "slug": "name-or-words",
+          "values": ["Rosary necklace"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "picture",
+          "slug": "picture",
+          "values": ["1"],
+          "variation": false,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "0.85",
+        "price": "0.85",
+        "tiers": [
+          {
+            "start_quantity": "600",
+            "price": "0.85",
+            "source_sku_id": "107231985896"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "0.78",
+            "source_sku_id": "107231985896"
+          },
+          {
+            "start_quantity": "6000",
+            "price": "0.76",
+            "source_sku_id": "107231985896"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19937,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hf11db9be18494596adae54b2394899e0V.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hf11db9be18494596adae54b2394899e0V.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19938,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Ha3f392d8cdb446eaab5cf4bc637a832fk.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Ha3f392d8cdb446eaab5cf4bc637a832fk.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19939,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hcde433aaee114020bba6a0e07cf9ca02s.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hcde433aaee114020bba6a0e07cf9ca02s.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19940,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H401fa34b57db4746a3df37d7ad5510899.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H401fa34b57db4746a3df37d7ad5510899.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19941,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H096de7d67020455c85684b1ef6f92e3b1.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H096de7d67020455c85684b1ef6f92e3b1.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Catholic-8mm-Frosted-Beads-Cross-Rosary_1601597906683.html",
+        "group_id": "940080769",
+        "category_id": "202121701",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/Hf11db9be18494596adae54b2394899e0V.png",
+          "https://sc04.alicdn.com/kf/Ha3f392d8cdb446eaab5cf4bc637a832fk.png",
+          "https://sc04.alicdn.com/kf/Hcde433aaee114020bba6a0e07cf9ca02s.png",
+          "https://sc04.alicdn.com/kf/H401fa34b57db4746a3df37d7ad5510899.png",
+          "https://sc04.alicdn.com/kf/H096de7d67020455c85684b1ef6f92e3b1.png"
+        ],
+        "detail_image_urls": []
+      },
+      "variations": []
+    },
+    {
+      "wp_id": 19942,
+      "source_id": "1602076016216",
+      "source_plain_id": "1602076016216",
+      "sku": "ALI-AAE3TMb-AOXiPwuEY8CFjbRB",
+      "slug": "wholesale-stainless-steel-cross-pendant-beaded-bracelet-hip-hop-spliced-beads-bracelet-men-women-fashion-jewelry-accessories",
+      "title": "Wholesale Stainless Steel Cross Pendant Beaded Bracelet Hip Hop Spliced Beads Bracelet Men Women Fashion Jewelry Accessories",
+      "status": "publish",
+      "product_type": "simple",
+      "url": "https://mecrt.com/product/wholesale-stainless-steel-cross-pendant-beaded-bracelet-hip-hop-spliced-beads-bracelet-men-women-fashion-jewelry-accessories/",
+      "modified_at": "2026-12-31T19:49:31+00:00",
+      "source_modified_at": "2027-01-01 03:21:58",
+      "description_html": "",
+      "short_description_html": "",
+      "categories": [
+        {
+          "id": 20,
+          "name": "Rosary bracelets",
+          "slug": "rosary-bracelets"
+        }
+      ],
+      "tags": [],
+      "attributes": [
+        {
+          "name": "Jewelry Main Material",
+          "slug": "jewelry-main-material",
+          "values": ["Stainless Steel"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Bracelets or Bangles Type",
+          "slug": "bracelets-or-bangles-type",
+          "values": ["Beaded Bracelets"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Main Stone",
+          "slug": "main-stone",
+          "values": ["Resin"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Style",
+          "slug": "style",
+          "values": ["Religious"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Place of Origin",
+          "slug": "place-of-origin",
+          "values": ["CN;ZHE"],
+          "variation": false,
+          "visible": true
+        },
+        {
+          "name": "Brand Name",
+          "slug": "brand-name",
+          "values": ["Mecrt"],
+          "variation": false,
+          "visible": true
+        }
+      ],
+      "weight": {
+        "value": "",
+        "unit": "kg",
+        "kg": ""
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_price": "3.51",
+        "price": "3.51",
+        "tiers": [
+          {
+            "start_quantity": "100",
+            "price": "3.51",
+            "source_sku_id": "110245644499"
+          },
+          {
+            "start_quantity": "1200",
+            "price": "2.93",
+            "source_sku_id": "110245644499"
+          },
+          {
+            "start_quantity": "12000",
+            "price": "2.54",
+            "source_sku_id": "110245644499"
+          }
+        ]
+      },
+      "images": [
+        {
+          "id": 19943,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H0f2f527f3c3b47138b680cafa5853e6ch.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H0f2f527f3c3b47138b680cafa5853e6ch.png",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19944,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H567cd011a6a24b699213dda0eca5cd1bl.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H567cd011a6a24b699213dda0eca5cd1bl.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19945,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H44de43b522434c498f60e7517cd531bdr.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H44de43b522434c498f60e7517cd531bdr.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19946,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/Hd77a324710b34267aecb8191e76b1494Y.webp",
+          "source_url": "https://sc04.alicdn.com/kf/Hd77a324710b34267aecb8191e76b1494Y.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19947,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/H933bd968ed234374893c05d9124fce8cQ.webp",
+          "source_url": "https://sc04.alicdn.com/kf/H933bd968ed234374893c05d9124fce8cQ.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 19948,
+          "url": "https://mecrt.com/wp-content/uploads/2026/12/He6bdb855274c4a6d8e7f8d15685060bda.webp",
+          "source_url": "https://sc04.alicdn.com/kf/He6bdb855274c4a6d8e7f8d15685060bda.jpg",
+          "alt": "",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "source": {
+        "url": "https://www.alibaba.com/product-detail/Wholesale-Stainless-Steel-Cross-Pendant-Beaded_1602076016216.html",
+        "group_id": "940281856",
+        "category_id": "202121901",
+        "main_image_urls": [
+          "https://sc04.alicdn.com/kf/H0f2f527f3c3b47138b680cafa5853e6ch.png",
+          "https://sc04.alicdn.com/kf/H567cd011a6a24b699213dda0eca5cd1bl.jpg",
+          "https://sc04.alicdn.com/kf/H44de43b522434c498f60e7517cd531bdr.jpg",
+          "https://sc04.alicdn.com/kf/Hd77a324710b34267aecb8191e76b1494Y.jpg",
+          "https://sc04.alicdn.com/kf/H933bd968ed234374893c05d9124fce8cQ.jpg",
+          "https://sc04.alicdn.com/kf/He6bdb855274c4a6d8e7f8d15685060bda.jpg"
+        ],
+        "detail_image_urls": [
+          "https://sc04.alicdn.com/kf/Hd3b184c0ab904644a543dd3492b215aeE.png",
+          "https://sc04.alicdn.com/kf/H2dc2fc91609e418cbc5a8a23a17319f0U.jpg",
+          "https://sc04.alicdn.com/kf/H45450b3c63864ff995c0fb42aafc9981r.jpg",
+          "https://sc04.alicdn.com/kf/Hc05b079ab40741f0905490dcac49d5e0h.jpg",
+          "https://sc04.alicdn.com/kf/H6ddb3ae61e834937b0287eb556551f8an.jpg",
+          "https://sc04.alicdn.com/kf/H736082f799ce4c72b8908273a3bfc0d61.jpg"
         ]
       },
       "variations": []
